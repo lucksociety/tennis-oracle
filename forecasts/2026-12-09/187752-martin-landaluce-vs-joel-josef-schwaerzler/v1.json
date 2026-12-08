@@ -1,0 +1,642 @@
+{
+ "predicted_winner": "Martin Landaluce",
+ "win_prob": {
+  "A": 0.5903,
+  "B": 0.4097
+ },
+ "win_prob_exact": {
+  "A": 0.5903,
+  "B": 0.40969999999999995
+ },
+ "fair_odds": {
+  "A": {
+   "decimal": 1.69,
+   "american": "-144"
+  },
+  "B": {
+   "decimal": 2.44,
+   "american": "+144"
+  }
+ },
+ "set_score_probs": {
+  "2-0": 0.376,
+  "0-2": 0.2332,
+  "2-1": 0.2144,
+  "1-2": 0.1765
+ },
+ "most_likely_set_score": "2-0",
+ "representative_sets": [
+  "6-4",
+  "6-4"
+ ],
+ "representative_sets_prob": 0.0296,
+ "games": {
+  "mean": 24.41,
+  "median": 23.0,
+  "p10": 17.0,
+  "p90": 34.0,
+  "sd": 6.22,
+  "projected": 23.0,
+  "pmf": {
+   "12": 0.0003,
+   "13": 0.00302,
+   "14": 0.00729,
+   "15": 0.01845,
+   "16": 0.03249,
+   "17": 0.05926,
+   "18": 0.06653,
+   "19": 0.08161,
+   "20": 0.07681,
+   "21": 0.051,
+   "22": 0.0874,
+   "23": 0.06904,
+   "24": 0.00987,
+   "25": 0.03307,
+   "26": 0.05263,
+   "27": 0.02599,
+   "28": 0.03199,
+   "29": 0.03466,
+   "30": 0.03637,
+   "31": 0.04597,
+   "32": 0.0467,
+   "33": 0.0292,
+   "34": 0.02193,
+   "35": 0.03435,
+   "36": 0.02341,
+   "37": 0.00273,
+   "38": 0.00808,
+   "39": 0.00985
+  }
+ },
+ "games_diff_pmf": {
+  "-12": 7e-05,
+  "-11": 0.0009,
+  "-10": 0.0019,
+  "-9": 0.00591,
+  "-8": 0.01224,
+  "-7": 0.02661,
+  "-6": 0.03977,
+  "-5": 0.06221,
+  "-4": 0.07913,
+  "-3": 0.07127,
+  "-2": 0.05467,
+  "-1": 0.03574,
+  "0": 0.03619,
+  "1": 0.03912,
+  "2": 0.06505,
+  "3": 0.09395,
+  "4": 0.11241,
+  "5": 0.09589,
+  "6": 0.06925,
+  "7": 0.05094,
+  "8": 0.02526,
+  "9": 0.01353,
+  "10": 0.00563,
+  "11": 0.00213,
+  "12": 0.00023
+ },
+ "over_under": [
+  {
+   "line": 17.5,
+   "over": 0.8792,
+   "under": 0.1208
+  },
+  {
+   "line": 18.5,
+   "over": 0.8127,
+   "under": 0.1873
+  },
+  {
+   "line": 19.5,
+   "over": 0.731,
+   "under": 0.2689
+  },
+  {
+   "line": 20.5,
+   "over": 0.6542,
+   "under": 0.3458
+  },
+  {
+   "line": 21.5,
+   "over": 0.6032,
+   "under": 0.3968
+  },
+  {
+   "line": 22.5,
+   "over": 0.5158,
+   "under": 0.4842
+  },
+  {
+   "line": 23.5,
+   "over": 0.4468,
+   "under": 0.5532
+  },
+  {
+   "line": 24.5,
+   "over": 0.4369,
+   "under": 0.5631
+  },
+  {
+   "line": 25.5,
+   "over": 0.4039,
+   "under": 0.5961
+  }
+ ],
+ "handicaps": [
+  {
+   "line": 1.5,
+   "A -1.5": 0.5343,
+   "B +1.5": 0.4657,
+   "B -1.5": 0.3547,
+   "A +1.5": 0.6453
+  },
+  {
+   "line": 2.5,
+   "A -2.5": 0.4692,
+   "B +2.5": 0.5308,
+   "B -2.5": 0.3,
+   "A +2.5": 0.7
+  },
+  {
+   "line": 3.5,
+   "A -3.5": 0.3753,
+   "B +3.5": 0.6247,
+   "B -3.5": 0.2287,
+   "A +3.5": 0.7713
+  },
+  {
+   "line": 4.5,
+   "A -4.5": 0.2629,
+   "B +4.5": 0.7371,
+   "B -4.5": 0.1496,
+   "A +4.5": 0.8504
+  },
+  {
+   "line": 5.5,
+   "A -5.5": 0.167,
+   "B +5.5": 0.833,
+   "B -5.5": 0.0874,
+   "A +5.5": 0.9126
+  }
+ ],
+ "p_tiebreak": 0.4577,
+ "p_a_wins_set": 0.7668,
+ "p_b_wins_set": 0.624,
+ "p_decider": 0.3908,
+ "expected_breaks": {
+  "total": 4.14,
+  "by_A": 2.29,
+  "by_B": 1.85
+ },
+ "expected_break_points": {
+  "A_creates": 6.12,
+  "B_creates": 5.24
+ },
+ "final_score": {
+  "A_sets": 2,
+  "B_sets": 0,
+  "sets": [
+   "6-4",
+   "6-4"
+  ],
+  "prob": 0.376
+ },
+ "match": "Martin Landaluce vs Joel Josef Schwaerzler",
+ "players": {
+  "A": {
+   "id": "atp:212021",
+   "name": "Martin Landaluce",
+   "tour": "atp",
+   "hand": "R",
+   "rank": 69.0,
+   "age": 20.842094455852155,
+   "elo": 1520.9,
+   "surface_elo": {
+    "Hard": 1466.1,
+    "Clay": 1545.7,
+    "Grass": 1427.6
+   },
+   "matches_total": 46,
+   "matches_surface": {
+    "Hard": 25,
+    "Clay": 16,
+    "Grass": 5
+   },
+   "last5": [
+    0,
+    5
+   ],
+   "last10": [
+    2,
+    8
+   ],
+   "last20": [
+    5,
+    15
+   ],
+   "last52w": [
+    12,
+    22
+   ],
+   "last52w_surface": [
+    6,
+    13
+   ],
+   "career_surface_wl": [
+    8,
+    17
+   ],
+   "games_won_lost_52w": [
+    472,
+    511
+   ],
+   "sets_won_lost_52w": [
+    41,
+    58
+   ],
+   "avg_opp_elo_last20": 1737.7,
+   "vs_top_opp_52w": [
+    1,
+    5
+   ],
+   "serve_rating": 0.0847,
+   "return_rating": 0.0142,
+   "form_elo": -64.7,
+   "last_match": "2026-10-31",
+   "last_stats_match": "2026-05-06",
+   "stats_52w": {
+    "first_in": 0.6181,
+    "first_won": 0.7325,
+    "second_won": 0.5129,
+    "serve_pts_won": 0.6486,
+    "hold": 0.7975,
+    "aces_per_svgm": 0.3797,
+    "df_per_svgm": 0.3418,
+    "bp_saved": 0.6,
+    "ret_pts_won": 0.3489,
+    "ret_1st_won": 0.2453,
+    "ret_2nd_won": 0.5221,
+    "ret_games_won": 0.2025,
+    "bp_conv": 0.3902,
+    "bp_chances_per_retgm": 0.519,
+    "matches_with_stats": 14
+   },
+   "rank_history": [
+    [
+     "2024-04-22",
+     322.0
+    ],
+    [
+     "2025-01-13",
+     142.0
+    ],
+    [
+     "2025-02-01",
+     135.0
+    ],
+    [
+     "2025-04-23",
+     148.0
+    ],
+    [
+     "2025-07-14",
+     138.0
+    ],
+    [
+     "2025-08-07",
+     142.0
+    ],
+    [
+     "2025-12-17",
+     134.0
+    ],
+    [
+     "2026-03-18",
+     151.0
+    ],
+    [
+     "2026-04-13",
+     101.0
+    ],
+    [
+     "2026-04-22",
+     99.0
+    ],
+    [
+     "2026-05-06",
+     94.0
+    ],
+    [
+     "2026-05-25",
+     69.0
+    ]
+   ]
+  },
+  "B": {
+   "id": "atp:espn11457",
+   "name": "Joel Josef Schwaerzler",
+   "tour": "atp",
+   "hand": "U",
+   "rank": null,
+   "age": null,
+   "elo": 1378.9,
+   "surface_elo": {
+    "Hard": 1421.5,
+    "Clay": 1401.9,
+    "Grass": 1427.8
+   },
+   "matches_total": 7,
+   "matches_surface": {
+    "Hard": 4,
+    "Clay": 2,
+    "Grass": 1
+   },
+   "last5": [
+    1,
+    4
+   ],
+   "last10": [
+    1,
+    6
+   ],
+   "last20": [
+    1,
+    6
+   ],
+   "last52w": [
+    1,
+    6
+   ],
+   "last52w_surface": [
+    1,
+    3
+   ],
+   "career_surface_wl": [
+    1,
+    3
+   ],
+   "games_won_lost_52w": [
+    74,
+    96
+   ],
+   "sets_won_lost_52w": [
+    4,
+    13
+   ],
+   "avg_opp_elo_last20": 1613.6,
+   "vs_top_opp_52w": [
+    0,
+    0
+   ],
+   "serve_rating": 0.0,
+   "return_rating": 0.0,
+   "form_elo": -23.1,
+   "last_match": "2026-10-24",
+   "last_stats_match": null,
+   "stats_52w": {},
+   "rank_history": []
+  }
+ },
+ "tour": "atp",
+ "surface": "Hard",
+ "indoor": false,
+ "best_of": 3,
+ "final_set_rule": "7-point tiebreak at 6-6",
+ "final_rule": "tb7",
+ "tournament": "Next Gen ATP Finals",
+ "round": "Group Stage",
+ "format": "Best of 3, deciding set: 7-point tiebreak at 6-6",
+ "data_cutoff": "2026-11-14",
+ "forecast_date": "2026-12-09",
+ "performance_revision": "a25669147c97a40d",
+ "data_quality": "LOW",
+ "data_quality_notes": [
+  "Martin Landaluce: limited recent/surface sample (34 matches 52w, 25 career on Hard, 14 with stats)",
+  "Martin Landaluce: latest point-level stats are 217 days old (2026-05-06)",
+  "Joel Josef Schwaerzler: sparse record (7 tour matches, 0 with serve stats in 52w)"
+ ],
+ "recommendation_quality": {
+  "eligible": false,
+  "reasons": [
+   "insufficient player history",
+   "Martin Landaluce: serve/return statistics missing, future-dated or older than 60 days",
+   "Joel Josef Schwaerzler: serve/return statistics missing, future-dated or older than 60 days"
+  ],
+  "policy": "current-performance-v1"
+ },
+ "model": {
+  "version": "v1.1",
+  "package": "1.0.0",
+  "composite_elo_diff": 65.6,
+  "components_elo": {
+   "surface_elo": 44.6,
+   "overall_elo": 142.1,
+   "serve_return": 76.0,
+   "form": -41.6
+  },
+  "weighted_contributions": {
+   "surface_elo": 5.5,
+   "overall_elo": 33.6,
+   "serve_return": 26.5,
+   "form": 0.1
+  },
+  "context_elo": 0.0,
+  "target_bo3_win_prob": 0.5933,
+  "serve_return_implied_spw": {
+   "A": 0.6681,
+   "B": 0.6458
+  },
+  "point_probs": {
+   "A_serve": 0.6705,
+   "B_serve": 0.6433
+  },
+  "point_probs_exact": {
+   "A_serve": 0.6705165897460055,
+   "B_serve": 0.6432662524437185
+  },
+  "hold_probs": {
+   "A": 0.8617,
+   "B": 0.8183
+  },
+  "variation": {
+   "sigma": 0.2509,
+   "rho": -0.0553
+  },
+  "n_sims": 100000,
+  "seed": 20261027
+ },
+ "cross_check": {
+  "p_a": [
+   0.5903,
+   0.5924
+  ],
+  "p_tb": [
+   0.4577,
+   0.457
+  ],
+  "p_decider": [
+   0.3908,
+   0.3926
+  ],
+  "games_mean": [
+   24.407,
+   24.422
+  ],
+  "exp_breaks": [
+   4.137,
+   4.133
+  ],
+  "set_scores": {
+   "0-2": [
+    0.2332,
+    0.2308
+   ],
+   "1-2": [
+    0.1765,
+    0.1767
+   ],
+   "2-0": [
+    0.376,
+    0.3766
+   ],
+   "2-1": [
+    0.2144,
+    0.2158
+   ]
+  },
+  "mc_se_p_a": 0.0016,
+  "max_abs_diff_probs": 0.0024
+ },
+ "drivers": [
+  {
+   "driver": "all-surface Elo",
+   "favours": "Martin Landaluce",
+   "elo_points": 33.6,
+   "raw_diff": 142.1,
+   "type": "statistical"
+  },
+  {
+   "driver": "opponent-adjusted serve/return quality",
+   "favours": "Martin Landaluce",
+   "elo_points": 26.5,
+   "raw_diff": 76.0,
+   "type": "statistical"
+  },
+  {
+   "driver": "surface-specific Elo",
+   "favours": "Martin Landaluce",
+   "elo_points": 5.5,
+   "raw_diff": 44.6,
+   "type": "statistical"
+  },
+  {
+   "driver": "modelled service-point win probability",
+   "A": 0.6705,
+   "B": 0.6433,
+   "type": "model"
+  },
+  {
+   "driver": "tactical/handedness/fatigue/weather",
+   "note": "not modelled unless entered as verified manual context (no fabricated inputs)",
+   "type": "qualitative"
+  }
+ ],
+ "context_inputs": {},
+ "strongest": {
+  "selection": "Over 18.5 games",
+  "probability": 0.8127,
+  "fair_odds": {
+   "decimal": 1.23,
+   "american": "-434"
+  },
+  "confidence": "Low",
+  "main_risk": "Total-games distribution is wide (sd 6.22 games; p10-p90 17-34); a single tiebreak or deciding set swings it. Data quality LOW: Martin Landaluce: limited recent/surface sample (34 matches 52w, 25 career on Hard, 14 with stats); Martin Landaluce: latest point-level stats are 217 days old (2026-05-06)",
+  "candidates": [
+   {
+    "selection": "Over 18.5 games",
+    "probability": 0.8127,
+    "fair_decimal": 1.23
+   },
+   {
+    "selection": "Martin Landaluce to win at least one set",
+    "probability": 0.7668,
+    "fair_decimal": 1.3
+   },
+   {
+    "selection": "Joel Josef Schwaerzler +4.5 games",
+    "probability": 0.7371,
+    "fair_decimal": 1.36
+   },
+   {
+    "selection": "Over 20.5 games",
+    "probability": 0.6542,
+    "fair_decimal": 1.53
+   },
+   {
+    "selection": "Joel Josef Schwaerzler to win at least one set",
+    "probability": 0.624,
+    "fair_decimal": 1.6
+   },
+   {
+    "selection": "No deciding set",
+    "probability": 0.6092,
+    "fair_decimal": 1.64
+   },
+   {
+    "selection": "Martin Landaluce to win",
+    "probability": 0.5903,
+    "fair_decimal": 1.69
+   },
+   {
+    "selection": "Under 24.5 games",
+    "probability": 0.5631,
+    "fair_decimal": 1.78
+   },
+   {
+    "selection": "No tiebreak",
+    "probability": 0.5423,
+    "fair_decimal": 1.84
+   },
+   {
+    "selection": "Joel Josef Schwaerzler +2.5 games",
+    "probability": 0.5308,
+    "fair_decimal": 1.88
+   },
+   {
+    "selection": "Over 22.5 games",
+    "probability": 0.5158,
+    "fair_decimal": 1.94
+   },
+   {
+    "selection": "Under 22.5 games",
+    "probability": 0.4842,
+    "fair_decimal": 2.07
+   },
+   {
+    "selection": "Martin Landaluce -2.5 games",
+    "probability": 0.4692,
+    "fair_decimal": 2.13
+   },
+   {
+    "selection": "At least one tiebreak",
+    "probability": 0.4577,
+    "fair_decimal": 2.18
+   },
+   {
+    "selection": "Over 24.5 games",
+    "probability": 0.4369,
+    "fair_decimal": 2.29
+   }
+  ]
+ },
+ "results_cutoff": "2026-11-22",
+ "freeze": {
+  "frozen_at_utc": "2026-12-08T10:55:48+00:00",
+  "version": 1,
+  "input_hash": "c9b0319baaf80438",
+  "reason": "initial pre-match forecast",
+  "pre_match": true,
+  "espn_id": "187752",
+  "scheduled_start_utc": "2026-12-09T20:00Z"
+ }
+}

@@ -1,0 +1,451 @@
+{
+ "date": "2026-12-09",
+ "timezone": "America/New_York",
+ "generated_at_utc": "2026-12-08T10:55:48+00:00",
+ "source": "ESPN public scoreboard API (site.api.espn.com/apis/site/v2/sports/tennis/atp/scoreboard) - fixtures/results only; odds/prediction fields stripped",
+ "model_version": "v1.1",
+ "matches": [
+  {
+   "espn_id": "187758",
+   "tour": "atp",
+   "tournament": "Next Gen ATP Finals",
+   "venue": "Centre Court, Reggio Calabria, Italy",
+   "round": "Group Stage",
+   "court": "Centre Court",
+   "start_utc": "2026-12-09T13:00Z",
+   "status": "STATUS_SCHEDULED",
+   "completed": false,
+   "players": [
+    {
+     "name": "Moise Kouame",
+     "id": "atp:213608"
+    },
+    {
+     "name": "Pierluigi Basile",
+     "id": null
+    }
+   ],
+   "surface": "Hard",
+   "surface_source": "assumed",
+   "indoor": null,
+   "best_of": 3,
+   "final_rule": "tb7",
+   "result": null,
+   "forecast": null,
+   "note": "player(s) not in rating database (no tour-level history) - no forecast"
+  },
+  {
+   "espn_id": "187759",
+   "tour": "atp",
+   "tournament": "Next Gen ATP Finals",
+   "venue": "Centre Court, Reggio Calabria, Italy",
+   "round": "Group Stage",
+   "court": "Centre Court",
+   "start_utc": "2026-12-09T14:30Z",
+   "status": "STATUS_SCHEDULED",
+   "completed": false,
+   "players": [
+    {
+     "name": "Rei Sakamoto",
+     "id": "atp:210536"
+    },
+    {
+     "name": "Jan Kumstat",
+     "id": "atp:espn10640"
+    }
+   ],
+   "surface": "Hard",
+   "surface_source": "assumed",
+   "indoor": null,
+   "best_of": 3,
+   "final_rule": "tb7",
+   "result": null,
+   "forecast": {
+    "frozen_version": 1,
+    "frozen_at_utc": "2026-12-08T10:55:45+00:00",
+    "path": "forecasts/2026-12-09/187759-rei-sakamoto-vs-jan-kumstat/v1.json",
+    "model_version": "v1.1",
+    "predicted_winner": "Rei Sakamoto",
+    "win_prob": {
+     "A": 0.7167,
+     "B": 0.2833
+    },
+    "most_likely_set_score": "2-0",
+    "final_score": {
+     "A_sets": 2,
+     "B_sets": 0,
+     "sets": [
+      "6-3",
+      "6-4"
+     ],
+     "prob": 0.4936
+    },
+    "games_mean": 24.37,
+    "strongest": {
+     "selection": "Rei Sakamoto to win at least one set",
+     "probability": 0.8534,
+     "confidence": "Low"
+    },
+    "data_quality": "LOW",
+    "recommendation_quality": {
+     "eligible": false,
+     "reasons": [
+      "insufficient player history"
+     ],
+     "policy": "current-performance-v1"
+    },
+    "games_projected": 23.0,
+    "dist": {
+     "win_prob": {
+      "A": 0.7167,
+      "B": 0.2833
+     },
+     "set_score_probs": {
+      "2-0": 0.4936,
+      "2-1": 0.2231,
+      "0-2": 0.1467,
+      "1-2": 0.1366
+     },
+     "games_pmf": {
+      "12": 0.00044,
+      "13": 0.00303,
+      "14": 0.00753,
+      "15": 0.01948,
+      "16": 0.03246,
+      "17": 0.06016,
+      "18": 0.06599,
+      "19": 0.08396,
+      "20": 0.07901,
+      "21": 0.05072,
+      "22": 0.09165,
+      "23": 0.07569,
+      "24": 0.00808,
+      "25": 0.03087,
+      "26": 0.05856,
+      "27": 0.02026,
+      "28": 0.02612,
+      "29": 0.02867,
+      "30": 0.02953,
+      "31": 0.04055,
+      "32": 0.04499,
+      "33": 0.0284,
+      "34": 0.02148,
+      "35": 0.03792,
+      "36": 0.02885,
+      "37": 0.00232,
+      "38": 0.00922,
+      "39": 0.01406
+     },
+     "games_diff_pmf": {
+      "-12": 3e-05,
+      "-11": 0.00013,
+      "-10": 0.00056,
+      "-9": 0.00191,
+      "-8": 0.00389,
+      "-7": 0.01124,
+      "-6": 0.01851,
+      "-5": 0.03642,
+      "-4": 0.05462,
+      "-3": 0.0554,
+      "-2": 0.04814,
+      "-1": 0.03314,
+      "0": 0.03512,
+      "1": 0.04125,
+      "2": 0.07766,
+      "3": 0.1106,
+      "4": 0.13939,
+      "5": 0.11981,
+      "6": 0.08629,
+      "7": 0.06477,
+      "8": 0.03217,
+      "9": 0.01851,
+      "10": 0.00712,
+      "11": 0.00291,
+      "12": 0.00041
+     },
+     "p_tiebreak": 0.4909,
+     "p_decider": 0.3598
+    },
+    "n_sims": 100000,
+    "seed": 20261027,
+    "cross_check_max_diff": 0.0033
+   }
+  },
+  {
+   "espn_id": "187753",
+   "tour": "atp",
+   "tournament": "Next Gen ATP Finals",
+   "venue": "Centre Court, Reggio Calabria, Italy",
+   "round": "Group Stage",
+   "court": "Centre Court",
+   "start_utc": "2026-12-09T18:30Z",
+   "status": "STATUS_SCHEDULED",
+   "completed": false,
+   "players": [
+    {
+     "name": "Federico Cina",
+     "id": "atp:210748"
+    },
+    {
+     "name": "Darwin Blanch",
+     "id": "atp:210464"
+    }
+   ],
+   "surface": "Hard",
+   "surface_source": "assumed",
+   "indoor": null,
+   "best_of": 3,
+   "final_rule": "tb7",
+   "result": null,
+   "forecast": {
+    "frozen_version": 1,
+    "frozen_at_utc": "2026-12-08T10:55:47+00:00",
+    "path": "forecasts/2026-12-09/187753-federico-cina-vs-darwin-blanch/v1.json",
+    "model_version": "v1.1",
+    "predicted_winner": "Federico Cina",
+    "win_prob": {
+     "A": 0.6069,
+     "B": 0.3931
+    },
+    "most_likely_set_score": "2-0",
+    "final_score": {
+     "A_sets": 2,
+     "B_sets": 0,
+     "sets": [
+      "6-4",
+      "6-4"
+     ],
+     "prob": 0.3916
+    },
+    "games_mean": 24.46,
+    "strongest": {
+     "selection": "Over 18.5 games",
+     "probability": 0.8161,
+     "confidence": "Medium"
+    },
+    "data_quality": "MEDIUM",
+    "recommendation_quality": {
+     "eligible": false,
+     "reasons": [
+      "Darwin Blanch: serve/return statistics missing, future-dated or older than 60 days"
+     ],
+     "policy": "current-performance-v1"
+    },
+    "games_projected": 23.0,
+    "dist": {
+     "win_prob": {
+      "A": 0.6069,
+      "B": 0.3931
+     },
+     "set_score_probs": {
+      "2-0": 0.3916,
+      "0-2": 0.2197,
+      "2-1": 0.2153,
+      "1-2": 0.1734
+     },
+     "games_pmf": {
+      "12": 0.00038,
+      "13": 0.00263,
+      "14": 0.00719,
+      "15": 0.01807,
+      "16": 0.03221,
+      "17": 0.05778,
+      "18": 0.06567,
+      "19": 0.08192,
+      "20": 0.07766,
+      "21": 0.05069,
+      "22": 0.08676,
+      "23": 0.07094,
+      "24": 0.0095,
+      "25": 0.03307,
+      "26": 0.05359,
+      "27": 0.02508,
+      "28": 0.03206,
+      "29": 0.03361,
+      "30": 0.03537,
+      "31": 0.04419,
+      "32": 0.04701,
+      "33": 0.03042,
+      "34": 0.02189,
+      "35": 0.03636,
+      "36": 0.02472,
+      "37": 0.00253,
+      "38": 0.0084,
+      "39": 0.0103
+     },
+     "games_diff_pmf": {
+      "-12": 7e-05,
+      "-11": 0.00058,
+      "-10": 0.00173,
+      "-9": 0.00502,
+      "-8": 0.01075,
+      "-7": 0.023,
+      "-6": 0.03723,
+      "-5": 0.05789,
+      "-4": 0.07517,
+      "-3": 0.07129,
+      "-2": 0.05404,
+      "-1": 0.0372,
+      "0": 0.03683,
+      "1": 0.03952,
+      "2": 0.06777,
+      "3": 0.09517,
+      "4": 0.11698,
+      "5": 0.0998,
+      "6": 0.07021,
+      "7": 0.05201,
+      "8": 0.02565,
+      "9": 0.01402,
+      "10": 0.00567,
+      "11": 0.00209,
+      "12": 0.00031
+     },
+     "p_tiebreak": 0.4658,
+     "p_decider": 0.3887
+    },
+    "n_sims": 100000,
+    "seed": 20261027,
+    "cross_check_max_diff": 0.0033
+   }
+  },
+  {
+   "espn_id": "187752",
+   "tour": "atp",
+   "tournament": "Next Gen ATP Finals",
+   "venue": "Centre Court, Reggio Calabria, Italy",
+   "round": "Group Stage",
+   "court": "Centre Court",
+   "start_utc": "2026-12-09T20:00Z",
+   "status": "STATUS_SCHEDULED",
+   "completed": false,
+   "players": [
+    {
+     "name": "Martin Landaluce",
+     "id": "atp:212021"
+    },
+    {
+     "name": "Joel Josef Schwaerzler",
+     "id": "atp:espn11457"
+    }
+   ],
+   "surface": "Hard",
+   "surface_source": "assumed",
+   "indoor": null,
+   "best_of": 3,
+   "final_rule": "tb7",
+   "result": null,
+   "forecast": {
+    "frozen_version": 1,
+    "frozen_at_utc": "2026-12-08T10:55:48+00:00",
+    "path": "forecasts/2026-12-09/187752-martin-landaluce-vs-joel-josef-schwaerzler/v1.json",
+    "model_version": "v1.1",
+    "predicted_winner": "Martin Landaluce",
+    "win_prob": {
+     "A": 0.5903,
+     "B": 0.4097
+    },
+    "most_likely_set_score": "2-0",
+    "final_score": {
+     "A_sets": 2,
+     "B_sets": 0,
+     "sets": [
+      "6-4",
+      "6-4"
+     ],
+     "prob": 0.376
+    },
+    "games_mean": 24.41,
+    "strongest": {
+     "selection": "Over 18.5 games",
+     "probability": 0.8127,
+     "confidence": "Low"
+    },
+    "data_quality": "LOW",
+    "recommendation_quality": {
+     "eligible": false,
+     "reasons": [
+      "insufficient player history",
+      "Martin Landaluce: serve/return statistics missing, future-dated or older than 60 days",
+      "Joel Josef Schwaerzler: serve/return statistics missing, future-dated or older than 60 days"
+     ],
+     "policy": "current-performance-v1"
+    },
+    "games_projected": 23.0,
+    "dist": {
+     "win_prob": {
+      "A": 0.5903,
+      "B": 0.4097
+     },
+     "set_score_probs": {
+      "2-0": 0.376,
+      "0-2": 0.2332,
+      "2-1": 0.2144,
+      "1-2": 0.1765
+     },
+     "games_pmf": {
+      "12": 0.0003,
+      "13": 0.00302,
+      "14": 0.00729,
+      "15": 0.01845,
+      "16": 0.03249,
+      "17": 0.05926,
+      "18": 0.06653,
+      "19": 0.08161,
+      "20": 0.07681,
+      "21": 0.051,
+      "22": 0.0874,
+      "23": 0.06904,
+      "24": 0.00987,
+      "25": 0.03307,
+      "26": 0.05263,
+      "27": 0.02599,
+      "28": 0.03199,
+      "29": 0.03466,
+      "30": 0.03637,
+      "31": 0.04597,
+      "32": 0.0467,
+      "33": 0.0292,
+      "34": 0.02193,
+      "35": 0.03435,
+      "36": 0.02341,
+      "37": 0.00273,
+      "38": 0.00808,
+      "39": 0.00985
+     },
+     "games_diff_pmf": {
+      "-12": 7e-05,
+      "-11": 0.0009,
+      "-10": 0.0019,
+      "-9": 0.00591,
+      "-8": 0.01224,
+      "-7": 0.02661,
+      "-6": 0.03977,
+      "-5": 0.06221,
+      "-4": 0.07913,
+      "-3": 0.07127,
+      "-2": 0.05467,
+      "-1": 0.03574,
+      "0": 0.03619,
+      "1": 0.03912,
+      "2": 0.06505,
+      "3": 0.09395,
+      "4": 0.11241,
+      "5": 0.09589,
+      "6": 0.06925,
+      "7": 0.05094,
+      "8": 0.02526,
+      "9": 0.01353,
+      "10": 0.00563,
+      "11": 0.00213,
+      "12": 0.00023
+     },
+     "p_tiebreak": 0.4577,
+     "p_decider": 0.3908
+    },
+    "n_sims": 100000,
+    "seed": 20261027,
+    "cross_check_max_diff": 0.0024
+   }
+  }
+ ]
+}
