@@ -1,0 +1,615 @@
+{
+ "predicted_winner": "Rei Sakamoto",
+ "win_prob": {
+  "A": 0.6928,
+  "B": 0.3072
+ },
+ "win_prob_exact": {
+  "A": 0.69281,
+  "B": 0.30718999999999996
+ },
+ "fair_odds": {
+  "A": {
+   "decimal": 1.44,
+   "american": "-226"
+  },
+  "B": {
+   "decimal": 3.26,
+   "american": "+226"
+  }
+ },
+ "set_score_probs": {
+  "2-0": 0.4677,
+  "2-1": 0.2251,
+  "0-2": 0.16,
+  "1-2": 0.1472
+ },
+ "most_likely_set_score": "2-0",
+ "representative_sets": [
+  "6-3",
+  "6-4"
+ ],
+ "representative_sets_prob": 0.0374,
+ "games": {
+  "mean": 24.41,
+  "median": 23.0,
+  "p10": 17.0,
+  "p90": 34.0,
+  "sd": 6.32,
+  "projected": 23.0,
+  "pmf": {
+   "12": 0.0004,
+   "13": 0.00283,
+   "14": 0.0075,
+   "15": 0.01966,
+   "16": 0.03364,
+   "17": 0.05863,
+   "18": 0.06564,
+   "19": 0.08311,
+   "20": 0.07617,
+   "21": 0.05116,
+   "22": 0.08976,
+   "23": 0.07382,
+   "24": 0.00871,
+   "25": 0.03212,
+   "26": 0.05557,
+   "27": 0.02163,
+   "28": 0.02794,
+   "29": 0.03002,
+   "30": 0.03388,
+   "31": 0.04211,
+   "32": 0.04604,
+   "33": 0.02947,
+   "34": 0.02214,
+   "35": 0.03732,
+   "36": 0.02731,
+   "37": 0.00221,
+   "38": 0.0082,
+   "39": 0.01301
+  }
+ },
+ "games_diff_pmf": {
+  "-12": 3e-05,
+  "-11": 0.00023,
+  "-10": 0.00078,
+  "-9": 0.00218,
+  "-8": 0.00529,
+  "-7": 0.01385,
+  "-6": 0.02324,
+  "-5": 0.04109,
+  "-4": 0.05895,
+  "-3": 0.05959,
+  "-2": 0.04917,
+  "-1": 0.03296,
+  "0": 0.03446,
+  "1": 0.04095,
+  "2": 0.07432,
+  "3": 0.10875,
+  "4": 0.13515,
+  "5": 0.11552,
+  "6": 0.08209,
+  "7": 0.0612,
+  "8": 0.03223,
+  "9": 0.01817,
+  "10": 0.00682,
+  "11": 0.00261,
+  "12": 0.00037
+ },
+ "over_under": [
+  {
+   "line": 17.5,
+   "over": 0.8773,
+   "under": 0.1227
+  },
+  {
+   "line": 18.5,
+   "over": 0.8117,
+   "under": 0.1883
+  },
+  {
+   "line": 19.5,
+   "over": 0.7286,
+   "under": 0.2714
+  },
+  {
+   "line": 20.5,
+   "over": 0.6524,
+   "under": 0.3476
+  },
+  {
+   "line": 21.5,
+   "over": 0.6013,
+   "under": 0.3987
+  },
+  {
+   "line": 22.5,
+   "over": 0.5115,
+   "under": 0.4885
+  },
+  {
+   "line": 23.5,
+   "over": 0.4377,
+   "under": 0.5623
+  },
+  {
+   "line": 24.5,
+   "over": 0.429,
+   "under": 0.571
+  },
+  {
+   "line": 25.5,
+   "over": 0.3969,
+   "under": 0.6032
+  }
+ ],
+ "handicaps": [
+  {
+   "line": 1.5,
+   "A -1.5": 0.6372,
+   "B +1.5": 0.3628,
+   "B -1.5": 0.2544,
+   "A +1.5": 0.7456
+  },
+  {
+   "line": 2.5,
+   "A -2.5": 0.5629,
+   "B +2.5": 0.4371,
+   "B -2.5": 0.2052,
+   "A +2.5": 0.7948
+  },
+  {
+   "line": 3.5,
+   "A -3.5": 0.4542,
+   "B +3.5": 0.5458,
+   "B -3.5": 0.1456,
+   "A +3.5": 0.8544
+  },
+  {
+   "line": 4.5,
+   "A -4.5": 0.319,
+   "B +4.5": 0.681,
+   "B -4.5": 0.0867,
+   "A +4.5": 0.9133
+  },
+  {
+   "line": 5.5,
+   "A -5.5": 0.2035,
+   "B +5.5": 0.7965,
+   "B -5.5": 0.0456,
+   "A +5.5": 0.9544
+  }
+ ],
+ "p_tiebreak": 0.4808,
+ "p_a_wins_set": 0.84,
+ "p_b_wins_set": 0.5323,
+ "p_decider": 0.3723,
+ "expected_breaks": {
+  "total": 3.64,
+  "by_A": 2.28,
+  "by_B": 1.36
+ },
+ "expected_break_points": {
+  "A_creates": 6.08,
+  "B_creates": 4.2
+ },
+ "final_score": {
+  "A_sets": 2,
+  "B_sets": 0,
+  "sets": [
+   "6-3",
+   "6-4"
+  ],
+  "prob": 0.4677
+ },
+ "match": "Rei Sakamoto vs Pierluigi Basile",
+ "players": {
+  "A": {
+   "id": "atp:210536",
+   "name": "Rei Sakamoto",
+   "tour": "atp",
+   "hand": "R",
+   "rank": 164.0,
+   "age": 20.43100616016427,
+   "elo": 1721.5,
+   "surface_elo": {
+    "Hard": 1684.6,
+    "Clay": 1500.0,
+    "Grass": 1558.9
+   },
+   "matches_total": 25,
+   "matches_surface": {
+    "Hard": 22,
+    "Clay": 0,
+    "Grass": 3
+   },
+   "last5": [
+    2,
+    3
+   ],
+   "last10": [
+    6,
+    4
+   ],
+   "last20": [
+    13,
+    7
+   ],
+   "last52w": [
+    13,
+    9
+   ],
+   "last52w_surface": [
+    11,
+    8
+   ],
+   "career_surface_wl": [
+    11,
+    11
+   ],
+   "games_won_lost_52w": [
+    302,
+    305
+   ],
+   "sets_won_lost_52w": [
+    32,
+    29
+   ],
+   "avg_opp_elo_last20": 1662.8,
+   "vs_top_opp_52w": [
+    0,
+    3
+   ],
+   "serve_rating": 0.1916,
+   "return_rating": -0.0164,
+   "form_elo": 31.9,
+   "last_match": "2026-12-09",
+   "last_stats_match": "2026-10-20",
+   "stats_52w": {
+    "first_in": 0.6345,
+    "first_won": 0.7482,
+    "second_won": 0.5325,
+    "serve_pts_won": 0.6694,
+    "hold": 0.8519,
+    "aces_per_svgm": 0.8796,
+    "df_per_svgm": 0.1528,
+    "bp_saved": 0.5733,
+    "ret_pts_won": 0.3384,
+    "ret_1st_won": 0.2571,
+    "ret_2nd_won": 0.4687,
+    "ret_games_won": 0.156,
+    "bp_conv": 0.3778,
+    "bp_chances_per_retgm": 0.4128,
+    "matches_with_stats": 16
+   },
+   "rank_history": [
+    [
+     "2025-03-19",
+     330.0
+    ],
+    [
+     "2025-09-12",
+     189.0
+    ],
+    [
+     "2025-10-01",
+     188.0
+    ],
+    [
+     "2026-01-05",
+     200.0
+    ],
+    [
+     "2026-01-19",
+     203.0
+    ],
+    [
+     "2026-03-18",
+     164.0
+    ]
+   ]
+  },
+  "B": {
+   "id": "atp:espn15203",
+   "name": "Pierluigi Basile",
+   "tour": "atp",
+   "hand": "U",
+   "rank": null,
+   "age": null,
+   "elo": 1438.6,
+   "surface_elo": {
+    "Hard": 1426.5,
+    "Clay": 1500.0,
+    "Grass": 1500.0
+   },
+   "matches_total": 1,
+   "matches_surface": {
+    "Hard": 1,
+    "Clay": 0,
+    "Grass": 0
+   },
+   "last5": [
+    0,
+    1
+   ],
+   "last10": [
+    0,
+    1
+   ],
+   "last20": [
+    0,
+    1
+   ],
+   "last52w": [
+    0,
+    1
+   ],
+   "last52w_surface": [
+    0,
+    1
+   ],
+   "career_surface_wl": [
+    0,
+    1
+   ],
+   "games_won_lost_52w": [
+    15,
+    16
+   ],
+   "sets_won_lost_52w": [
+    2,
+    3
+   ],
+   "avg_opp_elo_last20": 1558.6,
+   "vs_top_opp_52w": [
+    0,
+    0
+   ],
+   "serve_rating": 0.0,
+   "return_rating": 0.0,
+   "form_elo": -3.9,
+   "last_match": "2026-12-09",
+   "last_stats_match": null,
+   "stats_52w": {},
+   "rank_history": []
+  }
+ },
+ "tour": "atp",
+ "surface": "Hard",
+ "indoor": false,
+ "best_of": 3,
+ "final_set_rule": "7-point tiebreak at 6-6",
+ "final_rule": "tb7",
+ "tournament": "Next Gen ATP Finals",
+ "round": "Group Stage",
+ "format": "Best of 3, deciding set: 7-point tiebreak at 6-6",
+ "data_cutoff": "2026-11-14",
+ "forecast_date": "2026-12-10",
+ "performance_revision": "a25669147c97a40d",
+ "data_quality": "LOW",
+ "data_quality_notes": [
+  "Pierluigi Basile: sparse record (1 tour matches, 0 with serve stats in 52w)"
+ ],
+ "recommendation_quality": {
+  "eligible": false,
+  "reasons": [
+   "insufficient player history",
+   "Pierluigi Basile: serve/return statistics missing, future-dated or older than 60 days"
+  ],
+  "policy": "current-performance-v1"
+ },
+ "model": {
+  "version": "v1.1",
+  "package": "1.0.0",
+  "composite_elo_diff": 143.7,
+  "components_elo": {
+   "surface_elo": 258.1,
+   "overall_elo": 282.9,
+   "serve_return": 130.0,
+   "form": 35.8
+  },
+  "weighted_contributions": {
+   "surface_elo": 31.6,
+   "overall_elo": 66.8,
+   "serve_return": 45.4,
+   "form": -0.1
+  },
+  "context_elo": 0.0,
+  "target_bo3_win_prob": 0.6958,
+  "serve_return_implied_spw": {
+   "A": 0.6913,
+   "B": 0.6528
+  },
+  "point_probs": {
+   "A_serve": 0.7013,
+   "B_serve": 0.6421
+  },
+  "point_probs_exact": {
+   "A_serve": 0.7012613520142525,
+   "B_serve": 0.6420608408699994
+  },
+  "hold_probs": {
+   "A": 0.9023,
+   "B": 0.8162
+  },
+  "variation": {
+   "sigma": 0.2509,
+   "rho": -0.0553
+  },
+  "n_sims": 100000,
+  "seed": 20261027
+ },
+ "cross_check": {
+  "p_a": [
+   0.6928,
+   0.6948
+  ],
+  "p_tb": [
+   0.4808,
+   0.4829
+  ],
+  "p_decider": [
+   0.3723,
+   0.37
+  ],
+  "games_mean": [
+   24.412,
+   24.402
+  ],
+  "exp_breaks": [
+   3.639,
+   3.632
+  ],
+  "set_scores": {
+   "0-2": [
+    0.16,
+    0.1604
+   ],
+   "1-2": [
+    0.1472,
+    0.1448
+   ],
+   "2-0": [
+    0.4677,
+    0.4696
+   ],
+   "2-1": [
+    0.2251,
+    0.2252
+   ]
+  },
+  "mc_se_p_a": 0.0015,
+  "max_abs_diff_probs": 0.0024
+ },
+ "drivers": [
+  {
+   "driver": "all-surface Elo",
+   "favours": "Rei Sakamoto",
+   "elo_points": 66.8,
+   "raw_diff": 282.9,
+   "type": "statistical"
+  },
+  {
+   "driver": "opponent-adjusted serve/return quality",
+   "favours": "Rei Sakamoto",
+   "elo_points": 45.4,
+   "raw_diff": 130.0,
+   "type": "statistical"
+  },
+  {
+   "driver": "surface-specific Elo",
+   "favours": "Rei Sakamoto",
+   "elo_points": 31.6,
+   "raw_diff": 258.1,
+   "type": "statistical"
+  },
+  {
+   "driver": "modelled service-point win probability",
+   "A": 0.7013,
+   "B": 0.6421,
+   "type": "model"
+  },
+  {
+   "driver": "tactical/handedness/fatigue/weather",
+   "note": "not modelled unless entered as verified manual context (no fabricated inputs)",
+   "type": "qualitative"
+  }
+ ],
+ "context_inputs": {},
+ "strongest": {
+  "selection": "Rei Sakamoto to win at least one set",
+  "probability": 0.84,
+  "fair_odds": {
+   "decimal": 1.19,
+   "american": "-525"
+  },
+  "confidence": "Low",
+  "main_risk": "Straight-sets result for the opponent; driven by tiebreak/hold variance. Data quality LOW: Pierluigi Basile: sparse record (1 tour matches, 0 with serve stats in 52w)",
+  "candidates": [
+   {
+    "selection": "Rei Sakamoto to win at least one set",
+    "probability": 0.84,
+    "fair_decimal": 1.19
+   },
+   {
+    "selection": "Over 18.5 games",
+    "probability": 0.8117,
+    "fair_decimal": 1.23
+   },
+   {
+    "selection": "Rei Sakamoto to win",
+    "probability": 0.6928,
+    "fair_decimal": 1.44
+   },
+   {
+    "selection": "Pierluigi Basile +4.5 games",
+    "probability": 0.681,
+    "fair_decimal": 1.47
+   },
+   {
+    "selection": "Over 20.5 games",
+    "probability": 0.6524,
+    "fair_decimal": 1.53
+   },
+   {
+    "selection": "No deciding set",
+    "probability": 0.6277,
+    "fair_decimal": 1.59
+   },
+   {
+    "selection": "Under 24.5 games",
+    "probability": 0.571,
+    "fair_decimal": 1.75
+   },
+   {
+    "selection": "Rei Sakamoto -2.5 games",
+    "probability": 0.5629,
+    "fair_decimal": 1.78
+   },
+   {
+    "selection": "Pierluigi Basile to win at least one set",
+    "probability": 0.5323,
+    "fair_decimal": 1.88
+   },
+   {
+    "selection": "No tiebreak",
+    "probability": 0.5192,
+    "fair_decimal": 1.93
+   },
+   {
+    "selection": "Over 22.5 games",
+    "probability": 0.5115,
+    "fair_decimal": 1.96
+   },
+   {
+    "selection": "Under 22.5 games",
+    "probability": 0.4885,
+    "fair_decimal": 2.05
+   },
+   {
+    "selection": "At least one tiebreak",
+    "probability": 0.4808,
+    "fair_decimal": 2.08
+   },
+   {
+    "selection": "Exact sets Rei Sakamoto 2-0 Pierluigi Basile",
+    "probability": 0.4677,
+    "fair_decimal": 2.14
+   },
+   {
+    "selection": "Pierluigi Basile +2.5 games",
+    "probability": 0.4371,
+    "fair_decimal": 2.29
+   }
+  ]
+ },
+ "results_cutoff": "2026-12-09",
+ "freeze": {
+  "frozen_at_utc": "2026-12-10T03:00:20+00:00",
+  "version": 1,
+  "input_hash": "fea6fc4bc0b9a49f",
+  "reason": "initial pre-match forecast",
+  "pre_match": true,
+  "espn_id": "187760",
+  "scheduled_start_utc": "2026-12-10T13:00Z"
+ }
+}

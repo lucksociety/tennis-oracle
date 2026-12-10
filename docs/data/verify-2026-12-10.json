@@ -1,7 +1,7 @@
 {
  "date": "2026-12-10",
- "n": 6,
- "passed": 6,
+ "n": 10,
+ "passed": 10,
  "results": [
   {
    "match": "Martin Landaluce vs Federico Cina",
@@ -40,6 +40,24 @@
    "file": "forecasts/2026-12-10/187751-martin-landaluce-vs-darwin-blanch/v1.json"
   },
   {
+   "match": "Martin Landaluce vs Darwin Blanch",
+   "n_sims": 100000,
+   "seed": 20261027,
+   "mc_se": 0.0016,
+   "max_mc_vs_exact": 0.0039,
+   "reproduction": {
+    "frozen_p_a": 0.5891,
+    "rerun_p_a": 0.5891,
+    "frozen_games_mean": 24.67,
+    "rerun_games_mean": 24.67,
+    "mode": "exact"
+   },
+   "ok": true,
+   "errors": [],
+   "notes": [],
+   "file": "forecasts/2026-12-10/187751-martin-landaluce-vs-darwin-blanch/v2.json"
+  },
+  {
    "match": "Federico Cina vs Joel Josef Schwaerzler",
    "n_sims": 100000,
    "seed": 20261027,
@@ -56,6 +74,24 @@
    "errors": [],
    "notes": [],
    "file": "forecasts/2026-12-10/187754-federico-cina-vs-joel-josef-schwaerzler/v1.json"
+  },
+  {
+   "match": "Federico Cina vs Joel Josef Schwaerzler",
+   "n_sims": 100000,
+   "seed": 20261027,
+   "mc_se": 0.0016,
+   "max_mc_vs_exact": 0.0022,
+   "reproduction": {
+    "frozen_p_a": 0.581,
+    "rerun_p_a": 0.581,
+    "frozen_games_mean": 24.3,
+    "rerun_games_mean": 24.3,
+    "mode": "exact"
+   },
+   "ok": true,
+   "errors": [],
+   "notes": [],
+   "file": "forecasts/2026-12-10/187754-federico-cina-vs-joel-josef-schwaerzler/v2.json"
   },
   {
    "match": "Darwin Blanch vs Joel Josef Schwaerzler",
@@ -110,6 +146,42 @@
    "errors": [],
    "notes": [],
    "file": "forecasts/2026-12-10/187757-moise-kouame-vs-jan-kumstat/v1.json"
+  },
+  {
+   "match": "Moise Kouame vs Jan Kumstat",
+   "n_sims": 100000,
+   "seed": 20261027,
+   "mc_se": 0.0016,
+   "max_mc_vs_exact": 0.0018,
+   "reproduction": {
+    "frozen_p_a": 0.4501,
+    "rerun_p_a": 0.4501,
+    "frozen_games_mean": 24.31,
+    "rerun_games_mean": 24.31,
+    "mode": "exact"
+   },
+   "ok": true,
+   "errors": [],
+   "notes": [],
+   "file": "forecasts/2026-12-10/187757-moise-kouame-vs-jan-kumstat/v2.json"
+  },
+  {
+   "match": "Rei Sakamoto vs Pierluigi Basile",
+   "n_sims": 100000,
+   "seed": 20261027,
+   "mc_se": 0.0015,
+   "max_mc_vs_exact": 0.0024,
+   "reproduction": {
+    "frozen_p_a": 0.6928,
+    "rerun_p_a": 0.6928,
+    "frozen_games_mean": 24.41,
+    "rerun_games_mean": 24.41,
+    "mode": "exact"
+   },
+   "ok": true,
+   "errors": [],
+   "notes": [],
+   "file": "forecasts/2026-12-10/187760-rei-sakamoto-vs-pierluigi-basile/v1.json"
   }
  ]
 }

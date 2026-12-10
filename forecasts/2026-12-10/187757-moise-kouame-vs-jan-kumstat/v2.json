@@ -1,0 +1,635 @@
+{
+ "predicted_winner": "Jan Kumstat",
+ "win_prob": {
+  "A": 0.4501,
+  "B": 0.5499
+ },
+ "win_prob_exact": {
+  "A": 0.45008,
+  "B": 0.54992
+ },
+ "fair_odds": {
+  "A": {
+   "decimal": 2.22,
+   "american": "+122"
+  },
+  "B": {
+   "decimal": 1.82,
+   "american": "-122"
+  }
+ },
+ "set_score_probs": {
+  "0-2": 0.3415,
+  "2-0": 0.2637,
+  "1-2": 0.2084,
+  "2-1": 0.1864
+ },
+ "most_likely_set_score": "0-2",
+ "representative_sets": [
+  "3-6",
+  "4-6"
+ ],
+ "representative_sets_prob": 0.0262,
+ "games": {
+  "mean": 24.31,
+  "median": 23.0,
+  "p10": 17.0,
+  "p90": 33.0,
+  "sd": 6.19,
+  "projected": 23.0,
+  "pmf": {
+   "12": 0.00044,
+   "13": 0.00314,
+   "14": 0.0082,
+   "15": 0.02083,
+   "16": 0.03516,
+   "17": 0.05911,
+   "18": 0.06746,
+   "19": 0.08103,
+   "20": 0.07465,
+   "21": 0.05108,
+   "22": 0.08455,
+   "23": 0.06665,
+   "24": 0.01175,
+   "25": 0.03397,
+   "26": 0.05136,
+   "27": 0.0272,
+   "28": 0.03469,
+   "29": 0.03609,
+   "30": 0.03715,
+   "31": 0.04643,
+   "32": 0.04658,
+   "33": 0.02893,
+   "34": 0.02151,
+   "35": 0.03252,
+   "36": 0.02113,
+   "37": 0.00257,
+   "38": 0.00757,
+   "39": 0.00825
+  }
+ },
+ "games_diff_pmf": {
+  "-12": 0.00029,
+  "-11": 0.00201,
+  "-10": 0.00544,
+  "-9": 0.01327,
+  "-8": 0.02486,
+  "-7": 0.04519,
+  "-6": 0.06312,
+  "-5": 0.08928,
+  "-4": 0.10314,
+  "-3": 0.08695,
+  "-2": 0.06097,
+  "-1": 0.03795,
+  "0": 0.03571,
+  "1": 0.03682,
+  "2": 0.05531,
+  "3": 0.07441,
+  "4": 0.08756,
+  "5": 0.06937,
+  "6": 0.04673,
+  "7": 0.03277,
+  "8": 0.01589,
+  "9": 0.00862,
+  "10": 0.00303,
+  "11": 0.00116,
+  "12": 0.00015
+ },
+ "over_under": [
+  {
+   "line": 17.5,
+   "over": 0.8731,
+   "under": 0.1269
+  },
+  {
+   "line": 18.5,
+   "over": 0.8057,
+   "under": 0.1943
+  },
+  {
+   "line": 19.5,
+   "over": 0.7246,
+   "under": 0.2754
+  },
+  {
+   "line": 20.5,
+   "over": 0.65,
+   "under": 0.35
+  },
+  {
+   "line": 21.5,
+   "over": 0.5989,
+   "under": 0.4011
+  },
+  {
+   "line": 22.5,
+   "over": 0.5143,
+   "under": 0.4857
+  },
+  {
+   "line": 23.5,
+   "over": 0.4477,
+   "under": 0.5523
+  },
+  {
+   "line": 24.5,
+   "over": 0.436,
+   "under": 0.5641
+  },
+  {
+   "line": 25.5,
+   "over": 0.402,
+   "under": 0.598
+  }
+ ],
+ "handicaps": [
+  {
+   "line": 1.5,
+   "A -1.5": 0.395,
+   "B +1.5": 0.605,
+   "B -1.5": 0.4945,
+   "A +1.5": 0.5055
+  },
+  {
+   "line": 2.5,
+   "A -2.5": 0.3397,
+   "B +2.5": 0.6603,
+   "B -2.5": 0.4335,
+   "A +2.5": 0.5665
+  },
+  {
+   "line": 3.5,
+   "A -3.5": 0.2653,
+   "B +3.5": 0.7347,
+   "B -3.5": 0.3466,
+   "A +3.5": 0.6534
+  },
+  {
+   "line": 4.5,
+   "A -4.5": 0.1777,
+   "B +4.5": 0.8223,
+   "B -4.5": 0.2435,
+   "A +4.5": 0.7565
+  },
+  {
+   "line": 5.5,
+   "A -5.5": 0.1084,
+   "B +5.5": 0.8917,
+   "B -5.5": 0.1542,
+   "A +5.5": 0.8458
+  }
+ ],
+ "p_tiebreak": 0.4399,
+ "p_a_wins_set": 0.6585,
+ "p_b_wins_set": 0.7363,
+ "p_decider": 0.3948,
+ "expected_breaks": {
+  "total": 4.38,
+  "by_A": 2.06,
+  "by_B": 2.31
+ },
+ "expected_break_points": {
+  "A_creates": 5.66,
+  "B_creates": 6.16
+ },
+ "final_score": {
+  "A_sets": 0,
+  "B_sets": 2,
+  "sets": [
+   "3-6",
+   "4-6"
+  ],
+  "prob": 0.3415
+ },
+ "match": "Moise Kouame vs Jan Kumstat",
+ "players": {
+  "A": {
+   "id": "atp:213608",
+   "name": "Moise Kouame",
+   "tour": "atp",
+   "hand": "R",
+   "rank": 318.0,
+   "age": 17.74483230663929,
+   "elo": 1558.6,
+   "surface_elo": {
+    "Hard": 1506.8,
+    "Clay": 1536.4,
+    "Grass": 1500.0
+   },
+   "matches_total": 15,
+   "matches_surface": {
+    "Hard": 10,
+    "Clay": 5,
+    "Grass": 0
+   },
+   "last5": [
+    2,
+    3
+   ],
+   "last10": [
+    3,
+    7
+   ],
+   "last20": [
+    5,
+    10
+   ],
+   "last52w": [
+    5,
+    10
+   ],
+   "last52w_surface": [
+    3,
+    7
+   ],
+   "career_surface_wl": [
+    3,
+    7
+   ],
+   "games_won_lost_52w": [
+    177,
+    219
+   ],
+   "sets_won_lost_52w": [
+    16,
+    26
+   ],
+   "avg_opp_elo_last20": 1702.2,
+   "vs_top_opp_52w": [
+    0,
+    1
+   ],
+   "serve_rating": -0.0883,
+   "return_rating": -0.0487,
+   "form_elo": 11.0,
+   "last_match": "2026-12-09",
+   "last_stats_match": "2026-10-21",
+   "stats_52w": {
+    "first_in": 0.592,
+    "first_won": 0.6802,
+    "second_won": 0.4771,
+    "serve_pts_won": 0.5973,
+    "hold": 0.7297,
+    "aces_per_svgm": 0.5225,
+    "df_per_svgm": 0.4865,
+    "bp_saved": 0.6429,
+    "ret_pts_won": 0.3232,
+    "ret_1st_won": 0.2473,
+    "ret_2nd_won": 0.4563,
+    "ret_games_won": 0.0965,
+    "bp_conv": 0.25,
+    "bp_chances_per_retgm": 0.386,
+    "matches_with_stats": 10
+   },
+   "rank_history": [
+    [
+     "2026-02-02",
+     552.0
+    ],
+    [
+     "2026-03-18",
+     385.0
+    ],
+    [
+     "2026-04-05",
+     334.0
+    ],
+    [
+     "2026-05-25",
+     318.0
+    ]
+   ]
+  },
+  "B": {
+   "id": "atp:espn10640",
+   "name": "Jan Kumstat",
+   "tour": "atp",
+   "hand": "U",
+   "rank": null,
+   "age": null,
+   "elo": 1572.3,
+   "surface_elo": {
+    "Hard": 1572.7,
+    "Clay": 1500.0,
+    "Grass": 1500.0
+   },
+   "matches_total": 2,
+   "matches_surface": {
+    "Hard": 2,
+    "Clay": 0,
+    "Grass": 0
+   },
+   "last5": [
+    1,
+    1
+   ],
+   "last10": [
+    1,
+    1
+   ],
+   "last20": [
+    1,
+    1
+   ],
+   "last52w": [
+    1,
+    1
+   ],
+   "last52w_surface": [
+    1,
+    1
+   ],
+   "career_surface_wl": [
+    1,
+    1
+   ],
+   "games_won_lost_52w": [
+    23,
+    21
+   ],
+   "sets_won_lost_52w": [
+    4,
+    2
+   ],
+   "avg_opp_elo_last20": 1713.8,
+   "vs_top_opp_52w": [
+    0,
+    0
+   ],
+   "serve_rating": -0.0032,
+   "return_rating": -0.0514,
+   "form_elo": 9.1,
+   "last_match": "2026-12-09",
+   "last_stats_match": "2026-10-18",
+   "stats_52w": {
+    "first_in": 0.5366,
+    "first_won": 0.7273,
+    "second_won": 0.4737,
+    "serve_pts_won": 0.6098,
+    "hold": 0.7692,
+    "aces_per_svgm": 0.8462,
+    "df_per_svgm": 0.1538,
+    "bp_saved": 0.5,
+    "ret_pts_won": 0.2444,
+    "ret_1st_won": 0.1538,
+    "ret_2nd_won": 0.48,
+    "ret_games_won": 0.0,
+    "bp_conv": 0.0,
+    "bp_chances_per_retgm": 0.1333,
+    "matches_with_stats": 1
+   },
+   "rank_history": []
+  }
+ },
+ "tour": "atp",
+ "surface": "Hard",
+ "indoor": false,
+ "best_of": 3,
+ "final_set_rule": "7-point tiebreak at 6-6",
+ "final_rule": "tb7",
+ "tournament": "Next Gen ATP Finals",
+ "round": "Group Stage",
+ "format": "Best of 3, deciding set: 7-point tiebreak at 6-6",
+ "data_cutoff": "2026-11-14",
+ "forecast_date": "2026-12-10",
+ "performance_revision": "a25669147c97a40d",
+ "data_quality": "LOW",
+ "data_quality_notes": [
+  "Moise Kouame: limited recent/surface sample (15 matches 52w, 10 career on Hard, 10 with stats)",
+  "Jan Kumstat: sparse record (2 tour matches, 1 with serve stats in 52w)"
+ ],
+ "recommendation_quality": {
+  "eligible": false,
+  "reasons": [
+   "insufficient player history"
+  ],
+  "policy": "current-performance-v1"
+ },
+ "model": {
+  "version": "v1.1",
+  "package": "1.0.0",
+  "composite_elo_diff": -33.8,
+  "components_elo": {
+   "surface_elo": -65.9,
+   "overall_elo": -13.7,
+   "serve_return": -64.3,
+   "form": 1.9
+  },
+  "weighted_contributions": {
+   "surface_elo": -8.1,
+   "overall_elo": -3.2,
+   "serve_return": -22.5,
+   "form": -0.0
+  },
+  "context_elo": 0.0,
+  "target_bo3_win_prob": 0.4516,
+  "serve_return_implied_spw": {
+   "A": 0.6406,
+   "B": 0.6593
+  },
+  "point_probs": {
+   "A_serve": 0.6429,
+   "B_serve": 0.657
+  },
+  "point_probs_exact": {
+   "A_serve": 0.6429257152353823,
+   "B_serve": 0.6570429996568495
+  },
+  "hold_probs": {
+   "A": 0.8177,
+   "B": 0.8411
+  },
+  "variation": {
+   "sigma": 0.2509,
+   "rho": -0.0553
+  },
+  "n_sims": 100000,
+  "seed": 20261027
+ },
+ "cross_check": {
+  "p_a": [
+   0.4501,
+   0.4519
+  ],
+  "p_tb": [
+   0.4399,
+   0.4402
+  ],
+  "p_decider": [
+   0.3948,
+   0.3959
+  ],
+  "games_mean": [
+   24.306,
+   24.319
+  ],
+  "exp_breaks": [
+   4.377,
+   4.378
+  ],
+  "set_scores": {
+   "0-2": [
+    0.3415,
+    0.34
+   ],
+   "1-2": [
+    0.2084,
+    0.2081
+   ],
+   "2-0": [
+    0.2637,
+    0.2641
+   ],
+   "2-1": [
+    0.1864,
+    0.1878
+   ]
+  },
+  "mc_se_p_a": 0.0016,
+  "max_abs_diff_probs": 0.0018
+ },
+ "drivers": [
+  {
+   "driver": "opponent-adjusted serve/return quality",
+   "favours": "Jan Kumstat",
+   "elo_points": -22.5,
+   "raw_diff": -64.3,
+   "type": "statistical"
+  },
+  {
+   "driver": "surface-specific Elo",
+   "favours": "Jan Kumstat",
+   "elo_points": -8.1,
+   "raw_diff": -65.9,
+   "type": "statistical"
+  },
+  {
+   "driver": "all-surface Elo",
+   "favours": "Jan Kumstat",
+   "elo_points": -3.2,
+   "raw_diff": -13.7,
+   "type": "statistical"
+  },
+  {
+   "driver": "second-serve points won (52w)",
+   "A": 0.4771,
+   "B": 0.4737,
+   "type": "descriptive"
+  },
+  {
+   "driver": "return points won (52w)",
+   "A": 0.3232,
+   "B": 0.2444,
+   "type": "descriptive"
+  },
+  {
+   "driver": "modelled service-point win probability",
+   "A": 0.6429,
+   "B": 0.657,
+   "type": "model"
+  },
+  {
+   "driver": "tactical/handedness/fatigue/weather",
+   "note": "not modelled unless entered as verified manual context (no fabricated inputs)",
+   "type": "qualitative"
+  }
+ ],
+ "context_inputs": {},
+ "strongest": {
+  "selection": "Over 18.5 games",
+  "probability": 0.8057,
+  "fair_odds": {
+   "decimal": 1.24,
+   "american": "-415"
+  },
+  "confidence": "Low",
+  "main_risk": "Total-games distribution is wide (sd 6.19 games; p10-p90 17-33); a single tiebreak or deciding set swings it. Data quality LOW: Moise Kouame: limited recent/surface sample (15 matches 52w, 10 career on Hard, 10 with stats); Jan Kumstat: sparse record (2 tour matches, 1 with serve stats in 52w)",
+  "candidates": [
+   {
+    "selection": "Over 18.5 games",
+    "probability": 0.8057,
+    "fair_decimal": 1.24
+   },
+   {
+    "selection": "Moise Kouame +4.5 games",
+    "probability": 0.7565,
+    "fair_decimal": 1.32
+   },
+   {
+    "selection": "Jan Kumstat to win at least one set",
+    "probability": 0.7363,
+    "fair_decimal": 1.36
+   },
+   {
+    "selection": "Moise Kouame to win at least one set",
+    "probability": 0.6585,
+    "fair_decimal": 1.52
+   },
+   {
+    "selection": "Over 20.5 games",
+    "probability": 0.65,
+    "fair_decimal": 1.54
+   },
+   {
+    "selection": "No deciding set",
+    "probability": 0.6052,
+    "fair_decimal": 1.65
+   },
+   {
+    "selection": "Moise Kouame +2.5 games",
+    "probability": 0.5665,
+    "fair_decimal": 1.77
+   },
+   {
+    "selection": "Under 24.5 games",
+    "probability": 0.5641,
+    "fair_decimal": 1.77
+   },
+   {
+    "selection": "No tiebreak",
+    "probability": 0.5601,
+    "fair_decimal": 1.79
+   },
+   {
+    "selection": "Jan Kumstat to win",
+    "probability": 0.5499,
+    "fair_decimal": 1.82
+   },
+   {
+    "selection": "Over 22.5 games",
+    "probability": 0.5143,
+    "fair_decimal": 1.94
+   },
+   {
+    "selection": "Under 22.5 games",
+    "probability": 0.4857,
+    "fair_decimal": 2.06
+   },
+   {
+    "selection": "Moise Kouame to win",
+    "probability": 0.4501,
+    "fair_decimal": 2.22
+   },
+   {
+    "selection": "At least one tiebreak",
+    "probability": 0.4399,
+    "fair_decimal": 2.27
+   },
+   {
+    "selection": "Over 24.5 games",
+    "probability": 0.436,
+    "fair_decimal": 2.29
+   }
+  ]
+ },
+ "results_cutoff": "2026-12-09",
+ "freeze": {
+  "frozen_at_utc": "2026-12-10T03:00:21+00:00",
+  "version": 2,
+  "input_hash": "273d2b8ca91243ae",
+  "reason": "performance inputs or format refreshed (results through 2026-12-09)",
+  "pre_match": true,
+  "espn_id": "187757",
+  "scheduled_start_utc": "2026-12-10T14:30Z"
+ }
+}

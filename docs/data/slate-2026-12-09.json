@@ -1,7 +1,7 @@
 {
  "date": "2026-12-09",
  "timezone": "America/New_York",
- "generated_at_utc": "2026-12-09T11:20:42+00:00",
+ "generated_at_utc": "2026-12-10T03:00:18+00:00",
  "source": "ESPN public scoreboard API (site.api.espn.com/apis/site/v2/sports/tennis/atp/scoreboard) - fixtures/results only; odds/prediction fields stripped",
  "model_version": "v1.1",
  "matches": [
@@ -12,9 +12,9 @@
    "venue": "Centre Court, Reggio Calabria, Italy",
    "round": "Group Stage",
    "court": "Centre Court",
-   "start_utc": "2026-12-09T13:00Z",
-   "status": "STATUS_SCHEDULED",
-   "completed": false,
+   "start_utc": "2026-12-09T13:10Z",
+   "status": "STATUS_FINAL",
+   "completed": true,
    "players": [
     {
      "name": "Moise Kouame",
@@ -22,7 +22,7 @@
     },
     {
      "name": "Pierluigi Basile",
-     "id": null
+     "id": "atp:espn15203"
     }
    ],
    "surface": "Hard",
@@ -30,9 +30,32 @@
    "indoor": null,
    "best_of": 3,
    "final_rule": "tb7",
-   "result": null,
-   "forecast": null,
-   "note": "player(s) not in rating database (no tour-level history) - no forecast"
+   "result": {
+    "winner": 0,
+    "sets": [
+     [
+      2,
+      4
+     ],
+     [
+      2,
+      4
+     ],
+     [
+      4,
+      1
+     ],
+     [
+      4,
+      3
+     ],
+     [
+      4,
+      3
+     ]
+    ]
+   },
+   "forecast": null
   },
   {
    "espn_id": "187759",
@@ -41,9 +64,9 @@
    "venue": "Centre Court, Reggio Calabria, Italy",
    "round": "Group Stage",
    "court": "Centre Court",
-   "start_utc": "2026-12-09T14:30Z",
-   "status": "STATUS_SCHEDULED",
-   "completed": false,
+   "start_utc": "2026-12-09T15:45Z",
+   "status": "STATUS_FINAL",
+   "completed": true,
    "players": [
     {
      "name": "Rei Sakamoto",
@@ -59,7 +82,23 @@
    "indoor": null,
    "best_of": 3,
    "final_rule": "tb7",
-   "result": null,
+   "result": {
+    "winner": 1,
+    "sets": [
+     [
+      1,
+      4
+     ],
+     [
+      1,
+      4
+     ],
+     [
+      1,
+      4
+     ]
+    ]
+   },
    "forecast": {
     "frozen_version": 1,
     "frozen_at_utc": "2026-12-08T10:55:45+00:00",
@@ -178,9 +217,9 @@
    "venue": "Centre Court, Reggio Calabria, Italy",
    "round": "Group Stage",
    "court": "Centre Court",
-   "start_utc": "2026-12-09T18:30Z",
-   "status": "STATUS_SCHEDULED",
-   "completed": false,
+   "start_utc": "2026-12-09T18:35Z",
+   "status": "STATUS_FINAL",
+   "completed": true,
    "players": [
     {
      "name": "Federico Cina",
@@ -196,7 +235,27 @@
    "indoor": null,
    "best_of": 3,
    "final_rule": "tb7",
-   "result": null,
+   "result": {
+    "winner": 1,
+    "sets": [
+     [
+      4,
+      2
+     ],
+     [
+      2,
+      4
+     ],
+     [
+      2,
+      4
+     ],
+     [
+      3,
+      4
+     ]
+    ]
+   },
    "forecast": {
     "frozen_version": 1,
     "frozen_at_utc": "2026-12-08T10:55:47+00:00",
@@ -315,9 +374,9 @@
    "venue": "Centre Court, Reggio Calabria, Italy",
    "round": "Group Stage",
    "court": "Centre Court",
-   "start_utc": "2026-12-09T20:00Z",
-   "status": "STATUS_SCHEDULED",
-   "completed": false,
+   "start_utc": "2026-12-09T20:40Z",
+   "status": "STATUS_FINAL",
+   "completed": true,
    "players": [
     {
      "name": "Martin Landaluce",
@@ -333,7 +392,23 @@
    "indoor": null,
    "best_of": 3,
    "final_rule": "tb7",
-   "result": null,
+   "result": {
+    "winner": 0,
+    "sets": [
+     [
+      4,
+      1
+     ],
+     [
+      4,
+      2
+     ],
+     [
+      4,
+      2
+     ]
+    ]
+   },
    "forecast": {
     "frozen_version": 1,
     "frozen_at_utc": "2026-12-08T10:55:48+00:00",
