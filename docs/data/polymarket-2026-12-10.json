@@ -1,7 +1,7 @@
 {
  "date": "2026-12-10",
- "snapshot_at_utc": "2026-12-10T03:00:41Z",
- "snapshot_path": "market_snapshots/2026-12-10/20261210T030041Z.json",
+ "snapshot_at_utc": "2026-12-10T19:42:22Z",
+ "snapshot_path": "market_snapshots/2026-12-10/20261210T194222Z.json",
  "source": "Polymarket Gamma API (gamma-api.polymarket.com; best bid/ask per market)",
  "errors": [],
  "bets_paused": true,
@@ -10,13 +10,11 @@
  "matches": [
   {
    "espn_id": "187760",
-   "event_id": "POLY-1523204",
-   "event_title": "Next Gen ATP Finals, Group B: Rei Sakamoto vs Pierluigi Basile",
-   "model_p_a": 0.6928,
-   "market_p_a": 0.74,
-   "status": "input_quality",
+   "event_id": null,
+   "event_title": null,
+   "status": "no_market",
    "best": null,
-   "verdict": "NO BET (current performance inputs not verified)",
+   "verdict": "NO BET (no market)",
    "outcomes": []
   },
   {
@@ -33,7 +31,7 @@
    "event_id": "POLY-1523202",
    "event_title": "Next Gen ATP Finals, Group A: Federico Cina vs Joel Schwaerzler",
    "model_p_a": 0.581,
-   "market_p_a": 0.625,
+   "market_p_a": null,
    "status": "input_quality",
    "best": null,
    "verdict": "NO BET (current performance inputs not verified)",
@@ -43,8 +41,8 @@
    "espn_id": "187751",
    "event_id": "POLY-1523207",
    "event_title": "Next Gen ATP Finals, Group A: Martin Landaluce vs Darwin Blanch",
-   "model_p_a": 0.5891,
-   "market_p_a": 0.575,
+   "model_p_a": 0.5886,
+   "market_p_a": 0.635,
    "status": "input_quality",
    "best": null,
    "verdict": "NO BET (current performance inputs not verified)",

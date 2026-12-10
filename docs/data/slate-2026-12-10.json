@@ -1,7 +1,7 @@
 {
  "date": "2026-12-10",
  "timezone": "America/New_York",
- "generated_at_utc": "2026-12-10T03:00:24+00:00",
+ "generated_at_utc": "2026-12-10T19:41:42+00:00",
  "source": "ESPN public scoreboard API (site.api.espn.com/apis/site/v2/sports/tennis/atp/scoreboard) - fixtures/results only; odds/prediction fields stripped",
  "model_version": "v1.1",
  "matches": [
@@ -12,9 +12,9 @@
    "venue": "Centre Court, Reggio Calabria, Italy",
    "round": "Group Stage",
    "court": "Centre Court",
-   "start_utc": "2026-12-10T13:00Z",
-   "status": "STATUS_SCHEDULED",
-   "completed": false,
+   "start_utc": "2026-12-10T13:05Z",
+   "status": "STATUS_FINAL",
+   "completed": true,
    "players": [
     {
      "name": "Rei Sakamoto",
@@ -30,7 +30,23 @@
    "indoor": null,
    "best_of": 3,
    "final_rule": "tb7",
-   "result": null,
+   "result": {
+    "winner": 0,
+    "sets": [
+     [
+      4,
+      3
+     ],
+     [
+      4,
+      2
+     ],
+     [
+      4,
+      1
+     ]
+    ]
+   },
    "forecast": {
     "frozen_version": 1,
     "frozen_at_utc": "2026-12-10T03:00:20+00:00",
@@ -150,9 +166,9 @@
    "venue": "Centre Court, Reggio Calabria, Italy",
    "round": "Group Stage",
    "court": "Centre Court",
-   "start_utc": "2026-12-10T14:30Z",
-   "status": "STATUS_SCHEDULED",
-   "completed": false,
+   "start_utc": "2026-12-10T14:35Z",
+   "status": "STATUS_FINAL",
+   "completed": true,
    "players": [
     {
      "name": "Moise Kouame",
@@ -168,7 +184,23 @@
    "indoor": null,
    "best_of": 3,
    "final_rule": "tb7",
-   "result": null,
+   "result": {
+    "winner": 1,
+    "sets": [
+     [
+      0,
+      4
+     ],
+     [
+      1,
+      4
+     ],
+     [
+      2,
+      4
+     ]
+    ]
+   },
    "forecast": {
     "frozen_version": 2,
     "frozen_at_utc": "2026-12-10T03:00:21+00:00",
@@ -287,8 +319,8 @@
    "venue": "Centre Court, Reggio Calabria, Italy",
    "round": "Group Stage",
    "court": "Centre Court",
-   "start_utc": "2026-12-10T18:30Z",
-   "status": "STATUS_SCHEDULED",
+   "start_utc": "2026-12-10T18:35Z",
+   "status": "STATUS_IN_PROGRESS",
    "completed": false,
    "players": [
     {
@@ -445,14 +477,14 @@
    "final_rule": "tb7",
    "result": null,
    "forecast": {
-    "frozen_version": 2,
-    "frozen_at_utc": "2026-12-10T03:00:24+00:00",
-    "path": "forecasts/2026-12-10/187751-martin-landaluce-vs-darwin-blanch/v2.json",
+    "frozen_version": 3,
+    "frozen_at_utc": "2026-12-10T19:41:42+00:00",
+    "path": "forecasts/2026-12-10/187751-martin-landaluce-vs-darwin-blanch/v3.json",
     "model_version": "v1.1",
     "predicted_winner": "Martin Landaluce",
     "win_prob": {
-     "A": 0.5891,
-     "B": 0.4109
+     "A": 0.5886,
+     "B": 0.4114
     },
     "most_likely_set_score": "2-0",
     "final_score": {
@@ -462,9 +494,9 @@
       "6-4",
       "6-4"
      ],
-     "prob": 0.3749
+     "prob": 0.3737
     },
-    "games_mean": 24.67,
+    "games_mean": 24.7,
     "strongest": {
      "selection": "Over 18.5 games",
      "probability": 0.8298,
@@ -482,78 +514,78 @@
     "games_projected": 23.0,
     "dist": {
      "win_prob": {
-      "A": 0.5891,
-      "B": 0.4109
+      "A": 0.5886,
+      "B": 0.4114
      },
      "set_score_probs": {
-      "2-0": 0.3749,
-      "0-2": 0.2329,
-      "2-1": 0.2142,
-      "1-2": 0.1779
+      "2-0": 0.3737,
+      "0-2": 0.2312,
+      "2-1": 0.215,
+      "1-2": 0.1802
      },
      "games_pmf": {
       "12": 0.00022,
       "13": 0.00203,
       "14": 0.0063,
-      "15": 0.01661,
-      "16": 0.02904,
-      "17": 0.05288,
-      "18": 0.06313,
-      "19": 0.08011,
-      "20": 0.07529,
-      "21": 0.05118,
-      "22": 0.09028,
-      "23": 0.07388,
-      "24": 0.00964,
-      "25": 0.03414,
-      "26": 0.0578,
-      "27": 0.02331,
-      "28": 0.03195,
-      "29": 0.03271,
-      "30": 0.03508,
-      "31": 0.04566,
-      "32": 0.04776,
-      "33": 0.03056,
-      "34": 0.02278,
-      "35": 0.0375,
-      "36": 0.02728,
-      "37": 0.00224,
-      "38": 0.00862,
-      "39": 0.01202
+      "15": 0.01657,
+      "16": 0.02893,
+      "17": 0.05289,
+      "18": 0.06328,
+      "19": 0.08007,
+      "20": 0.07518,
+      "21": 0.0513,
+      "22": 0.08969,
+      "23": 0.07309,
+      "24": 0.00942,
+      "25": 0.03332,
+      "26": 0.05717,
+      "27": 0.02483,
+      "28": 0.03112,
+      "29": 0.03361,
+      "30": 0.03481,
+      "31": 0.04414,
+      "32": 0.04815,
+      "33": 0.03108,
+      "34": 0.02252,
+      "35": 0.03739,
+      "36": 0.0283,
+      "37": 0.00273,
+      "38": 0.00922,
+      "39": 0.01264
      },
      "games_diff_pmf": {
       "-12": 6e-05,
-      "-11": 0.00048,
-      "-10": 0.00191,
-      "-9": 0.00533,
-      "-8": 0.01009,
-      "-7": 0.02355,
-      "-6": 0.03688,
-      "-5": 0.06056,
-      "-4": 0.08102,
-      "-3": 0.07498,
-      "-2": 0.0591,
-      "-1": 0.03696,
-      "0": 0.03732,
-      "1": 0.04096,
-      "2": 0.07049,
-      "3": 0.0969,
-      "4": 0.11544,
-      "5": 0.09562,
-      "6": 0.06538,
-      "7": 0.04573,
-      "8": 0.02276,
-      "9": 0.01221,
-      "10": 0.00456,
+      "-11": 0.00049,
+      "-10": 0.00187,
+      "-9": 0.00531,
+      "-8": 0.00998,
+      "-7": 0.02366,
+      "-6": 0.03697,
+      "-5": 0.06088,
+      "-4": 0.07949,
+      "-3": 0.07476,
+      "-2": 0.0593,
+      "-1": 0.03841,
+      "0": 0.03784,
+      "1": 0.04055,
+      "2": 0.07068,
+      "3": 0.09696,
+      "4": 0.1155,
+      "5": 0.09522,
+      "6": 0.06499,
+      "7": 0.04578,
+      "8": 0.02286,
+      "9": 0.01212,
+      "10": 0.00461,
       "11": 0.00155,
       "12": 0.00016
      },
-     "p_tiebreak": 0.4866,
-     "p_decider": 0.3921
+     "p_tiebreak": 0.4835,
+     "p_decider": 0.3951
     },
     "n_sims": 100000,
     "seed": 20261027,
-    "cross_check_max_diff": 0.0039
+    "cross_check_max_diff": 0.0041
    }
   }
  ]

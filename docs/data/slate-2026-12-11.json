@@ -1,0 +1,558 @@
+{
+ "date": "2026-12-11",
+ "timezone": "America/New_York",
+ "generated_at_utc": "2026-12-10T19:41:51+00:00",
+ "source": "ESPN public scoreboard API (site.api.espn.com/apis/site/v2/sports/tennis/atp/scoreboard) - fixtures/results only; odds/prediction fields stripped",
+ "model_version": "v1.1",
+ "matches": [
+  {
+   "espn_id": "187750",
+   "tour": "atp",
+   "tournament": "Next Gen ATP Finals",
+   "venue": "Centre Court, Reggio Calabria, Italy",
+   "round": "Group Stage",
+   "court": "",
+   "start_utc": "2026-12-11T05:00Z",
+   "status": "STATUS_SCHEDULED",
+   "completed": false,
+   "players": [
+    {
+     "name": "Martin Landaluce",
+     "id": "atp:212021"
+    },
+    {
+     "name": "Federico Cina",
+     "id": "atp:210748"
+    }
+   ],
+   "surface": "Hard",
+   "surface_source": "assumed",
+   "indoor": null,
+   "best_of": 3,
+   "final_rule": "tb7",
+   "result": null,
+   "forecast": {
+    "frozen_version": 1,
+    "frozen_at_utc": "2026-12-10T19:41:45+00:00",
+    "path": "forecasts/2026-12-11/187750-martin-landaluce-vs-federico-cina/v1.json",
+    "model_version": "v1.1",
+    "predicted_winner": "Martin Landaluce",
+    "win_prob": {
+     "A": 0.5334,
+     "B": 0.4666
+    },
+    "most_likely_set_score": "2-0",
+    "final_score": {
+     "A_sets": 2,
+     "B_sets": 0,
+     "sets": [
+      "6-4",
+      "6-4"
+     ],
+     "prob": 0.3262
+    },
+    "games_mean": 24.63,
+    "strongest": {
+     "selection": "Over 18.5 games",
+     "probability": 0.8267,
+     "confidence": "Medium"
+    },
+    "data_quality": "MEDIUM",
+    "recommendation_quality": {
+     "eligible": false,
+     "reasons": [
+      "Martin Landaluce: serve/return statistics missing, future-dated or older than 60 days"
+     ],
+     "policy": "current-performance-v1"
+    },
+    "games_projected": 23.0,
+    "dist": {
+     "win_prob": {
+      "A": 0.5334,
+      "B": 0.4666
+     },
+     "set_score_probs": {
+      "2-0": 0.3262,
+      "0-2": 0.273,
+      "2-1": 0.2072,
+      "1-2": 0.1936
+     },
+     "games_pmf": {
+      "12": 0.00024,
+      "13": 0.00238,
+      "14": 0.00642,
+      "15": 0.01724,
+      "16": 0.02921,
+      "17": 0.05393,
+      "18": 0.06391,
+      "19": 0.07922,
+      "20": 0.07564,
+      "21": 0.05066,
+      "22": 0.08959,
+      "23": 0.07054,
+      "24": 0.00944,
+      "25": 0.03452,
+      "26": 0.0545,
+      "27": 0.02529,
+      "28": 0.03343,
+      "29": 0.03565,
+      "30": 0.03654,
+      "31": 0.04765,
+      "32": 0.04821,
+      "33": 0.02987,
+      "34": 0.02343,
+      "35": 0.0356,
+      "36": 0.02548,
+      "37": 0.0026,
+      "38": 0.00814,
+      "39": 0.01067
+     },
+     "games_diff_pmf": {
+      "-12": 0.00011,
+      "-11": 0.00096,
+      "-10": 0.00268,
+      "-9": 0.00733,
+      "-8": 0.01481,
+      "-7": 0.03192,
+      "-6": 0.04629,
+      "-5": 0.07107,
+      "-4": 0.09232,
+      "-3": 0.07925,
+      "-2": 0.06112,
+      "-1": 0.03916,
+      "0": 0.03732,
+      "1": 0.04087,
+      "2": 0.06446,
+      "3": 0.0889,
+      "4": 0.10402,
+      "5": 0.0838,
+      "6": 0.05809,
+      "7": 0.04029,
+      "8": 0.01885,
+      "9": 0.01084,
+      "10": 0.00398,
+      "11": 0.00143,
+      "12": 0.00013
+     },
+     "p_tiebreak": 0.4722,
+     "p_decider": 0.4008
+    },
+    "n_sims": 100000,
+    "seed": 20261027,
+    "cross_check_max_diff": 0.0029
+   }
+  },
+  {
+   "espn_id": "187755",
+   "tour": "atp",
+   "tournament": "Next Gen ATP Finals",
+   "venue": "Centre Court, Reggio Calabria, Italy",
+   "round": "Group Stage",
+   "court": "",
+   "start_utc": "2026-12-11T05:00Z",
+   "status": "STATUS_SCHEDULED",
+   "completed": false,
+   "players": [
+    {
+     "name": "Darwin Blanch",
+     "id": "atp:210464"
+    },
+    {
+     "name": "Joel Josef Schwaerzler",
+     "id": "atp:espn11457"
+    }
+   ],
+   "surface": "Hard",
+   "surface_source": "assumed",
+   "indoor": null,
+   "best_of": 3,
+   "final_rule": "tb7",
+   "result": null,
+   "forecast": {
+    "frozen_version": 1,
+    "frozen_at_utc": "2026-12-10T19:41:47+00:00",
+    "path": "forecasts/2026-12-11/187755-darwin-blanch-vs-joel-josef-schwaerzler/v1.json",
+    "model_version": "v1.1",
+    "predicted_winner": "Darwin Blanch",
+    "win_prob": {
+     "A": 0.5267,
+     "B": 0.4733
+    },
+    "most_likely_set_score": "2-0",
+    "final_score": {
+     "A_sets": 2,
+     "B_sets": 0,
+     "sets": [
+      "6-4",
+      "6-4"
+     ],
+     "prob": 0.3206
+    },
+    "games_mean": 24.57,
+    "strongest": {
+     "selection": "Over 18.5 games",
+     "probability": 0.8239,
+     "confidence": "Low"
+    },
+    "data_quality": "LOW",
+    "recommendation_quality": {
+     "eligible": false,
+     "reasons": [
+      "insufficient player history",
+      "Darwin Blanch: serve/return statistics missing, future-dated or older than 60 days",
+      "Joel Josef Schwaerzler: serve/return statistics missing, future-dated or older than 60 days"
+     ],
+     "policy": "current-performance-v1"
+    },
+    "games_projected": 23.0,
+    "dist": {
+     "win_prob": {
+      "A": 0.5267,
+      "B": 0.4733
+     },
+     "set_score_probs": {
+      "2-0": 0.3206,
+      "0-2": 0.2797,
+      "2-1": 0.2061,
+      "1-2": 0.1936
+     },
+     "games_pmf": {
+      "12": 0.00041,
+      "13": 0.0024,
+      "14": 0.00674,
+      "15": 0.01745,
+      "16": 0.02996,
+      "17": 0.05535,
+      "18": 0.06384,
+      "19": 0.08092,
+      "20": 0.07539,
+      "21": 0.05086,
+      "22": 0.08768,
+      "23": 0.07131,
+      "24": 0.01005,
+      "25": 0.03413,
+      "26": 0.05306,
+      "27": 0.02633,
+      "28": 0.03378,
+      "29": 0.03532,
+      "30": 0.03671,
+      "31": 0.04583,
+      "32": 0.04882,
+      "33": 0.03008,
+      "34": 0.02192,
+      "35": 0.03639,
+      "36": 0.02447,
+      "37": 0.0026,
+      "38": 0.0082,
+      "39": 0.01
+     },
+     "games_diff_pmf": {
+      "-12": 0.00022,
+      "-11": 0.00098,
+      "-10": 0.00299,
+      "-9": 0.00786,
+      "-8": 0.01519,
+      "-7": 0.03349,
+      "-6": 0.04852,
+      "-5": 0.07315,
+      "-4": 0.08978,
+      "-3": 0.08158,
+      "-2": 0.0614,
+      "-1": 0.03951,
+      "0": 0.03742,
+      "1": 0.0402,
+      "2": 0.06239,
+      "3": 0.08615,
+      "4": 0.10233,
+      "5": 0.08374,
+      "6": 0.05731,
+      "7": 0.04015,
+      "8": 0.01933,
+      "9": 0.01073,
+      "10": 0.00396,
+      "11": 0.00143,
+      "12": 0.00019
+     },
+     "p_tiebreak": 0.4677,
+     "p_decider": 0.3997
+    },
+    "n_sims": 100000,
+    "seed": 20261027,
+    "cross_check_max_diff": 0.0023
+   }
+  },
+  {
+   "espn_id": "187756",
+   "tour": "atp",
+   "tournament": "Next Gen ATP Finals",
+   "venue": "Centre Court, Reggio Calabria, Italy",
+   "round": "Group Stage",
+   "court": "",
+   "start_utc": "2026-12-11T05:00Z",
+   "status": "STATUS_SCHEDULED",
+   "completed": false,
+   "players": [
+    {
+     "name": "Moise Kouame",
+     "id": "atp:213608"
+    },
+    {
+     "name": "Rei Sakamoto",
+     "id": "atp:210536"
+    }
+   ],
+   "surface": "Hard",
+   "surface_source": "assumed",
+   "indoor": null,
+   "best_of": 3,
+   "final_rule": "tb7",
+   "result": null,
+   "forecast": {
+    "frozen_version": 1,
+    "frozen_at_utc": "2026-12-10T19:41:49+00:00",
+    "path": "forecasts/2026-12-11/187756-moise-kouame-vs-rei-sakamoto/v1.json",
+    "model_version": "v1.1",
+    "predicted_winner": "Rei Sakamoto",
+    "win_prob": {
+     "A": 0.2834,
+     "B": 0.7166
+    },
+    "most_likely_set_score": "0-2",
+    "final_score": {
+     "A_sets": 0,
+     "B_sets": 2,
+     "sets": [
+      "3-6",
+      "4-6"
+     ],
+     "prob": 0.4927
+    },
+    "games_mean": 24.1,
+    "strongest": {
+     "selection": "Rei Sakamoto to win at least one set",
+     "probability": 0.8514,
+     "confidence": "Medium"
+    },
+    "data_quality": "MEDIUM",
+    "recommendation_quality": {
+     "eligible": true,
+     "reasons": [],
+     "policy": "current-performance-v1"
+    },
+    "games_projected": 22.0,
+    "dist": {
+     "win_prob": {
+      "A": 0.2834,
+      "B": 0.7166
+     },
+     "set_score_probs": {
+      "0-2": 0.4927,
+      "1-2": 0.2239,
+      "2-0": 0.1486,
+      "2-1": 0.1348
+     },
+     "games_pmf": {
+      "12": 0.00053,
+      "13": 0.00392,
+      "14": 0.01022,
+      "15": 0.02245,
+      "16": 0.03684,
+      "17": 0.0617,
+      "18": 0.06956,
+      "19": 0.08441,
+      "20": 0.07845,
+      "21": 0.05171,
+      "22": 0.08812,
+      "23": 0.07229,
+      "24": 0.009,
+      "25": 0.0321,
+      "26": 0.05299,
+      "27": 0.02215,
+      "28": 0.02809,
+      "29": 0.02982,
+      "30": 0.03216,
+      "31": 0.04129,
+      "32": 0.04431,
+      "33": 0.02722,
+      "34": 0.01983,
+      "35": 0.03432,
+      "36": 0.02519,
+      "37": 0.00233,
+      "38": 0.00796,
+      "39": 0.01104
+     },
+     "games_diff_pmf": {
+      "-12": 0.0005,
+      "-11": 0.00361,
+      "-10": 0.00973,
+      "-9": 0.02144,
+      "-8": 0.03642,
+      "-7": 0.06722,
+      "-6": 0.09033,
+      "-5": 0.11908,
+      "-4": 0.13602,
+      "-3": 0.10715,
+      "-2": 0.07066,
+      "-1": 0.03881,
+      "0": 0.0338,
+      "1": 0.03224,
+      "2": 0.04493,
+      "3": 0.05391,
+      "4": 0.05432,
+      "5": 0.03879,
+      "6": 0.02067,
+      "7": 0.01219,
+      "8": 0.00509,
+      "9": 0.00197,
+      "10": 0.00075,
+      "11": 0.00034,
+      "12": 3e-05
+     },
+     "p_tiebreak": 0.4611,
+     "p_decider": 0.3588
+    },
+    "n_sims": 100000,
+    "seed": 20261027,
+    "cross_check_max_diff": 0.0021
+   }
+  },
+  {
+   "espn_id": "187761",
+   "tour": "atp",
+   "tournament": "Next Gen ATP Finals",
+   "venue": "Centre Court, Reggio Calabria, Italy",
+   "round": "Group Stage",
+   "court": "",
+   "start_utc": "2026-12-11T05:00Z",
+   "status": "STATUS_SCHEDULED",
+   "completed": false,
+   "players": [
+    {
+     "name": "Jan Kumstat",
+     "id": "atp:espn10640"
+    },
+    {
+     "name": "Pierluigi Basile",
+     "id": "atp:espn15203"
+    }
+   ],
+   "surface": "Hard",
+   "surface_source": "assumed",
+   "indoor": null,
+   "best_of": 3,
+   "final_rule": "tb7",
+   "result": null,
+   "forecast": {
+    "frozen_version": 1,
+    "frozen_at_utc": "2026-12-10T19:41:51+00:00",
+    "path": "forecasts/2026-12-11/187761-jan-kumstat-vs-pierluigi-basile/v1.json",
+    "model_version": "v1.1",
+    "predicted_winner": "Jan Kumstat",
+    "win_prob": {
+     "A": 0.583,
+     "B": 0.417
+    },
+    "most_likely_set_score": "2-0",
+    "final_score": {
+     "A_sets": 2,
+     "B_sets": 0,
+     "sets": [
+      "6-4",
+      "6-4"
+     ],
+     "prob": 0.3715
+    },
+    "games_mean": 24.34,
+    "strongest": {
+     "selection": "Over 18.5 games",
+     "probability": 0.8072,
+     "confidence": "Low"
+    },
+    "data_quality": "LOW",
+    "recommendation_quality": {
+     "eligible": false,
+     "reasons": [
+      "insufficient player history",
+      "Pierluigi Basile: serve/return statistics missing, future-dated or older than 60 days"
+     ],
+     "policy": "current-performance-v1"
+    },
+    "games_projected": 23.0,
+    "dist": {
+     "win_prob": {
+      "A": 0.583,
+      "B": 0.417
+     },
+     "set_score_probs": {
+      "2-0": 0.3715,
+      "0-2": 0.2372,
+      "2-1": 0.2114,
+      "1-2": 0.1799
+     },
+     "games_pmf": {
+      "12": 0.00036,
+      "13": 0.00287,
+      "14": 0.00757,
+      "15": 0.01984,
+      "16": 0.03416,
+      "17": 0.0598,
+      "18": 0.06818,
+      "19": 0.08156,
+      "20": 0.0772,
+      "21": 0.05031,
+      "22": 0.08454,
+      "23": 0.06685,
+      "24": 0.0111,
+      "25": 0.03341,
+      "26": 0.05319,
+      "27": 0.02669,
+      "28": 0.03216,
+      "29": 0.03494,
+      "30": 0.03688,
+      "31": 0.0449,
+      "32": 0.04668,
+      "33": 0.02955,
+      "34": 0.02154,
+      "35": 0.03257,
+      "36": 0.0236,
+      "37": 0.00229,
+      "38": 0.00783,
+      "39": 0.00943
+     },
+     "games_diff_pmf": {
+      "-12": 9e-05,
+      "-11": 0.00072,
+      "-10": 0.00234,
+      "-9": 0.00671,
+      "-8": 0.01301,
+      "-7": 0.02784,
+      "-6": 0.04074,
+      "-5": 0.06295,
+      "-4": 0.07958,
+      "-3": 0.07177,
+      "-2": 0.05505,
+      "-1": 0.03666,
+      "0": 0.03695,
+      "1": 0.03971,
+      "2": 0.06409,
+      "3": 0.08818,
+      "4": 0.11106,
+      "5": 0.09318,
+      "6": 0.07037,
+      "7": 0.05087,
+      "8": 0.02593,
+      "9": 0.01426,
+      "10": 0.00551,
+      "11": 0.00216,
+      "12": 0.00027
+     },
+     "p_tiebreak": 0.4466,
+     "p_decider": 0.3913
+    },
+    "n_sims": 100000,
+    "seed": 20261027,
+    "cross_check_max_diff": 0.0035
+   }
+  }
+ ]
+}

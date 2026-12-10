@@ -1,0 +1,54 @@
+{
+ "date": "2026-12-11",
+ "snapshot_at_utc": "2026-12-10T19:42:22Z",
+ "snapshot_path": "market_snapshots/2026-12-11/20261210T194222Z.json",
+ "source": "Polymarket Gamma API (gamma-api.polymarket.com; best bid/ask per market)",
+ "errors": [],
+ "bets_paused": true,
+ "rule": "BETS PAUSED: no outcome is recommended while the model trails the market on settled matches. Candidate rule (would_qualify) = highest EV per $1 among outcomes with model prob > 50% AND edge > 0 (edge = model prob - ask incl. the Polymarket taker fee rate*p*(1-p)); otherwise NO BET",
+ "note": "Prices are compared with forecasts frozen BEFORE the snapshot; they are never model inputs.",
+ "matches": [
+  {
+   "espn_id": "187750",
+   "event_id": "POLY-1523206",
+   "event_title": "Next Gen ATP Finals, Group A: Martin Landaluce vs Federico Cina",
+   "model_p_a": 0.5334,
+   "market_p_a": null,
+   "status": "input_quality",
+   "best": null,
+   "verdict": "NO BET (current performance inputs not verified)",
+   "outcomes": []
+  },
+  {
+   "espn_id": "187755",
+   "event_id": "POLY-1523203",
+   "event_title": "Next Gen ATP Finals, Group A: Darwin Blanch vs Joel Schwaerzler",
+   "model_p_a": 0.5267,
+   "market_p_a": 0.655,
+   "status": "input_quality",
+   "best": null,
+   "verdict": "NO BET (current performance inputs not verified)",
+   "outcomes": []
+  },
+  {
+   "espn_id": "187756",
+   "event_id": null,
+   "event_title": null,
+   "status": "no_market",
+   "best": null,
+   "verdict": "NO BET (no market)",
+   "outcomes": []
+  },
+  {
+   "espn_id": "187761",
+   "event_id": "POLY-1523205",
+   "event_title": "Next Gen ATP Finals, Group B: Jan Kumstat vs Pierluigi Basile",
+   "model_p_a": 0.583,
+   "market_p_a": 0.805,
+   "status": "input_quality",
+   "best": null,
+   "verdict": "NO BET (current performance inputs not verified)",
+   "outcomes": []
+  }
+ ]
+}

@@ -1,38 +1,38 @@
 {
- "generated_at_utc": "2026-12-10T03:00:42+00:00",
+ "generated_at_utc": "2026-12-10T19:42:24+00:00",
  "summary": {
-  "n": 179,
-  "brier": 0.2230054556424581,
-  "log_loss": 0.6406718883704375,
-  "accuracy": 0.6312849162011173,
-  "games_mae": 5.126480446927374,
-  "exact_sets_accuracy": 0.43575418994413406,
-  "tiebreak_brier": 0.23863294910614527
+  "n": 181,
+  "brier": 0.22218198016574586,
+  "log_loss": 0.6389243136768542,
+  "accuracy": 0.6353591160220995,
+  "games_mae": 5.1566850828729285,
+  "exact_sets_accuracy": 0.430939226519337,
+  "tiebreak_brier": 0.23834242287292817
  },
- "n": 179,
+ "n": 181,
  "overall": {
-  "n": 179,
-  "brier": 0.2230054556424581,
-  "log_loss": 0.6406718883704375,
-  "accuracy": 0.6312849162011173
+  "n": 181,
+  "brier": 0.22218198016574586,
+  "log_loss": 0.6389243136768542,
+  "accuracy": 0.6353591160220995
  },
- "games_mae": 5.126480446927374,
- "exact_sets_accuracy": 0.43575418994413406,
- "tiebreak_brier": 0.23863294910614527,
+ "games_mae": 5.1566850828729285,
+ "exact_sets_accuracy": 0.430939226519337,
+ "tiebreak_brier": 0.23834242287292817,
  "by_surface": {
   "Hard": {
-   "n": 179,
-   "brier": 0.2230054556424581,
-   "log_loss": 0.6406718883704375,
-   "accuracy": 0.6312849162011173
+   "n": 181,
+   "brier": 0.22218198016574586,
+   "log_loss": 0.6389243136768542,
+   "accuracy": 0.6353591160220995
   }
  },
  "by_tour": {
   "atp": {
-   "n": 179,
-   "brier": 0.2230054556424581,
-   "log_loss": 0.6406718883704375,
-   "accuracy": 0.6312849162011173
+   "n": 181,
+   "brier": 0.22218198016574586,
+   "log_loss": 0.6389243136768542,
+   "accuracy": 0.6353591160220995
   }
  },
  "by_quality": {
@@ -43,10 +43,10 @@
    "accuracy": 0.6842105263157895
   },
   "LOW": {
-   "n": 19,
-   "brier": 0.1922714052631579,
-   "log_loss": 0.5745183318321554,
-   "accuracy": 0.7368421052631579
+   "n": 21,
+   "brier": 0.18810088333333333,
+   "log_loss": 0.5657562410482492,
+   "accuracy": 0.7619047619047619
   },
   "MEDIUM": {
    "n": 84,
@@ -58,15 +58,15 @@
  "calibration": [
   {
    "bucket": "50%-60%",
-   "n": 70,
-   "mean_pred": 0.5520642857142857,
-   "observed": 0.4714285714285714
+   "n": 71,
+   "mean_pred": 0.5520338028169013,
+   "observed": 0.4788732394366197
   },
   {
    "bucket": "60%-70%",
-   "n": 61,
-   "mean_pred": 0.6530819672131147,
-   "observed": 0.7213114754098361
+   "n": 62,
+   "mean_pred": 0.6537225806451613,
+   "observed": 0.7258064516129032
   },
   {
    "bucket": "70%-80%",
@@ -7601,6 +7601,90 @@
     "A -5.5": [
      0.2122,
      0
+    ]
+   },
+   "data_quality": "LOW",
+   "version": "v1.1"
+  },
+  {
+   "match": "Moise Kouame vs Jan Kumstat",
+   "date": "2026-12-10",
+   "tour": "atp",
+   "surface": "Hard",
+   "level": "Next Gen ATP Finals",
+   "p_a": 0.4501,
+   "a_won": 0,
+   "pred_winner": "Jan Kumstat",
+   "actual_winner": "Jan Kumstat",
+   "pred_sets": "0-2",
+   "actual_sets": "0-3",
+   "p_actual_sets": 0.0,
+   "exp_games": 24.31,
+   "actual_games": 15,
+   "p_tb": 0.4399,
+   "tb": 0,
+   "handicaps": {
+    "A -1.5": [
+     0.395,
+     0
+    ],
+    "A -2.5": [
+     0.3397,
+     0
+    ],
+    "A -3.5": [
+     0.2653,
+     0
+    ],
+    "A -4.5": [
+     0.1777,
+     0
+    ],
+    "A -5.5": [
+     0.1084,
+     0
+    ]
+   },
+   "data_quality": "LOW",
+   "version": "v1.1"
+  },
+  {
+   "match": "Rei Sakamoto vs Pierluigi Basile",
+   "date": "2026-12-10",
+   "tour": "atp",
+   "surface": "Hard",
+   "level": "Next Gen ATP Finals",
+   "p_a": 0.6928,
+   "a_won": 1,
+   "pred_winner": "Rei Sakamoto",
+   "actual_winner": "Rei Sakamoto",
+   "pred_sets": "2-0",
+   "actual_sets": "3-0",
+   "p_actual_sets": 0.0,
+   "exp_games": 24.41,
+   "actual_games": 18,
+   "p_tb": 0.4808,
+   "tb": 0,
+   "handicaps": {
+    "A -1.5": [
+     0.6372,
+     1
+    ],
+    "A -2.5": [
+     0.5629,
+     1
+    ],
+    "A -3.5": [
+     0.4542,
+     1
+    ],
+    "A -4.5": [
+     0.319,
+     1
+    ],
+    "A -5.5": [
+     0.2035,
+     1
     ]
    },
    "data_quality": "LOW",

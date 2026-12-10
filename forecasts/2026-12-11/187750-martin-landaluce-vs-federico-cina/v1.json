@@ -1,0 +1,700 @@
+{
+ "predicted_winner": "Martin Landaluce",
+ "win_prob": {
+  "A": 0.5334,
+  "B": 0.4666
+ },
+ "win_prob_exact": {
+  "A": 0.53343,
+  "B": 0.46657000000000004
+ },
+ "fair_odds": {
+  "A": {
+   "decimal": 1.87,
+   "american": "-114"
+  },
+  "B": {
+   "decimal": 2.14,
+   "american": "+114"
+  }
+ },
+ "set_score_probs": {
+  "2-0": 0.3262,
+  "0-2": 0.273,
+  "2-1": 0.2072,
+  "1-2": 0.1936
+ },
+ "most_likely_set_score": "2-0",
+ "representative_sets": [
+  "6-4",
+  "6-4"
+ ],
+ "representative_sets_prob": 0.027,
+ "games": {
+  "mean": 24.63,
+  "median": 23.0,
+  "p10": 17.0,
+  "p90": 34.0,
+  "sd": 6.22,
+  "projected": 23.0,
+  "pmf": {
+   "12": 0.00024,
+   "13": 0.00238,
+   "14": 0.00642,
+   "15": 0.01724,
+   "16": 0.02921,
+   "17": 0.05393,
+   "18": 0.06391,
+   "19": 0.07922,
+   "20": 0.07564,
+   "21": 0.05066,
+   "22": 0.08959,
+   "23": 0.07054,
+   "24": 0.00944,
+   "25": 0.03452,
+   "26": 0.0545,
+   "27": 0.02529,
+   "28": 0.03343,
+   "29": 0.03565,
+   "30": 0.03654,
+   "31": 0.04765,
+   "32": 0.04821,
+   "33": 0.02987,
+   "34": 0.02343,
+   "35": 0.0356,
+   "36": 0.02548,
+   "37": 0.0026,
+   "38": 0.00814,
+   "39": 0.01067
+  }
+ },
+ "games_diff_pmf": {
+  "-12": 0.00011,
+  "-11": 0.00096,
+  "-10": 0.00268,
+  "-9": 0.00733,
+  "-8": 0.01481,
+  "-7": 0.03192,
+  "-6": 0.04629,
+  "-5": 0.07107,
+  "-4": 0.09232,
+  "-3": 0.07925,
+  "-2": 0.06112,
+  "-1": 0.03916,
+  "0": 0.03732,
+  "1": 0.04087,
+  "2": 0.06446,
+  "3": 0.0889,
+  "4": 0.10402,
+  "5": 0.0838,
+  "6": 0.05809,
+  "7": 0.04029,
+  "8": 0.01885,
+  "9": 0.01084,
+  "10": 0.00398,
+  "11": 0.00143,
+  "12": 0.00013
+ },
+ "over_under": [
+  {
+   "line": 17.5,
+   "over": 0.8906,
+   "under": 0.1094
+  },
+  {
+   "line": 18.5,
+   "over": 0.8267,
+   "under": 0.1733
+  },
+  {
+   "line": 19.5,
+   "over": 0.7475,
+   "under": 0.2525
+  },
+  {
+   "line": 20.5,
+   "over": 0.6718,
+   "under": 0.3282
+  },
+  {
+   "line": 21.5,
+   "over": 0.6211,
+   "under": 0.3788
+  },
+  {
+   "line": 22.5,
+   "over": 0.5316,
+   "under": 0.4684
+  },
+  {
+   "line": 23.5,
+   "over": 0.461,
+   "under": 0.539
+  },
+  {
+   "line": 24.5,
+   "over": 0.4516,
+   "under": 0.5484
+  },
+  {
+   "line": 25.5,
+   "over": 0.4171,
+   "under": 0.5829
+  }
+ ],
+ "handicaps": [
+  {
+   "line": 1.5,
+   "A -1.5": 0.4748,
+   "B +1.5": 0.5252,
+   "B -1.5": 0.4079,
+   "A +1.5": 0.5921
+  },
+  {
+   "line": 2.5,
+   "A -2.5": 0.4103,
+   "B +2.5": 0.5897,
+   "B -2.5": 0.3467,
+   "A +2.5": 0.6533
+  },
+  {
+   "line": 3.5,
+   "A -3.5": 0.3214,
+   "B +3.5": 0.6786,
+   "B -3.5": 0.2675,
+   "A +3.5": 0.7325
+  },
+  {
+   "line": 4.5,
+   "A -4.5": 0.2174,
+   "B +4.5": 0.7826,
+   "B -4.5": 0.1752,
+   "A +4.5": 0.8248
+  },
+  {
+   "line": 5.5,
+   "A -5.5": 0.1336,
+   "B +5.5": 0.8664,
+   "B -5.5": 0.1041,
+   "A +5.5": 0.8959
+  }
+ ],
+ "p_tiebreak": 0.4722,
+ "p_a_wins_set": 0.727,
+ "p_b_wins_set": 0.6738,
+ "p_decider": 0.4008,
+ "expected_breaks": {
+  "total": 4.04,
+  "by_A": 2.1,
+  "by_B": 1.94
+ },
+ "expected_break_points": {
+  "A_creates": 5.76,
+  "B_creates": 5.44
+ },
+ "final_score": {
+  "A_sets": 2,
+  "B_sets": 0,
+  "sets": [
+   "6-4",
+   "6-4"
+  ],
+  "prob": 0.3262
+ },
+ "match": "Martin Landaluce vs Federico Cina",
+ "players": {
+  "A": {
+   "id": "atp:212021",
+   "name": "Martin Landaluce",
+   "tour": "atp",
+   "hand": "R",
+   "rank": 69.0,
+   "age": 20.84757015742642,
+   "elo": 1536.8,
+   "surface_elo": {
+    "Hard": 1494.1,
+    "Clay": 1545.7,
+    "Grass": 1427.6
+   },
+   "matches_total": 47,
+   "matches_surface": {
+    "Hard": 26,
+    "Clay": 16,
+    "Grass": 5
+   },
+   "last5": [
+    1,
+    4
+   ],
+   "last10": [
+    2,
+    8
+   ],
+   "last20": [
+    5,
+    15
+   ],
+   "last52w": [
+    13,
+    22
+   ],
+   "last52w_surface": [
+    7,
+    13
+   ],
+   "career_surface_wl": [
+    9,
+    17
+   ],
+   "games_won_lost_52w": [
+    484,
+    516
+   ],
+   "sets_won_lost_52w": [
+    44,
+    58
+   ],
+   "avg_opp_elo_last20": 1733.6,
+   "vs_top_opp_52w": [
+    1,
+    5
+   ],
+   "serve_rating": 0.0843,
+   "return_rating": 0.0142,
+   "form_elo": -43.3,
+   "last_match": "2026-12-09",
+   "last_stats_match": "2026-05-06",
+   "stats_52w": {
+    "first_in": 0.6181,
+    "first_won": 0.7325,
+    "second_won": 0.5129,
+    "serve_pts_won": 0.6486,
+    "hold": 0.7975,
+    "aces_per_svgm": 0.3797,
+    "df_per_svgm": 0.3418,
+    "bp_saved": 0.6,
+    "ret_pts_won": 0.3489,
+    "ret_1st_won": 0.2453,
+    "ret_2nd_won": 0.5221,
+    "ret_games_won": 0.2025,
+    "bp_conv": 0.3902,
+    "bp_chances_per_retgm": 0.519,
+    "matches_with_stats": 14
+   },
+   "rank_history": [
+    [
+     "2024-04-22",
+     322.0
+    ],
+    [
+     "2025-01-13",
+     142.0
+    ],
+    [
+     "2025-02-01",
+     135.0
+    ],
+    [
+     "2025-04-23",
+     148.0
+    ],
+    [
+     "2025-07-14",
+     138.0
+    ],
+    [
+     "2025-08-07",
+     142.0
+    ],
+    [
+     "2025-12-17",
+     134.0
+    ],
+    [
+     "2026-03-18",
+     151.0
+    ],
+    [
+     "2026-04-13",
+     101.0
+    ],
+    [
+     "2026-04-22",
+     99.0
+    ],
+    [
+     "2026-05-06",
+     94.0
+    ],
+    [
+     "2026-05-25",
+     69.0
+    ]
+   ]
+  },
+  "B": {
+   "id": "atp:210748",
+   "name": "Federico Cina",
+   "tour": "atp",
+   "hand": "R",
+   "rank": 238.0,
+   "age": 19.647570157426422,
+   "elo": 1597.8,
+   "surface_elo": {
+    "Hard": 1568.5,
+    "Clay": 1544.8,
+    "Grass": 1496.7
+   },
+   "matches_total": 33,
+   "matches_surface": {
+    "Hard": 17,
+    "Clay": 14,
+    "Grass": 2
+   },
+   "last5": [
+    2,
+    3
+   ],
+   "last10": [
+    5,
+    5
+   ],
+   "last20": [
+    12,
+    8
+   ],
+   "last52w": [
+    14,
+    13
+   ],
+   "last52w_surface": [
+    8,
+    6
+   ],
+   "career_surface_wl": [
+    9,
+    8
+   ],
+   "games_won_lost_52w": [
+    322,
+    336
+   ],
+   "sets_won_lost_52w": [
+    34,
+    37
+   ],
+   "avg_opp_elo_last20": 1550.3,
+   "vs_top_opp_52w": [
+    0,
+    0
+   ],
+   "serve_rating": -0.0295,
+   "return_rating": -0.0549,
+   "form_elo": -3.0,
+   "last_match": "2026-12-09",
+   "last_stats_match": "2026-10-19",
+   "stats_52w": {
+    "first_in": 0.6126,
+    "first_won": 0.6858,
+    "second_won": 0.5032,
+    "serve_pts_won": 0.615,
+    "hold": 0.7473,
+    "aces_per_svgm": 0.4301,
+    "df_per_svgm": 0.2151,
+    "bp_saved": 0.6083,
+    "ret_pts_won": 0.3409,
+    "ret_1st_won": 0.245,
+    "ret_2nd_won": 0.5069,
+    "ret_games_won": 0.1649,
+    "bp_conv": 0.3523,
+    "bp_chances_per_retgm": 0.4681,
+    "matches_with_stats": 15
+   },
+   "rank_history": [
+    [
+     "2025-03-19",
+     441.0
+    ],
+    [
+     "2025-04-23",
+     373.0
+    ],
+    [
+     "2025-05-07",
+     323.0
+    ],
+    [
+     "2025-10-13",
+     226.0
+    ],
+    [
+     "2026-03-30",
+     208.0
+    ],
+    [
+     "2026-04-22",
+     205.0
+    ],
+    [
+     "2026-05-06",
+     225.0
+    ],
+    [
+     "2026-05-25",
+     238.0
+    ]
+   ]
+  }
+ },
+ "tour": "atp",
+ "surface": "Hard",
+ "indoor": false,
+ "best_of": 3,
+ "final_set_rule": "7-point tiebreak at 6-6",
+ "final_rule": "tb7",
+ "tournament": "Next Gen ATP Finals",
+ "round": "Group Stage",
+ "format": "Best of 3, deciding set: 7-point tiebreak at 6-6",
+ "data_cutoff": "2026-11-14",
+ "forecast_date": "2026-12-11",
+ "performance_revision": "a25669147c97a40d",
+ "data_quality": "MEDIUM",
+ "data_quality_notes": [
+  "Martin Landaluce: limited recent/surface sample (35 matches 52w, 26 career on Hard, 14 with stats)",
+  "Martin Landaluce: latest point-level stats are 219 days old (2026-05-06)"
+ ],
+ "recommendation_quality": {
+  "eligible": false,
+  "reasons": [
+   "Martin Landaluce: serve/return statistics missing, future-dated or older than 60 days"
+  ],
+  "policy": "current-performance-v1"
+ },
+ "model": {
+  "version": "v1.1",
+  "package": "1.0.0",
+  "composite_elo_diff": 25.6,
+  "components_elo": {
+   "surface_elo": -74.4,
+   "overall_elo": -61.0,
+   "serve_return": 140.5,
+   "form": -40.4
+  },
+  "weighted_contributions": {
+   "surface_elo": -9.1,
+   "overall_elo": -14.4,
+   "serve_return": 49.0,
+   "form": 0.1
+  },
+  "context_elo": 0.0,
+  "target_bo3_win_prob": 0.5367,
+  "serve_return_implied_spw": {
+   "A": 0.6801,
+   "B": 0.639
+  },
+  "point_probs": {
+   "A_serve": 0.6651,
+   "B_serve": 0.6545
+  },
+  "point_probs_exact": {
+   "A_serve": 0.6651276536611961,
+   "B_serve": 0.6545158765210156
+  },
+  "hold_probs": {
+   "A": 0.8536,
+   "B": 0.837
+  },
+  "variation": {
+   "sigma": 0.2509,
+   "rho": -0.0553
+  },
+  "n_sims": 100000,
+  "seed": 20261027
+ },
+ "cross_check": {
+  "p_a": [
+   0.5334,
+   0.5363
+  ],
+  "p_tb": [
+   0.4722,
+   0.4715
+  ],
+  "p_decider": [
+   0.4008,
+   0.4
+  ],
+  "games_mean": [
+   24.635,
+   24.619
+  ],
+  "exp_breaks": [
+   4.04,
+   4.041
+  ],
+  "set_scores": {
+   "0-2": [
+    0.273,
+    0.2715
+   ],
+   "1-2": [
+    0.1936,
+    0.1922
+   ],
+   "2-0": [
+    0.3262,
+    0.3285
+   ],
+   "2-1": [
+    0.2072,
+    0.2078
+   ]
+  },
+  "mc_se_p_a": 0.0016,
+  "max_abs_diff_probs": 0.0029
+ },
+ "drivers": [
+  {
+   "driver": "opponent-adjusted serve/return quality",
+   "favours": "Martin Landaluce",
+   "elo_points": 49.0,
+   "raw_diff": 140.5,
+   "type": "statistical"
+  },
+  {
+   "driver": "all-surface Elo",
+   "favours": "Federico Cina",
+   "elo_points": -14.4,
+   "raw_diff": -61.0,
+   "type": "statistical"
+  },
+  {
+   "driver": "surface-specific Elo",
+   "favours": "Federico Cina",
+   "elo_points": -9.1,
+   "raw_diff": -74.4,
+   "type": "statistical"
+  },
+  {
+   "driver": "second-serve points won (52w)",
+   "A": 0.5129,
+   "B": 0.5032,
+   "type": "descriptive"
+  },
+  {
+   "driver": "return points won (52w)",
+   "A": 0.3489,
+   "B": 0.3409,
+   "type": "descriptive"
+  },
+  {
+   "driver": "modelled service-point win probability",
+   "A": 0.6651,
+   "B": 0.6545,
+   "type": "model"
+  },
+  {
+   "driver": "tactical/handedness/fatigue/weather",
+   "note": "not modelled unless entered as verified manual context (no fabricated inputs)",
+   "type": "qualitative"
+  }
+ ],
+ "context_inputs": {},
+ "strongest": {
+  "selection": "Over 18.5 games",
+  "probability": 0.8267,
+  "fair_odds": {
+   "decimal": 1.21,
+   "american": "-477"
+  },
+  "confidence": "Medium",
+  "main_risk": "Total-games distribution is wide (sd 6.22 games; p10-p90 17-34); a single tiebreak or deciding set swings it. Data quality MEDIUM: Martin Landaluce: limited recent/surface sample (35 matches 52w, 26 career on Hard, 14 with stats); Martin Landaluce: latest point-level stats are 219 days old (2026-05-06)",
+  "candidates": [
+   {
+    "selection": "Over 18.5 games",
+    "probability": 0.8267,
+    "fair_decimal": 1.21
+   },
+   {
+    "selection": "Federico Cina +4.5 games",
+    "probability": 0.7826,
+    "fair_decimal": 1.28
+   },
+   {
+    "selection": "Martin Landaluce to win at least one set",
+    "probability": 0.727,
+    "fair_decimal": 1.38
+   },
+   {
+    "selection": "Federico Cina to win at least one set",
+    "probability": 0.6738,
+    "fair_decimal": 1.48
+   },
+   {
+    "selection": "Over 20.5 games",
+    "probability": 0.6718,
+    "fair_decimal": 1.49
+   },
+   {
+    "selection": "No deciding set",
+    "probability": 0.5992,
+    "fair_decimal": 1.67
+   },
+   {
+    "selection": "Federico Cina +2.5 games",
+    "probability": 0.5897,
+    "fair_decimal": 1.7
+   },
+   {
+    "selection": "Under 24.5 games",
+    "probability": 0.5484,
+    "fair_decimal": 1.82
+   },
+   {
+    "selection": "Martin Landaluce to win",
+    "probability": 0.5334,
+    "fair_decimal": 1.87
+   },
+   {
+    "selection": "Over 22.5 games",
+    "probability": 0.5316,
+    "fair_decimal": 1.88
+   },
+   {
+    "selection": "No tiebreak",
+    "probability": 0.5278,
+    "fair_decimal": 1.89
+   },
+   {
+    "selection": "At least one tiebreak",
+    "probability": 0.4722,
+    "fair_decimal": 2.12
+   },
+   {
+    "selection": "Under 22.5 games",
+    "probability": 0.4684,
+    "fair_decimal": 2.13
+   },
+   {
+    "selection": "Federico Cina to win",
+    "probability": 0.4666,
+    "fair_decimal": 2.14
+   },
+   {
+    "selection": "Over 24.5 games",
+    "probability": 0.4516,
+    "fair_decimal": 2.21
+   }
+  ]
+ },
+ "results_cutoff": "2026-12-10",
+ "freeze": {
+  "frozen_at_utc": "2026-12-10T19:41:45+00:00",
+  "version": 1,
+  "input_hash": "018653c3d2ad18f5",
+  "reason": "initial pre-match forecast",
+  "pre_match": true,
+  "espn_id": "187750",
+  "scheduled_start_utc": "2026-12-11T05:00Z"
+ }
+}
