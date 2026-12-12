@@ -1,0 +1,4829 @@
+{
+"source": "Polymarket Gamma API (gamma-api.polymarket.com; best bid/ask per market)",
+"fetched_at_utc": "2026-12-12T05:53:05Z",
+"urls": [
+"https://gamma-api.polymarket.com/events?tag_id=864&closed=false&start_time_min=2026-12-11T17:53:05.172339+00:00&start_time_max=2026-12-15T05:53:05.172339+00:00"
+],
+"errors": [],
+"n_events": 14,
+"events": [
+{
+"eventId": "POLY-1543242",
+"subcategory": "atp",
+"metadata": {
+"title": "Nonthaburi 3: Matthew Dellavedova vs Casey Hoole"
+},
+"beginAt": "1797048000",
+"isLive": true,
+"markets": [
+{
+"marketId": "POLY-7739672-0",
+"sportsMarketType": "moneyline",
+"title": "Matthew Dellavedova",
+"sportsLine": null,
+"status": "open",
+"marketOptions": [
+{
+"label": "Matthew Dellavedova"
+}
+],
+"fee": {
+"rate": 0.05,
+"exponent": 1.0
+},
+"pricing": {
+"buyYesPriceUsd": 530000,
+"sellYesPriceUsd": 520000,
+"buyNoPriceUsd": 0,
+"sellNoPriceUsd": 0
+}
+},
+{
+"marketId": "POLY-7739672-1",
+"sportsMarketType": "moneyline",
+"title": "Casey Hoole",
+"sportsLine": null,
+"status": "open",
+"marketOptions": [
+{
+"label": "Casey Hoole"
+}
+],
+"fee": {
+"rate": 0.05,
+"exponent": 1.0
+},
+"pricing": {
+"buyYesPriceUsd": 480000,
+"sellYesPriceUsd": 470000,
+"buyNoPriceUsd": 0,
+"sellNoPriceUsd": 0
+}
+},
+{
+"marketId": "POLY-7739813-0",
+"sportsMarketType": "tennis_set_totals",
+"title": "Over 2.5",
+"sportsLine": 2.5,
+"status": "open",
+"marketOptions": [
+{
+"label": "Over 2.5"
+}
+],
+"fee": {
+"rate": 0.05,
+"exponent": 1.0
+},
+"pricing": {
+"buyYesPriceUsd": 0,
+"sellYesPriceUsd": 0,
+"buyNoPriceUsd": 0,
+"sellNoPriceUsd": 0
+}
+},
+{
+"marketId": "POLY-7739813-1",
+"sportsMarketType": "tennis_set_totals",
+"title": "Under 2.5",
+"sportsLine": 2.5,
+"status": "open",
+"marketOptions": [
+{
+"label": "Under 2.5"
+}
+],
+"fee": {
+"rate": 0.05,
+"exponent": 1.0
+},
+"pricing": {
+"buyYesPriceUsd": 0,
+"sellYesPriceUsd": 0,
+"buyNoPriceUsd": 0,
+"sellNoPriceUsd": 0
+}
+},
+{
+"marketId": "POLY-7739814-0",
+"sportsMarketType": "tennis_match_totals",
+"title": "Over 21.5",
+"sportsLine": 21.5,
+"status": "open",
+"marketOptions": [
+{
+"label": "Over 21.5"
+}
+],
+"fee": {
+"rate": 0.05,
+"exponent": 1.0
+},
+"pricing": {
+"buyYesPriceUsd": 0,
+"sellYesPriceUsd": 991000,
+"buyNoPriceUsd": 0,
+"sellNoPriceUsd": 0
+}
+},
+{
+"marketId": "POLY-7739814-1",
+"sportsMarketType": "tennis_match_totals",
+"title": "Under 21.5",
+"sportsLine": 21.5,
+"status": "open",
+"marketOptions": [
+{
+"label": "Under 21.5"
+}
+],
+"fee": {
+"rate": 0.05,
+"exponent": 1.0
+},
+"pricing": {
+"buyYesPriceUsd": 9000,
+"sellYesPriceUsd": 0,
+"buyNoPriceUsd": 0,
+"sellNoPriceUsd": 0
+}
+},
+{
+"marketId": "POLY-7739815-0",
+"sportsMarketType": "tennis_match_totals",
+"title": "Over 22.5",
+"sportsLine": 22.5,
+"status": "open",
+"marketOptions": [
+{
+"label": "Over 22.5"
+}
+],
+"fee": {
+"rate": 0.05,
+"exponent": 1.0
+},
+"pricing": {
+"buyYesPriceUsd": 0,
+"sellYesPriceUsd": 991000,
+"buyNoPriceUsd": 0,
+"sellNoPriceUsd": 0
+}
+},
+{
+"marketId": "POLY-7739815-1",
+"sportsMarketType": "tennis_match_totals",
+"title": "Under 22.5",
+"sportsLine": 22.5,
+"status": "open",
+"marketOptions": [
+{
+"label": "Under 22.5"
+}
+],
+"fee": {
+"rate": 0.05,
+"exponent": 1.0
+},
+"pricing": {
+"buyYesPriceUsd": 9000,
+"sellYesPriceUsd": 0,
+"buyNoPriceUsd": 0,
+"sellNoPriceUsd": 0
+}
+},
+{
+"marketId": "POLY-7739816-0",
+"sportsMarketType": "tennis_match_totals",
+"title": "Over 23.5",
+"sportsLine": 23.5,
+"status": "open",
+"marketOptions": [
+{
+"label": "Over 23.5"
+}
+],
+"fee": {
+"rate": 0.05,
+"exponent": 1.0
+},
+"pricing": {
+"buyYesPriceUsd": 0,
+"sellYesPriceUsd": 0,
+"buyNoPriceUsd": 0,
+"sellNoPriceUsd": 0
+}
+},
+{
+"marketId": "POLY-7739816-1",
+"sportsMarketType": "tennis_match_totals",
+"title": "Under 23.5",
+"sportsLine": 23.5,
+"status": "open",
+"marketOptions": [
+{
+"label": "Under 23.5"
+}
+],
+"fee": {
+"rate": 0.05,
+"exponent": 1.0
+},
+"pricing": {
+"buyYesPriceUsd": 0,
+"sellYesPriceUsd": 0,
+"buyNoPriceUsd": 0,
+"sellNoPriceUsd": 0
+}
+},
+{
+"marketId": "POLY-7739817-0",
+"sportsMarketType": "handicap",
+"title": "Matthew Dellavedova -1.5",
+"sportsLine": -1.5,
+"status": "open",
+"marketOptions": [
+{
+"label": "Matthew Dellavedova -1.5"
+}
+],
+"fee": {
+"rate": 0.05,
+"exponent": 1.0
+},
+"pricing": {
+"buyYesPriceUsd": 9000,
+"sellYesPriceUsd": 0,
+"buyNoPriceUsd": 0,
+"sellNoPriceUsd": 0
+}
+},
+{
+"marketId": "POLY-7739817-1",
+"sportsMarketType": "handicap",
+"title": "Casey Hoole +1.5",
+"sportsLine": -1.5,
+"status": "open",
+"marketOptions": [
+{
+"label": "Casey Hoole +1.5"
+}
+],
+"fee": {
+"rate": 0.05,
+"exponent": 1.0
+},
+"pricing": {
+"buyYesPriceUsd": 0,
+"sellYesPriceUsd": 991000,
+"buyNoPriceUsd": 0,
+"sellNoPriceUsd": 0
+}
+},
+{
+"marketId": "POLY-7739818-0",
+"sportsMarketType": "tennis_game_handicap",
+"title": "Matthew Dellavedova -1.5",
+"sportsLine": -1.5,
+"status": "open",
+"marketOptions": [
+{
+"label": "Matthew Dellavedova -1.5"
+}
+],
+"fee": {
+"rate": 0.05,
+"exponent": 1.0
+},
+"pricing": {
+"buyYesPriceUsd": 0,
+"sellYesPriceUsd": 0,
+"buyNoPriceUsd": 0,
+"sellNoPriceUsd": 0
+}
+},
+{
+"marketId": "POLY-7739818-1",
+"sportsMarketType": "tennis_game_handicap",
+"title": "Casey Hoole +1.5",
+"sportsLine": -1.5,
+"status": "open",
+"marketOptions": [
+{
+"label": "Casey Hoole +1.5"
+}
+],
+"fee": {
+"rate": 0.05,
+"exponent": 1.0
+},
+"pricing": {
+"buyYesPriceUsd": 0,
+"sellYesPriceUsd": 0,
+"buyNoPriceUsd": 0,
+"sellNoPriceUsd": 0
+}
+}
+]
+},
+{
+"eventId": "POLY-1543472",
+"subcategory": "atp",
+"metadata": {
+"title": "Nonthaburi 3: Maximus Jones vs Max Purcell"
+},
+"beginAt": "1797048000",
+"isLive": true,
+"markets": [
+{
+"marketId": "POLY-7740260-0",
+"sportsMarketType": "moneyline",
+"title": "Maximus Jones",
+"sportsLine": null,
+"status": "open",
+"marketOptions": [
+{
+"label": "Maximus Jones"
+}
+],
+"fee": {
+"rate": 0.05,
+"exponent": 1.0
+},
+"pricing": {
+"buyYesPriceUsd": 1000,
+"sellYesPriceUsd": 0,
+"buyNoPriceUsd": 0,
+"sellNoPriceUsd": 0
+}
+},
+{
+"marketId": "POLY-7740260-1",
+"sportsMarketType": "moneyline",
+"title": "Max Purcell",
+"sportsLine": null,
+"status": "open",
+"marketOptions": [
+{
+"label": "Max Purcell"
+}
+],
+"fee": {
+"rate": 0.05,
+"exponent": 1.0
+},
+"pricing": {
+"buyYesPriceUsd": 0,
+"sellYesPriceUsd": 999000,
+"buyNoPriceUsd": 0,
+"sellNoPriceUsd": 0
+}
+},
+{
+"marketId": "POLY-7740289-0",
+"sportsMarketType": "tennis_set_totals",
+"title": "Over 2.5",
+"sportsLine": 2.5,
+"status": "open",
+"marketOptions": [
+{
+"label": "Over 2.5"
+}
+],
+"fee": {
+"rate": 0.05,
+"exponent": 1.0
+},
+"pricing": {
+"buyYesPriceUsd": 1000,
+"sellYesPriceUsd": 0,
+"buyNoPriceUsd": 0,
+"sellNoPriceUsd": 0
+}
+},
+{
+"marketId": "POLY-7740289-1",
+"sportsMarketType": "tennis_set_totals",
+"title": "Under 2.5",
+"sportsLine": 2.5,
+"status": "open",
+"marketOptions": [
+{
+"label": "Under 2.5"
+}
+],
+"fee": {
+"rate": 0.05,
+"exponent": 1.0
+},
+"pricing": {
+"buyYesPriceUsd": 0,
+"sellYesPriceUsd": 999000,
+"buyNoPriceUsd": 0,
+"sellNoPriceUsd": 0
+}
+},
+{
+"marketId": "POLY-7740290-0",
+"sportsMarketType": "tennis_match_totals",
+"title": "Over 21.5",
+"sportsLine": 21.5,
+"status": "open",
+"marketOptions": [
+{
+"label": "Over 21.5"
+}
+],
+"fee": {
+"rate": 0.05,
+"exponent": 1.0
+},
+"pricing": {
+"buyYesPriceUsd": 1000,
+"sellYesPriceUsd": 0,
+"buyNoPriceUsd": 0,
+"sellNoPriceUsd": 0
+}
+},
+{
+"marketId": "POLY-7740290-1",
+"sportsMarketType": "tennis_match_totals",
+"title": "Under 21.5",
+"sportsLine": 21.5,
+"status": "open",
+"marketOptions": [
+{
+"label": "Under 21.5"
+}
+],
+"fee": {
+"rate": 0.05,
+"exponent": 1.0
+},
+"pricing": {
+"buyYesPriceUsd": 0,
+"sellYesPriceUsd": 999000,
+"buyNoPriceUsd": 0,
+"sellNoPriceUsd": 0
+}
+},
+{
+"marketId": "POLY-7740291-0",
+"sportsMarketType": "tennis_match_totals",
+"title": "Over 22.5",
+"sportsLine": 22.5,
+"status": "open",
+"marketOptions": [
+{
+"label": "Over 22.5"
+}
+],
+"fee": {
+"rate": 0.05,
+"exponent": 1.0
+},
+"pricing": {
+"buyYesPriceUsd": 1000,
+"sellYesPriceUsd": 0,
+"buyNoPriceUsd": 0,
+"sellNoPriceUsd": 0
+}
+},
+{
+"marketId": "POLY-7740291-1",
+"sportsMarketType": "tennis_match_totals",
+"title": "Under 22.5",
+"sportsLine": 22.5,
+"status": "open",
+"marketOptions": [
+{
+"label": "Under 22.5"
+}
+],
+"fee": {
+"rate": 0.05,
+"exponent": 1.0
+},
+"pricing": {
+"buyYesPriceUsd": 0,
+"sellYesPriceUsd": 999000,
+"buyNoPriceUsd": 0,
+"sellNoPriceUsd": 0
+}
+},
+{
+"marketId": "POLY-7740292-0",
+"sportsMarketType": "tennis_match_totals",
+"title": "Over 23.5",
+"sportsLine": 23.5,
+"status": "open",
+"marketOptions": [
+{
+"label": "Over 23.5"
+}
+],
+"fee": {
+"rate": 0.05,
+"exponent": 1.0
+},
+"pricing": {
+"buyYesPriceUsd": 1000,
+"sellYesPriceUsd": 0,
+"buyNoPriceUsd": 0,
+"sellNoPriceUsd": 0
+}
+},
+{
+"marketId": "POLY-7740292-1",
+"sportsMarketType": "tennis_match_totals",
+"title": "Under 23.5",
+"sportsLine": 23.5,
+"status": "open",
+"marketOptions": [
+{
+"label": "Under 23.5"
+}
+],
+"fee": {
+"rate": 0.05,
+"exponent": 1.0
+},
+"pricing": {
+"buyYesPriceUsd": 0,
+"sellYesPriceUsd": 999000,
+"buyNoPriceUsd": 0,
+"sellNoPriceUsd": 0
+}
+},
+{
+"marketId": "POLY-7740293-0",
+"sportsMarketType": "handicap",
+"title": "Maximus Jones -1.5",
+"sportsLine": -1.5,
+"status": "open",
+"marketOptions": [
+{
+"label": "Maximus Jones -1.5"
+}
+],
+"fee": {
+"rate": 0.05,
+"exponent": 1.0
+},
+"pricing": {
+"buyYesPriceUsd": 1000,
+"sellYesPriceUsd": 0,
+"buyNoPriceUsd": 0,
+"sellNoPriceUsd": 0
+}
+},
+{
+"marketId": "POLY-7740293-1",
+"sportsMarketType": "handicap",
+"title": "Max Purcell +1.5",
+"sportsLine": -1.5,
+"status": "open",
+"marketOptions": [
+{
+"label": "Max Purcell +1.5"
+}
+],
+"fee": {
+"rate": 0.05,
+"exponent": 1.0
+},
+"pricing": {
+"buyYesPriceUsd": 0,
+"sellYesPriceUsd": 999000,
+"buyNoPriceUsd": 0,
+"sellNoPriceUsd": 0
+}
+},
+{
+"marketId": "POLY-7740294-0",
+"sportsMarketType": "handicap",
+"title": "Max Purcell -1.5",
+"sportsLine": -1.5,
+"status": "open",
+"marketOptions": [
+{
+"label": "Max Purcell -1.5"
+}
+],
+"fee": {
+"rate": 0.05,
+"exponent": 1.0
+},
+"pricing": {
+"buyYesPriceUsd": 0,
+"sellYesPriceUsd": 999000,
+"buyNoPriceUsd": 0,
+"sellNoPriceUsd": 0
+}
+},
+{
+"marketId": "POLY-7740294-1",
+"sportsMarketType": "handicap",
+"title": "Maximus Jones +1.5",
+"sportsLine": -1.5,
+"status": "open",
+"marketOptions": [
+{
+"label": "Maximus Jones +1.5"
+}
+],
+"fee": {
+"rate": 0.05,
+"exponent": 1.0
+},
+"pricing": {
+"buyYesPriceUsd": 1000,
+"sellYesPriceUsd": 0,
+"buyNoPriceUsd": 0,
+"sellNoPriceUsd": 0
+}
+},
+{
+"marketId": "POLY-7741094-0",
+"sportsMarketType": "tennis_game_handicap",
+"title": "Max Purcell -4.5",
+"sportsLine": -4.5,
+"status": "open",
+"marketOptions": [
+{
+"label": "Max Purcell -4.5"
+}
+],
+"fee": {
+"rate": 0.05,
+"exponent": 1.0
+},
+"pricing": {
+"buyYesPriceUsd": 0,
+"sellYesPriceUsd": 999000,
+"buyNoPriceUsd": 0,
+"sellNoPriceUsd": 0
+}
+},
+{
+"marketId": "POLY-7741094-1",
+"sportsMarketType": "tennis_game_handicap",
+"title": "Maximus Jones +4.5",
+"sportsLine": -4.5,
+"status": "open",
+"marketOptions": [
+{
+"label": "Maximus Jones +4.5"
+}
+],
+"fee": {
+"rate": 0.05,
+"exponent": 1.0
+},
+"pricing": {
+"buyYesPriceUsd": 1000,
+"sellYesPriceUsd": 0,
+"buyNoPriceUsd": 0,
+"sellNoPriceUsd": 0
+}
+}
+]
+},
+{
+"eventId": "POLY-1544378",
+"subcategory": "atp",
+"metadata": {
+"title": "Trnava 2: Ivan Ivanov vs Milos Karol"
+},
+"beginAt": "1797069600",
+"isLive": false,
+"markets": [
+{
+"marketId": "POLY-7742383-0",
+"sportsMarketType": "moneyline",
+"title": "Ivan Ivanov",
+"sportsLine": null,
+"status": "open",
+"marketOptions": [
+{
+"label": "Ivan Ivanov"
+}
+],
+"fee": {
+"rate": 0.05,
+"exponent": 1.0
+},
+"pricing": {
+"buyYesPriceUsd": 440000,
+"sellYesPriceUsd": 430000,
+"buyNoPriceUsd": 0,
+"sellNoPriceUsd": 0
+}
+},
+{
+"marketId": "POLY-7742383-1",
+"sportsMarketType": "moneyline",
+"title": "Milos Karol",
+"sportsLine": null,
+"status": "open",
+"marketOptions": [
+{
+"label": "Milos Karol"
+}
+],
+"fee": {
+"rate": 0.05,
+"exponent": 1.0
+},
+"pricing": {
+"buyYesPriceUsd": 570000,
+"sellYesPriceUsd": 560000,
+"buyNoPriceUsd": 0,
+"sellNoPriceUsd": 0
+}
+},
+{
+"marketId": "POLY-7742673-0",
+"sportsMarketType": "tennis_set_totals",
+"title": "Over 2.5",
+"sportsLine": 2.5,
+"status": "open",
+"marketOptions": [
+{
+"label": "Over 2.5"
+}
+],
+"fee": {
+"rate": 0.05,
+"exponent": 1.0
+},
+"pricing": {
+"buyYesPriceUsd": 410000,
+"sellYesPriceUsd": 380000,
+"buyNoPriceUsd": 0,
+"sellNoPriceUsd": 0
+}
+},
+{
+"marketId": "POLY-7742673-1",
+"sportsMarketType": "tennis_set_totals",
+"title": "Under 2.5",
+"sportsLine": 2.5,
+"status": "open",
+"marketOptions": [
+{
+"label": "Under 2.5"
+}
+],
+"fee": {
+"rate": 0.05,
+"exponent": 1.0
+},
+"pricing": {
+"buyYesPriceUsd": 620000,
+"sellYesPriceUsd": 590000,
+"buyNoPriceUsd": 0,
+"sellNoPriceUsd": 0
+}
+},
+{
+"marketId": "POLY-7742674-0",
+"sportsMarketType": "tennis_match_totals",
+"title": "Over 21.5",
+"sportsLine": 21.5,
+"status": "open",
+"marketOptions": [
+{
+"label": "Over 21.5"
+}
+],
+"fee": {
+"rate": 0.05,
+"exponent": 1.0
+},
+"pricing": {
+"buyYesPriceUsd": 590000,
+"sellYesPriceUsd": 570000,
+"buyNoPriceUsd": 0,
+"sellNoPriceUsd": 0
+}
+},
+{
+"marketId": "POLY-7742674-1",
+"sportsMarketType": "tennis_match_totals",
+"title": "Under 21.5",
+"sportsLine": 21.5,
+"status": "open",
+"marketOptions": [
+{
+"label": "Under 21.5"
+}
+],
+"fee": {
+"rate": 0.05,
+"exponent": 1.0
+},
+"pricing": {
+"buyYesPriceUsd": 430000,
+"sellYesPriceUsd": 410000,
+"buyNoPriceUsd": 0,
+"sellNoPriceUsd": 0
+}
+},
+{
+"marketId": "POLY-7742675-0",
+"sportsMarketType": "tennis_match_totals",
+"title": "Over 22.5",
+"sportsLine": 22.5,
+"status": "open",
+"marketOptions": [
+{
+"label": "Over 22.5"
+}
+],
+"fee": {
+"rate": 0.05,
+"exponent": 1.0
+},
+"pricing": {
+"buyYesPriceUsd": 500000,
+"sellYesPriceUsd": 480000,
+"buyNoPriceUsd": 0,
+"sellNoPriceUsd": 0
+}
+},
+{
+"marketId": "POLY-7742675-1",
+"sportsMarketType": "tennis_match_totals",
+"title": "Under 22.5",
+"sportsLine": 22.5,
+"status": "open",
+"marketOptions": [
+{
+"label": "Under 22.5"
+}
+],
+"fee": {
+"rate": 0.05,
+"exponent": 1.0
+},
+"pricing": {
+"buyYesPriceUsd": 520000,
+"sellYesPriceUsd": 500000,
+"buyNoPriceUsd": 0,
+"sellNoPriceUsd": 0
+}
+},
+{
+"marketId": "POLY-7742676-0",
+"sportsMarketType": "tennis_match_totals",
+"title": "Over 23.5",
+"sportsLine": 23.5,
+"status": "open",
+"marketOptions": [
+{
+"label": "Over 23.5"
+}
+],
+"fee": {
+"rate": 0.05,
+"exponent": 1.0
+},
+"pricing": {
+"buyYesPriceUsd": 440000,
+"sellYesPriceUsd": 420000,
+"buyNoPriceUsd": 0,
+"sellNoPriceUsd": 0
+}
+},
+{
+"marketId": "POLY-7742676-1",
+"sportsMarketType": "tennis_match_totals",
+"title": "Under 23.5",
+"sportsLine": 23.5,
+"status": "open",
+"marketOptions": [
+{
+"label": "Under 23.5"
+}
+],
+"fee": {
+"rate": 0.05,
+"exponent": 1.0
+},
+"pricing": {
+"buyYesPriceUsd": 580000,
+"sellYesPriceUsd": 560000,
+"buyNoPriceUsd": 0,
+"sellNoPriceUsd": 0
+}
+},
+{
+"marketId": "POLY-7742677-0",
+"sportsMarketType": "handicap",
+"title": "Ivan Ivanov -1.5",
+"sportsLine": -1.5,
+"status": "open",
+"marketOptions": [
+{
+"label": "Ivan Ivanov -1.5"
+}
+],
+"fee": {
+"rate": 0.05,
+"exponent": 1.0
+},
+"pricing": {
+"buyYesPriceUsd": 260000,
+"sellYesPriceUsd": 230000,
+"buyNoPriceUsd": 0,
+"sellNoPriceUsd": 0
+}
+},
+{
+"marketId": "POLY-7742677-1",
+"sportsMarketType": "handicap",
+"title": "Milos Karol +1.5",
+"sportsLine": -1.5,
+"status": "open",
+"marketOptions": [
+{
+"label": "Milos Karol +1.5"
+}
+],
+"fee": {
+"rate": 0.05,
+"exponent": 1.0
+},
+"pricing": {
+"buyYesPriceUsd": 770000,
+"sellYesPriceUsd": 740000,
+"buyNoPriceUsd": 0,
+"sellNoPriceUsd": 0
+}
+},
+{
+"marketId": "POLY-7742678-0",
+"sportsMarketType": "handicap",
+"title": "Milos Karol -1.5",
+"sportsLine": -1.5,
+"status": "open",
+"marketOptions": [
+{
+"label": "Milos Karol -1.5"
+}
+],
+"fee": {
+"rate": 0.05,
+"exponent": 1.0
+},
+"pricing": {
+"buyYesPriceUsd": 380000,
+"sellYesPriceUsd": 360000,
+"buyNoPriceUsd": 0,
+"sellNoPriceUsd": 0
+}
+},
+{
+"marketId": "POLY-7742678-1",
+"sportsMarketType": "handicap",
+"title": "Ivan Ivanov +1.5",
+"sportsLine": -1.5,
+"status": "open",
+"marketOptions": [
+{
+"label": "Ivan Ivanov +1.5"
+}
+],
+"fee": {
+"rate": 0.05,
+"exponent": 1.0
+},
+"pricing": {
+"buyYesPriceUsd": 640000,
+"sellYesPriceUsd": 620000,
+"buyNoPriceUsd": 0,
+"sellNoPriceUsd": 0
+}
+},
+{
+"marketId": "POLY-7743771-0",
+"sportsMarketType": "tennis_game_handicap",
+"title": "Milos Karol -1.5",
+"sportsLine": -1.5,
+"status": "open",
+"marketOptions": [
+{
+"label": "Milos Karol -1.5"
+}
+],
+"fee": {
+"rate": 0.05,
+"exponent": 1.0
+},
+"pricing": {
+"buyYesPriceUsd": 540000,
+"sellYesPriceUsd": 510000,
+"buyNoPriceUsd": 0,
+"sellNoPriceUsd": 0
+}
+},
+{
+"marketId": "POLY-7743771-1",
+"sportsMarketType": "tennis_game_handicap",
+"title": "Ivan Ivanov +1.5",
+"sportsLine": -1.5,
+"status": "open",
+"marketOptions": [
+{
+"label": "Ivan Ivanov +1.5"
+}
+],
+"fee": {
+"rate": 0.05,
+"exponent": 1.0
+},
+"pricing": {
+"buyYesPriceUsd": 490000,
+"sellYesPriceUsd": 460000,
+"buyNoPriceUsd": 0,
+"sellNoPriceUsd": 0
+}
+}
+]
+},
+{
+"eventId": "POLY-1544695",
+"subcategory": "atp",
+"metadata": {
+"title": "Monastir 3: Felix Balshaw vs Pavel Lagutin"
+},
+"beginAt": "1797075000",
+"isLive": false,
+"markets": [
+{
+"marketId": "POLY-7743473-0",
+"sportsMarketType": "moneyline",
+"title": "Felix Balshaw",
+"sportsLine": null,
+"status": "open",
+"marketOptions": [
+{
+"label": "Felix Balshaw"
+}
+],
+"fee": {
+"rate": 0.05,
+"exponent": 1.0
+},
+"pricing": {
+"buyYesPriceUsd": 640000,
+"sellYesPriceUsd": 630000,
+"buyNoPriceUsd": 0,
+"sellNoPriceUsd": 0
+}
+},
+{
+"marketId": "POLY-7743473-1",
+"sportsMarketType": "moneyline",
+"title": "Pavel Lagutin",
+"sportsLine": null,
+"status": "open",
+"marketOptions": [
+{
+"label": "Pavel Lagutin"
+}
+],
+"fee": {
+"rate": 0.05,
+"exponent": 1.0
+},
+"pricing": {
+"buyYesPriceUsd": 370000,
+"sellYesPriceUsd": 360000,
+"buyNoPriceUsd": 0,
+"sellNoPriceUsd": 0
+}
+},
+{
+"marketId": "POLY-7743774-0",
+"sportsMarketType": "tennis_set_totals",
+"title": "Over 2.5",
+"sportsLine": 2.5,
+"status": "open",
+"marketOptions": [
+{
+"label": "Over 2.5"
+}
+],
+"fee": {
+"rate": 0.05,
+"exponent": 1.0
+},
+"pricing": {
+"buyYesPriceUsd": 380000,
+"sellYesPriceUsd": 360000,
+"buyNoPriceUsd": 0,
+"sellNoPriceUsd": 0
+}
+},
+{
+"marketId": "POLY-7743774-1",
+"sportsMarketType": "tennis_set_totals",
+"title": "Under 2.5",
+"sportsLine": 2.5,
+"status": "open",
+"marketOptions": [
+{
+"label": "Under 2.5"
+}
+],
+"fee": {
+"rate": 0.05,
+"exponent": 1.0
+},
+"pricing": {
+"buyYesPriceUsd": 640000,
+"sellYesPriceUsd": 620000,
+"buyNoPriceUsd": 0,
+"sellNoPriceUsd": 0
+}
+},
+{
+"marketId": "POLY-7743776-0",
+"sportsMarketType": "tennis_match_totals",
+"title": "Over 21.5",
+"sportsLine": 21.5,
+"status": "open",
+"marketOptions": [
+{
+"label": "Over 21.5"
+}
+],
+"fee": {
+"rate": 0.05,
+"exponent": 1.0
+},
+"pricing": {
+"buyYesPriceUsd": 510000,
+"sellYesPriceUsd": 490000,
+"buyNoPriceUsd": 0,
+"sellNoPriceUsd": 0
+}
+},
+{
+"marketId": "POLY-7743776-1",
+"sportsMarketType": "tennis_match_totals",
+"title": "Under 21.5",
+"sportsLine": 21.5,
+"status": "open",
+"marketOptions": [
+{
+"label": "Under 21.5"
+}
+],
+"fee": {
+"rate": 0.05,
+"exponent": 1.0
+},
+"pricing": {
+"buyYesPriceUsd": 510000,
+"sellYesPriceUsd": 490000,
+"buyNoPriceUsd": 0,
+"sellNoPriceUsd": 0
+}
+},
+{
+"marketId": "POLY-7743778-0",
+"sportsMarketType": "tennis_match_totals",
+"title": "Over 22.5",
+"sportsLine": 22.5,
+"status": "open",
+"marketOptions": [
+{
+"label": "Over 22.5"
+}
+],
+"fee": {
+"rate": 0.05,
+"exponent": 1.0
+},
+"pricing": {
+"buyYesPriceUsd": 440000,
+"sellYesPriceUsd": 420000,
+"buyNoPriceUsd": 0,
+"sellNoPriceUsd": 0
+}
+},
+{
+"marketId": "POLY-7743778-1",
+"sportsMarketType": "tennis_match_totals",
+"title": "Under 22.5",
+"sportsLine": 22.5,
+"status": "open",
+"marketOptions": [
+{
+"label": "Under 22.5"
+}
+],
+"fee": {
+"rate": 0.05,
+"exponent": 1.0
+},
+"pricing": {
+"buyYesPriceUsd": 580000,
+"sellYesPriceUsd": 560000,
+"buyNoPriceUsd": 0,
+"sellNoPriceUsd": 0
+}
+},
+{
+"marketId": "POLY-7743781-0",
+"sportsMarketType": "tennis_match_totals",
+"title": "Over 23.5",
+"sportsLine": 23.5,
+"status": "open",
+"marketOptions": [
+{
+"label": "Over 23.5"
+}
+],
+"fee": {
+"rate": 0.05,
+"exponent": 1.0
+},
+"pricing": {
+"buyYesPriceUsd": 970000,
+"sellYesPriceUsd": 0,
+"buyNoPriceUsd": 0,
+"sellNoPriceUsd": 0
+}
+},
+{
+"marketId": "POLY-7743781-1",
+"sportsMarketType": "tennis_match_totals",
+"title": "Under 23.5",
+"sportsLine": 23.5,
+"status": "open",
+"marketOptions": [
+{
+"label": "Under 23.5"
+}
+],
+"fee": {
+"rate": 0.05,
+"exponent": 1.0
+},
+"pricing": {
+"buyYesPriceUsd": 0,
+"sellYesPriceUsd": 30000,
+"buyNoPriceUsd": 0,
+"sellNoPriceUsd": 0
+}
+},
+{
+"marketId": "POLY-7743784-0",
+"sportsMarketType": "handicap",
+"title": "Felix Balshaw -1.5",
+"sportsLine": -1.5,
+"status": "open",
+"marketOptions": [
+{
+"label": "Felix Balshaw -1.5"
+}
+],
+"fee": {
+"rate": 0.05,
+"exponent": 1.0
+},
+"pricing": {
+"buyYesPriceUsd": 430000,
+"sellYesPriceUsd": 410000,
+"buyNoPriceUsd": 0,
+"sellNoPriceUsd": 0
+}
+},
+{
+"marketId": "POLY-7743784-1",
+"sportsMarketType": "handicap",
+"title": "Pavel Lagutin +1.5",
+"sportsLine": -1.5,
+"status": "open",
+"marketOptions": [
+{
+"label": "Pavel Lagutin +1.5"
+}
+],
+"fee": {
+"rate": 0.05,
+"exponent": 1.0
+},
+"pricing": {
+"buyYesPriceUsd": 590000,
+"sellYesPriceUsd": 570000,
+"buyNoPriceUsd": 0,
+"sellNoPriceUsd": 0
+}
+},
+{
+"marketId": "POLY-7743786-0",
+"sportsMarketType": "handicap",
+"title": "Pavel Lagutin -1.5",
+"sportsLine": -1.5,
+"status": "open",
+"marketOptions": [
+{
+"label": "Pavel Lagutin -1.5"
+}
+],
+"fee": {
+"rate": 0.05,
+"exponent": 1.0
+},
+"pricing": {
+"buyYesPriceUsd": 210000,
+"sellYesPriceUsd": 200000,
+"buyNoPriceUsd": 0,
+"sellNoPriceUsd": 0
+}
+},
+{
+"marketId": "POLY-7743786-1",
+"sportsMarketType": "handicap",
+"title": "Felix Balshaw +1.5",
+"sportsLine": -1.5,
+"status": "open",
+"marketOptions": [
+{
+"label": "Felix Balshaw +1.5"
+}
+],
+"fee": {
+"rate": 0.05,
+"exponent": 1.0
+},
+"pricing": {
+"buyYesPriceUsd": 800000,
+"sellYesPriceUsd": 790000,
+"buyNoPriceUsd": 0,
+"sellNoPriceUsd": 0
+}
+},
+{
+"marketId": "POLY-7745650-0",
+"sportsMarketType": "tennis_game_handicap",
+"title": "Felix Balshaw -3.5",
+"sportsLine": -3.5,
+"status": "open",
+"marketOptions": [
+{
+"label": "Felix Balshaw -3.5"
+}
+],
+"fee": {
+"rate": 0.05,
+"exponent": 1.0
+},
+"pricing": {
+"buyYesPriceUsd": 490000,
+"sellYesPriceUsd": 460000,
+"buyNoPriceUsd": 0,
+"sellNoPriceUsd": 0
+}
+},
+{
+"marketId": "POLY-7745650-1",
+"sportsMarketType": "tennis_game_handicap",
+"title": "Pavel Lagutin +3.5",
+"sportsLine": -3.5,
+"status": "open",
+"marketOptions": [
+{
+"label": "Pavel Lagutin +3.5"
+}
+],
+"fee": {
+"rate": 0.05,
+"exponent": 1.0
+},
+"pricing": {
+"buyYesPriceUsd": 540000,
+"sellYesPriceUsd": 510000,
+"buyNoPriceUsd": 0,
+"sellNoPriceUsd": 0
+}
+}
+]
+},
+{
+"eventId": "POLY-1544772",
+"subcategory": "atp",
+"metadata": {
+"title": "Monastir 3: Karim Bennani vs Roberto Carballes Baena"
+},
+"beginAt": "1797069600",
+"isLive": false,
+"markets": [
+{
+"marketId": "POLY-7743881-0",
+"sportsMarketType": "moneyline",
+"title": "Karim Bennani",
+"sportsLine": null,
+"status": "open",
+"marketOptions": [
+{
+"label": "Karim Bennani"
+}
+],
+"fee": {
+"rate": 0.05,
+"exponent": 1.0
+},
+"pricing": {
+"buyYesPriceUsd": 390000,
+"sellYesPriceUsd": 380000,
+"buyNoPriceUsd": 0,
+"sellNoPriceUsd": 0
+}
+},
+{
+"marketId": "POLY-7743881-1",
+"sportsMarketType": "moneyline",
+"title": "Roberto Carballes Baena",
+"sportsLine": null,
+"status": "open",
+"marketOptions": [
+{
+"label": "Roberto Carballes Baena"
+}
+],
+"fee": {
+"rate": 0.05,
+"exponent": 1.0
+},
+"pricing": {
+"buyYesPriceUsd": 620000,
+"sellYesPriceUsd": 610000,
+"buyNoPriceUsd": 0,
+"sellNoPriceUsd": 0
+}
+},
+{
+"marketId": "POLY-7744546-0",
+"sportsMarketType": "tennis_set_totals",
+"title": "Over 2.5",
+"sportsLine": 2.5,
+"status": "open",
+"marketOptions": [
+{
+"label": "Over 2.5"
+}
+],
+"fee": {
+"rate": 0.05,
+"exponent": 1.0
+},
+"pricing": {
+"buyYesPriceUsd": 360000,
+"sellYesPriceUsd": 340000,
+"buyNoPriceUsd": 0,
+"sellNoPriceUsd": 0
+}
+},
+{
+"marketId": "POLY-7744546-1",
+"sportsMarketType": "tennis_set_totals",
+"title": "Under 2.5",
+"sportsLine": 2.5,
+"status": "open",
+"marketOptions": [
+{
+"label": "Under 2.5"
+}
+],
+"fee": {
+"rate": 0.05,
+"exponent": 1.0
+},
+"pricing": {
+"buyYesPriceUsd": 660000,
+"sellYesPriceUsd": 640000,
+"buyNoPriceUsd": 0,
+"sellNoPriceUsd": 0
+}
+},
+{
+"marketId": "POLY-7744548-0",
+"sportsMarketType": "tennis_match_totals",
+"title": "Over 21.5",
+"sportsLine": 21.5,
+"status": "open",
+"marketOptions": [
+{
+"label": "Over 21.5"
+}
+],
+"fee": {
+"rate": 0.05,
+"exponent": 1.0
+},
+"pricing": {
+"buyYesPriceUsd": 490000,
+"sellYesPriceUsd": 470000,
+"buyNoPriceUsd": 0,
+"sellNoPriceUsd": 0
+}
+},
+{
+"marketId": "POLY-7744548-1",
+"sportsMarketType": "tennis_match_totals",
+"title": "Under 21.5",
+"sportsLine": 21.5,
+"status": "open",
+"marketOptions": [
+{
+"label": "Under 21.5"
+}
+],
+"fee": {
+"rate": 0.05,
+"exponent": 1.0
+},
+"pricing": {
+"buyYesPriceUsd": 530000,
+"sellYesPriceUsd": 510000,
+"buyNoPriceUsd": 0,
+"sellNoPriceUsd": 0
+}
+},
+{
+"marketId": "POLY-7744551-0",
+"sportsMarketType": "tennis_match_totals",
+"title": "Over 22.5",
+"sportsLine": 22.5,
+"status": "open",
+"marketOptions": [
+{
+"label": "Over 22.5"
+}
+],
+"fee": {
+"rate": 0.05,
+"exponent": 1.0
+},
+"pricing": {
+"buyYesPriceUsd": 460000,
+"sellYesPriceUsd": 0,
+"buyNoPriceUsd": 0,
+"sellNoPriceUsd": 0
+}
+},
+{
+"marketId": "POLY-7744551-1",
+"sportsMarketType": "tennis_match_totals",
+"title": "Under 22.5",
+"sportsLine": 22.5,
+"status": "open",
+"marketOptions": [
+{
+"label": "Under 22.5"
+}
+],
+"fee": {
+"rate": 0.05,
+"exponent": 1.0
+},
+"pricing": {
+"buyYesPriceUsd": 0,
+"sellYesPriceUsd": 540000,
+"buyNoPriceUsd": 0,
+"sellNoPriceUsd": 0
+}
+},
+{
+"marketId": "POLY-7744553-0",
+"sportsMarketType": "tennis_match_totals",
+"title": "Over 23.5",
+"sportsLine": 23.5,
+"status": "open",
+"marketOptions": [
+{
+"label": "Over 23.5"
+}
+],
+"fee": {
+"rate": 0.05,
+"exponent": 1.0
+},
+"pricing": {
+"buyYesPriceUsd": 970000,
+"sellYesPriceUsd": 0,
+"buyNoPriceUsd": 0,
+"sellNoPriceUsd": 0
+}
+},
+{
+"marketId": "POLY-7744553-1",
+"sportsMarketType": "tennis_match_totals",
+"title": "Under 23.5",
+"sportsLine": 23.5,
+"status": "open",
+"marketOptions": [
+{
+"label": "Under 23.5"
+}
+],
+"fee": {
+"rate": 0.05,
+"exponent": 1.0
+},
+"pricing": {
+"buyYesPriceUsd": 0,
+"sellYesPriceUsd": 30000,
+"buyNoPriceUsd": 0,
+"sellNoPriceUsd": 0
+}
+},
+{
+"marketId": "POLY-7744556-0",
+"sportsMarketType": "handicap",
+"title": "Karim Bennani -1.5",
+"sportsLine": -1.5,
+"status": "open",
+"marketOptions": [
+{
+"label": "Karim Bennani -1.5"
+}
+],
+"fee": {
+"rate": 0.05,
+"exponent": 1.0
+},
+"pricing": {
+"buyYesPriceUsd": 240000,
+"sellYesPriceUsd": 220000,
+"buyNoPriceUsd": 0,
+"sellNoPriceUsd": 0
+}
+},
+{
+"marketId": "POLY-7744556-1",
+"sportsMarketType": "handicap",
+"title": "Roberto Carballes Baena +1.5",
+"sportsLine": -1.5,
+"status": "open",
+"marketOptions": [
+{
+"label": "Roberto Carballes Baena +1.5"
+}
+],
+"fee": {
+"rate": 0.05,
+"exponent": 1.0
+},
+"pricing": {
+"buyYesPriceUsd": 780000,
+"sellYesPriceUsd": 760000,
+"buyNoPriceUsd": 0,
+"sellNoPriceUsd": 0
+}
+},
+{
+"marketId": "POLY-7744559-0",
+"sportsMarketType": "handicap",
+"title": "Roberto Carballes Baena -1.5",
+"sportsLine": -1.5,
+"status": "open",
+"marketOptions": [
+{
+"label": "Roberto Carballes Baena -1.5"
+}
+],
+"fee": {
+"rate": 0.05,
+"exponent": 1.0
+},
+"pricing": {
+"buyYesPriceUsd": 430000,
+"sellYesPriceUsd": 410000,
+"buyNoPriceUsd": 0,
+"sellNoPriceUsd": 0
+}
+},
+{
+"marketId": "POLY-7744559-1",
+"sportsMarketType": "handicap",
+"title": "Karim Bennani +1.5",
+"sportsLine": -1.5,
+"status": "open",
+"marketOptions": [
+{
+"label": "Karim Bennani +1.5"
+}
+],
+"fee": {
+"rate": 0.05,
+"exponent": 1.0
+},
+"pricing": {
+"buyYesPriceUsd": 590000,
+"sellYesPriceUsd": 570000,
+"buyNoPriceUsd": 0,
+"sellNoPriceUsd": 0
+}
+},
+{
+"marketId": "POLY-7745647-0",
+"sportsMarketType": "tennis_game_handicap",
+"title": "Roberto Carballes Baena -2.5",
+"sportsLine": -2.5,
+"status": "open",
+"marketOptions": [
+{
+"label": "Roberto Carballes Baena -2.5"
+}
+],
+"fee": {
+"rate": 0.05,
+"exponent": 1.0
+},
+"pricing": {
+"buyYesPriceUsd": 540000,
+"sellYesPriceUsd": 510000,
+"buyNoPriceUsd": 0,
+"sellNoPriceUsd": 0
+}
+},
+{
+"marketId": "POLY-7745647-1",
+"sportsMarketType": "tennis_game_handicap",
+"title": "Karim Bennani +2.5",
+"sportsLine": -2.5,
+"status": "open",
+"marketOptions": [
+{
+"label": "Karim Bennani +2.5"
+}
+],
+"fee": {
+"rate": 0.05,
+"exponent": 1.0
+},
+"pricing": {
+"buyYesPriceUsd": 490000,
+"sellYesPriceUsd": 460000,
+"buyNoPriceUsd": 0,
+"sellNoPriceUsd": 0
+}
+}
+]
+},
+{
+"eventId": "POLY-1544906",
+"subcategory": "atp",
+"metadata": {
+"title": "Trnava 2: Max Wiskandt vs Lui Maxted"
+},
+"beginAt": "1797075000",
+"isLive": false,
+"markets": [
+{
+"marketId": "POLY-7744501-0",
+"sportsMarketType": "moneyline",
+"title": "Max Wiskandt",
+"sportsLine": null,
+"status": "open",
+"marketOptions": [
+{
+"label": "Max Wiskandt"
+}
+],
+"fee": {
+"rate": 0.05,
+"exponent": 1.0
+},
+"pricing": {
+"buyYesPriceUsd": 300000,
+"sellYesPriceUsd": 290000,
+"buyNoPriceUsd": 0,
+"sellNoPriceUsd": 0
+}
+},
+{
+"marketId": "POLY-7744501-1",
+"sportsMarketType": "moneyline",
+"title": "Lui Maxted",
+"sportsLine": null,
+"status": "open",
+"marketOptions": [
+{
+"label": "Lui Maxted"
+}
+],
+"fee": {
+"rate": 0.05,
+"exponent": 1.0
+},
+"pricing": {
+"buyYesPriceUsd": 710000,
+"sellYesPriceUsd": 700000,
+"buyNoPriceUsd": 0,
+"sellNoPriceUsd": 0
+}
+},
+{
+"marketId": "POLY-7744547-0",
+"sportsMarketType": "tennis_set_totals",
+"title": "Over 2.5",
+"sportsLine": 2.5,
+"status": "open",
+"marketOptions": [
+{
+"label": "Over 2.5"
+}
+],
+"fee": {
+"rate": 0.05,
+"exponent": 1.0
+},
+"pricing": {
+"buyYesPriceUsd": 350000,
+"sellYesPriceUsd": 330000,
+"buyNoPriceUsd": 0,
+"sellNoPriceUsd": 0
+}
+},
+{
+"marketId": "POLY-7744547-1",
+"sportsMarketType": "tennis_set_totals",
+"title": "Under 2.5",
+"sportsLine": 2.5,
+"status": "open",
+"marketOptions": [
+{
+"label": "Under 2.5"
+}
+],
+"fee": {
+"rate": 0.05,
+"exponent": 1.0
+},
+"pricing": {
+"buyYesPriceUsd": 670000,
+"sellYesPriceUsd": 650000,
+"buyNoPriceUsd": 0,
+"sellNoPriceUsd": 0
+}
+},
+{
+"marketId": "POLY-7744550-0",
+"sportsMarketType": "tennis_match_totals",
+"title": "Over 21.5",
+"sportsLine": 21.5,
+"status": "open",
+"marketOptions": [
+{
+"label": "Over 21.5"
+}
+],
+"fee": {
+"rate": 0.05,
+"exponent": 1.0
+},
+"pricing": {
+"buyYesPriceUsd": 510000,
+"sellYesPriceUsd": 480000,
+"buyNoPriceUsd": 0,
+"sellNoPriceUsd": 0
+}
+},
+{
+"marketId": "POLY-7744550-1",
+"sportsMarketType": "tennis_match_totals",
+"title": "Under 21.5",
+"sportsLine": 21.5,
+"status": "open",
+"marketOptions": [
+{
+"label": "Under 21.5"
+}
+],
+"fee": {
+"rate": 0.05,
+"exponent": 1.0
+},
+"pricing": {
+"buyYesPriceUsd": 520000,
+"sellYesPriceUsd": 490000,
+"buyNoPriceUsd": 0,
+"sellNoPriceUsd": 0
+}
+},
+{
+"marketId": "POLY-7744554-0",
+"sportsMarketType": "tennis_match_totals",
+"title": "Over 22.5",
+"sportsLine": 22.5,
+"status": "open",
+"marketOptions": [
+{
+"label": "Over 22.5"
+}
+],
+"fee": {
+"rate": 0.05,
+"exponent": 1.0
+},
+"pricing": {
+"buyYesPriceUsd": 440000,
+"sellYesPriceUsd": 410000,
+"buyNoPriceUsd": 0,
+"sellNoPriceUsd": 0
+}
+},
+{
+"marketId": "POLY-7744554-1",
+"sportsMarketType": "tennis_match_totals",
+"title": "Under 22.5",
+"sportsLine": 22.5,
+"status": "open",
+"marketOptions": [
+{
+"label": "Under 22.5"
+}
+],
+"fee": {
+"rate": 0.05,
+"exponent": 1.0
+},
+"pricing": {
+"buyYesPriceUsd": 590000,
+"sellYesPriceUsd": 560000,
+"buyNoPriceUsd": 0,
+"sellNoPriceUsd": 0
+}
+},
+{
+"marketId": "POLY-7744557-0",
+"sportsMarketType": "tennis_match_totals",
+"title": "Over 23.5",
+"sportsLine": 23.5,
+"status": "open",
+"marketOptions": [
+{
+"label": "Over 23.5"
+}
+],
+"fee": {
+"rate": 0.05,
+"exponent": 1.0
+},
+"pricing": {
+"buyYesPriceUsd": 970000,
+"sellYesPriceUsd": 0,
+"buyNoPriceUsd": 0,
+"sellNoPriceUsd": 0
+}
+},
+{
+"marketId": "POLY-7744557-1",
+"sportsMarketType": "tennis_match_totals",
+"title": "Under 23.5",
+"sportsLine": 23.5,
+"status": "open",
+"marketOptions": [
+{
+"label": "Under 23.5"
+}
+],
+"fee": {
+"rate": 0.05,
+"exponent": 1.0
+},
+"pricing": {
+"buyYesPriceUsd": 0,
+"sellYesPriceUsd": 30000,
+"buyNoPriceUsd": 0,
+"sellNoPriceUsd": 0
+}
+},
+{
+"marketId": "POLY-7744560-0",
+"sportsMarketType": "handicap",
+"title": "Max Wiskandt -1.5",
+"sportsLine": -1.5,
+"status": "open",
+"marketOptions": [
+{
+"label": "Max Wiskandt -1.5"
+}
+],
+"fee": {
+"rate": 0.05,
+"exponent": 1.0
+},
+"pricing": {
+"buyYesPriceUsd": 170000,
+"sellYesPriceUsd": 140000,
+"buyNoPriceUsd": 0,
+"sellNoPriceUsd": 0
+}
+},
+{
+"marketId": "POLY-7744560-1",
+"sportsMarketType": "handicap",
+"title": "Lui Maxted +1.5",
+"sportsLine": -1.5,
+"status": "open",
+"marketOptions": [
+{
+"label": "Lui Maxted +1.5"
+}
+],
+"fee": {
+"rate": 0.05,
+"exponent": 1.0
+},
+"pricing": {
+"buyYesPriceUsd": 860000,
+"sellYesPriceUsd": 830000,
+"buyNoPriceUsd": 0,
+"sellNoPriceUsd": 0
+}
+},
+{
+"marketId": "POLY-7744562-0",
+"sportsMarketType": "handicap",
+"title": "Lui Maxted -1.5",
+"sportsLine": -1.5,
+"status": "open",
+"marketOptions": [
+{
+"label": "Lui Maxted -1.5"
+}
+],
+"fee": {
+"rate": 0.05,
+"exponent": 1.0
+},
+"pricing": {
+"buyYesPriceUsd": 500000,
+"sellYesPriceUsd": 480000,
+"buyNoPriceUsd": 0,
+"sellNoPriceUsd": 0
+}
+},
+{
+"marketId": "POLY-7744562-1",
+"sportsMarketType": "handicap",
+"title": "Max Wiskandt +1.5",
+"sportsLine": -1.5,
+"status": "open",
+"marketOptions": [
+{
+"label": "Max Wiskandt +1.5"
+}
+],
+"fee": {
+"rate": 0.05,
+"exponent": 1.0
+},
+"pricing": {
+"buyYesPriceUsd": 520000,
+"sellYesPriceUsd": 500000,
+"buyNoPriceUsd": 0,
+"sellNoPriceUsd": 0
+}
+},
+{
+"marketId": "POLY-7745646-0",
+"sportsMarketType": "tennis_game_handicap",
+"title": "Lui Maxted -4.5",
+"sportsLine": -4.5,
+"status": "open",
+"marketOptions": [
+{
+"label": "Lui Maxted -4.5"
+}
+],
+"fee": {
+"rate": 0.05,
+"exponent": 1.0
+},
+"pricing": {
+"buyYesPriceUsd": 420000,
+"sellYesPriceUsd": 400000,
+"buyNoPriceUsd": 0,
+"sellNoPriceUsd": 0
+}
+},
+{
+"marketId": "POLY-7745646-1",
+"sportsMarketType": "tennis_game_handicap",
+"title": "Max Wiskandt +4.5",
+"sportsLine": -4.5,
+"status": "open",
+"marketOptions": [
+{
+"label": "Max Wiskandt +4.5"
+}
+],
+"fee": {
+"rate": 0.05,
+"exponent": 1.0
+},
+"pricing": {
+"buyYesPriceUsd": 600000,
+"sellYesPriceUsd": 580000,
+"buyNoPriceUsd": 0,
+"sellNoPriceUsd": 0
+}
+}
+]
+},
+{
+"eventId": "POLY-1545132",
+"subcategory": "atp",
+"metadata": {
+"title": "Copenhagen: Daniel Rincon vs Johannus Monday"
+},
+"beginAt": "1797075000",
+"isLive": false,
+"markets": [
+{
+"marketId": "POLY-7745220-0",
+"sportsMarketType": "moneyline",
+"title": "Daniel Rincon",
+"sportsLine": null,
+"status": "open",
+"marketOptions": [
+{
+"label": "Daniel Rincon"
+}
+],
+"fee": {
+"rate": 0.05,
+"exponent": 1.0
+},
+"pricing": {
+"buyYesPriceUsd": 540000,
+"sellYesPriceUsd": 530000,
+"buyNoPriceUsd": 0,
+"sellNoPriceUsd": 0
+}
+},
+{
+"marketId": "POLY-7745220-1",
+"sportsMarketType": "moneyline",
+"title": "Johannus Monday",
+"sportsLine": null,
+"status": "open",
+"marketOptions": [
+{
+"label": "Johannus Monday"
+}
+],
+"fee": {
+"rate": 0.05,
+"exponent": 1.0
+},
+"pricing": {
+"buyYesPriceUsd": 470000,
+"sellYesPriceUsd": 460000,
+"buyNoPriceUsd": 0,
+"sellNoPriceUsd": 0
+}
+},
+{
+"marketId": "POLY-7745653-0",
+"sportsMarketType": "tennis_set_totals",
+"title": "Over 2.5",
+"sportsLine": 2.5,
+"status": "open",
+"marketOptions": [
+{
+"label": "Over 2.5"
+}
+],
+"fee": {
+"rate": 0.05,
+"exponent": 1.0
+},
+"pricing": {
+"buyYesPriceUsd": 410000,
+"sellYesPriceUsd": 390000,
+"buyNoPriceUsd": 0,
+"sellNoPriceUsd": 0
+}
+},
+{
+"marketId": "POLY-7745653-1",
+"sportsMarketType": "tennis_set_totals",
+"title": "Under 2.5",
+"sportsLine": 2.5,
+"status": "open",
+"marketOptions": [
+{
+"label": "Under 2.5"
+}
+],
+"fee": {
+"rate": 0.05,
+"exponent": 1.0
+},
+"pricing": {
+"buyYesPriceUsd": 610000,
+"sellYesPriceUsd": 590000,
+"buyNoPriceUsd": 0,
+"sellNoPriceUsd": 0
+}
+},
+{
+"marketId": "POLY-7745655-0",
+"sportsMarketType": "tennis_match_totals",
+"title": "Over 21.5",
+"sportsLine": 21.5,
+"status": "open",
+"marketOptions": [
+{
+"label": "Over 21.5"
+}
+],
+"fee": {
+"rate": 0.05,
+"exponent": 1.0
+},
+"pricing": {
+"buyYesPriceUsd": 970000,
+"sellYesPriceUsd": 0,
+"buyNoPriceUsd": 0,
+"sellNoPriceUsd": 0
+}
+},
+{
+"marketId": "POLY-7745655-1",
+"sportsMarketType": "tennis_match_totals",
+"title": "Under 21.5",
+"sportsLine": 21.5,
+"status": "open",
+"marketOptions": [
+{
+"label": "Under 21.5"
+}
+],
+"fee": {
+"rate": 0.05,
+"exponent": 1.0
+},
+"pricing": {
+"buyYesPriceUsd": 0,
+"sellYesPriceUsd": 30000,
+"buyNoPriceUsd": 0,
+"sellNoPriceUsd": 0
+}
+},
+{
+"marketId": "POLY-7745657-0",
+"sportsMarketType": "tennis_match_totals",
+"title": "Over 22.5",
+"sportsLine": 22.5,
+"status": "open",
+"marketOptions": [
+{
+"label": "Over 22.5"
+}
+],
+"fee": {
+"rate": 0.05,
+"exponent": 1.0
+},
+"pricing": {
+"buyYesPriceUsd": 530000,
+"sellYesPriceUsd": 510000,
+"buyNoPriceUsd": 0,
+"sellNoPriceUsd": 0
+}
+},
+{
+"marketId": "POLY-7745657-1",
+"sportsMarketType": "tennis_match_totals",
+"title": "Under 22.5",
+"sportsLine": 22.5,
+"status": "open",
+"marketOptions": [
+{
+"label": "Under 22.5"
+}
+],
+"fee": {
+"rate": 0.05,
+"exponent": 1.0
+},
+"pricing": {
+"buyYesPriceUsd": 490000,
+"sellYesPriceUsd": 470000,
+"buyNoPriceUsd": 0,
+"sellNoPriceUsd": 0
+}
+},
+{
+"marketId": "POLY-7745659-0",
+"sportsMarketType": "tennis_match_totals",
+"title": "Over 23.5",
+"sportsLine": 23.5,
+"status": "open",
+"marketOptions": [
+{
+"label": "Over 23.5"
+}
+],
+"fee": {
+"rate": 0.05,
+"exponent": 1.0
+},
+"pricing": {
+"buyYesPriceUsd": 470000,
+"sellYesPriceUsd": 440000,
+"buyNoPriceUsd": 0,
+"sellNoPriceUsd": 0
+}
+},
+{
+"marketId": "POLY-7745659-1",
+"sportsMarketType": "tennis_match_totals",
+"title": "Under 23.5",
+"sportsLine": 23.5,
+"status": "open",
+"marketOptions": [
+{
+"label": "Under 23.5"
+}
+],
+"fee": {
+"rate": 0.05,
+"exponent": 1.0
+},
+"pricing": {
+"buyYesPriceUsd": 560000,
+"sellYesPriceUsd": 530000,
+"buyNoPriceUsd": 0,
+"sellNoPriceUsd": 0
+}
+},
+{
+"marketId": "POLY-7745661-0",
+"sportsMarketType": "handicap",
+"title": "Daniel Rincon -1.5",
+"sportsLine": -1.5,
+"status": "open",
+"marketOptions": [
+{
+"label": "Daniel Rincon -1.5"
+}
+],
+"fee": {
+"rate": 0.05,
+"exponent": 1.0
+},
+"pricing": {
+"buyYesPriceUsd": 340000,
+"sellYesPriceUsd": 310000,
+"buyNoPriceUsd": 0,
+"sellNoPriceUsd": 0
+}
+},
+{
+"marketId": "POLY-7745661-1",
+"sportsMarketType": "handicap",
+"title": "Johannus Monday +1.5",
+"sportsLine": -1.5,
+"status": "open",
+"marketOptions": [
+{
+"label": "Johannus Monday +1.5"
+}
+],
+"fee": {
+"rate": 0.05,
+"exponent": 1.0
+},
+"pricing": {
+"buyYesPriceUsd": 690000,
+"sellYesPriceUsd": 660000,
+"buyNoPriceUsd": 0,
+"sellNoPriceUsd": 0
+}
+},
+{
+"marketId": "POLY-7745662-0",
+"sportsMarketType": "handicap",
+"title": "Johannus Monday -1.5",
+"sportsLine": -1.5,
+"status": "open",
+"marketOptions": [
+{
+"label": "Johannus Monday -1.5"
+}
+],
+"fee": {
+"rate": 0.05,
+"exponent": 1.0
+},
+"pricing": {
+"buyYesPriceUsd": 300000,
+"sellYesPriceUsd": 270000,
+"buyNoPriceUsd": 0,
+"sellNoPriceUsd": 0
+}
+},
+{
+"marketId": "POLY-7745662-1",
+"sportsMarketType": "handicap",
+"title": "Daniel Rincon +1.5",
+"sportsLine": -1.5,
+"status": "open",
+"marketOptions": [
+{
+"label": "Daniel Rincon +1.5"
+}
+],
+"fee": {
+"rate": 0.05,
+"exponent": 1.0
+},
+"pricing": {
+"buyYesPriceUsd": 730000,
+"sellYesPriceUsd": 700000,
+"buyNoPriceUsd": 0,
+"sellNoPriceUsd": 0
+}
+},
+{
+"marketId": "POLY-7746896-0",
+"sportsMarketType": "tennis_game_handicap",
+"title": "Daniel Rincon -1.5",
+"sportsLine": -1.5,
+"status": "open",
+"marketOptions": [
+{
+"label": "Daniel Rincon -1.5"
+}
+],
+"fee": {
+"rate": 0.05,
+"exponent": 1.0
+},
+"pricing": {
+"buyYesPriceUsd": 480000,
+"sellYesPriceUsd": 450000,
+"buyNoPriceUsd": 0,
+"sellNoPriceUsd": 0
+}
+},
+{
+"marketId": "POLY-7746896-1",
+"sportsMarketType": "tennis_game_handicap",
+"title": "Johannus Monday +1.5",
+"sportsLine": -1.5,
+"status": "open",
+"marketOptions": [
+{
+"label": "Johannus Monday +1.5"
+}
+],
+"fee": {
+"rate": 0.05,
+"exponent": 1.0
+},
+"pricing": {
+"buyYesPriceUsd": 550000,
+"sellYesPriceUsd": 520000,
+"buyNoPriceUsd": 0,
+"sellNoPriceUsd": 0
+}
+}
+]
+},
+{
+"eventId": "POLY-1545626",
+"subcategory": "atp",
+"metadata": {
+"title": "Rio de Janeiro: Gonzalo Villanueva vs Federico Agustin Gomez"
+},
+"beginAt": "1797084000",
+"isLive": false,
+"markets": [
+{
+"marketId": "POLY-7748171-0",
+"sportsMarketType": "moneyline",
+"title": "Gonzalo Villanueva",
+"sportsLine": null,
+"status": "open",
+"marketOptions": [
+{
+"label": "Gonzalo Villanueva"
+}
+],
+"fee": {
+"rate": 0.05,
+"exponent": 1.0
+},
+"pricing": {
+"buyYesPriceUsd": 450000,
+"sellYesPriceUsd": 440000,
+"buyNoPriceUsd": 0,
+"sellNoPriceUsd": 0
+}
+},
+{
+"marketId": "POLY-7748171-1",
+"sportsMarketType": "moneyline",
+"title": "Federico Agustin Gomez",
+"sportsLine": null,
+"status": "open",
+"marketOptions": [
+{
+"label": "Federico Agustin Gomez"
+}
+],
+"fee": {
+"rate": 0.05,
+"exponent": 1.0
+},
+"pricing": {
+"buyYesPriceUsd": 560000,
+"sellYesPriceUsd": 550000,
+"buyNoPriceUsd": 0,
+"sellNoPriceUsd": 0
+}
+},
+{
+"marketId": "POLY-7748982-0",
+"sportsMarketType": "tennis_set_totals",
+"title": "Over 2.5",
+"sportsLine": 2.5,
+"status": "open",
+"marketOptions": [
+{
+"label": "Over 2.5"
+}
+],
+"fee": {
+"rate": 0.05,
+"exponent": 1.0
+},
+"pricing": {
+"buyYesPriceUsd": 420000,
+"sellYesPriceUsd": 390000,
+"buyNoPriceUsd": 0,
+"sellNoPriceUsd": 0
+}
+},
+{
+"marketId": "POLY-7748982-1",
+"sportsMarketType": "tennis_set_totals",
+"title": "Under 2.5",
+"sportsLine": 2.5,
+"status": "open",
+"marketOptions": [
+{
+"label": "Under 2.5"
+}
+],
+"fee": {
+"rate": 0.05,
+"exponent": 1.0
+},
+"pricing": {
+"buyYesPriceUsd": 610000,
+"sellYesPriceUsd": 580000,
+"buyNoPriceUsd": 0,
+"sellNoPriceUsd": 0
+}
+},
+{
+"marketId": "POLY-7748985-0",
+"sportsMarketType": "tennis_match_totals",
+"title": "Over 21.5",
+"sportsLine": 21.5,
+"status": "open",
+"marketOptions": [
+{
+"label": "Over 21.5"
+}
+],
+"fee": {
+"rate": 0.05,
+"exponent": 1.0
+},
+"pricing": {
+"buyYesPriceUsd": 560000,
+"sellYesPriceUsd": 530000,
+"buyNoPriceUsd": 0,
+"sellNoPriceUsd": 0
+}
+},
+{
+"marketId": "POLY-7748985-1",
+"sportsMarketType": "tennis_match_totals",
+"title": "Under 21.5",
+"sportsLine": 21.5,
+"status": "open",
+"marketOptions": [
+{
+"label": "Under 21.5"
+}
+],
+"fee": {
+"rate": 0.05,
+"exponent": 1.0
+},
+"pricing": {
+"buyYesPriceUsd": 470000,
+"sellYesPriceUsd": 440000,
+"buyNoPriceUsd": 0,
+"sellNoPriceUsd": 0
+}
+},
+{
+"marketId": "POLY-7748988-0",
+"sportsMarketType": "tennis_match_totals",
+"title": "Over 22.5",
+"sportsLine": 22.5,
+"status": "open",
+"marketOptions": [
+{
+"label": "Over 22.5"
+}
+],
+"fee": {
+"rate": 0.05,
+"exponent": 1.0
+},
+"pricing": {
+"buyYesPriceUsd": 490000,
+"sellYesPriceUsd": 460000,
+"buyNoPriceUsd": 0,
+"sellNoPriceUsd": 0
+}
+},
+{
+"marketId": "POLY-7748988-1",
+"sportsMarketType": "tennis_match_totals",
+"title": "Under 22.5",
+"sportsLine": 22.5,
+"status": "open",
+"marketOptions": [
+{
+"label": "Under 22.5"
+}
+],
+"fee": {
+"rate": 0.05,
+"exponent": 1.0
+},
+"pricing": {
+"buyYesPriceUsd": 540000,
+"sellYesPriceUsd": 510000,
+"buyNoPriceUsd": 0,
+"sellNoPriceUsd": 0
+}
+},
+{
+"marketId": "POLY-7748991-0",
+"sportsMarketType": "tennis_match_totals",
+"title": "Over 23.5",
+"sportsLine": 23.5,
+"status": "open",
+"marketOptions": [
+{
+"label": "Over 23.5"
+}
+],
+"fee": {
+"rate": 0.05,
+"exponent": 1.0
+},
+"pricing": {
+"buyYesPriceUsd": 470000,
+"sellYesPriceUsd": 20000,
+"buyNoPriceUsd": 0,
+"sellNoPriceUsd": 0
+}
+},
+{
+"marketId": "POLY-7748991-1",
+"sportsMarketType": "tennis_match_totals",
+"title": "Under 23.5",
+"sportsLine": 23.5,
+"status": "open",
+"marketOptions": [
+{
+"label": "Under 23.5"
+}
+],
+"fee": {
+"rate": 0.05,
+"exponent": 1.0
+},
+"pricing": {
+"buyYesPriceUsd": 980000,
+"sellYesPriceUsd": 530000,
+"buyNoPriceUsd": 0,
+"sellNoPriceUsd": 0
+}
+},
+{
+"marketId": "POLY-7748994-0",
+"sportsMarketType": "handicap",
+"title": "Federico Agustin Gomez -1.5",
+"sportsLine": -1.5,
+"status": "open",
+"marketOptions": [
+{
+"label": "Federico Agustin Gomez -1.5"
+}
+],
+"fee": {
+"rate": 0.05,
+"exponent": 1.0
+},
+"pricing": {
+"buyYesPriceUsd": 360000,
+"sellYesPriceUsd": 350000,
+"buyNoPriceUsd": 0,
+"sellNoPriceUsd": 0
+}
+},
+{
+"marketId": "POLY-7748994-1",
+"sportsMarketType": "handicap",
+"title": "Gonzalo Villanueva +1.5",
+"sportsLine": -1.5,
+"status": "open",
+"marketOptions": [
+{
+"label": "Gonzalo Villanueva +1.5"
+}
+],
+"fee": {
+"rate": 0.05,
+"exponent": 1.0
+},
+"pricing": {
+"buyYesPriceUsd": 650000,
+"sellYesPriceUsd": 640000,
+"buyNoPriceUsd": 0,
+"sellNoPriceUsd": 0
+}
+},
+{
+"marketId": "POLY-7748997-0",
+"sportsMarketType": "tennis_game_handicap",
+"title": "Federico Agustin Gomez -3.5",
+"sportsLine": -3.5,
+"status": "open",
+"marketOptions": [
+{
+"label": "Federico Agustin Gomez -3.5"
+}
+],
+"fee": {
+"rate": 0.05,
+"exponent": 1.0
+},
+"pricing": {
+"buyYesPriceUsd": 440000,
+"sellYesPriceUsd": 60000,
+"buyNoPriceUsd": 0,
+"sellNoPriceUsd": 0
+}
+},
+{
+"marketId": "POLY-7748997-1",
+"sportsMarketType": "tennis_game_handicap",
+"title": "Gonzalo Villanueva +3.5",
+"sportsLine": -3.5,
+"status": "open",
+"marketOptions": [
+{
+"label": "Gonzalo Villanueva +3.5"
+}
+],
+"fee": {
+"rate": 0.05,
+"exponent": 1.0
+},
+"pricing": {
+"buyYesPriceUsd": 940000,
+"sellYesPriceUsd": 560000,
+"buyNoPriceUsd": 0,
+"sellNoPriceUsd": 0
+}
+}
+]
+},
+{
+"eventId": "POLY-1545720",
+"subcategory": "atp",
+"metadata": {
+"title": "Copenhagen: Arthur Cazaux vs Buvaysar Gadamauri"
+},
+"beginAt": "1797082200",
+"isLive": false,
+"markets": [
+{
+"marketId": "POLY-7748680-0",
+"sportsMarketType": "moneyline",
+"title": "Arthur Cazaux",
+"sportsLine": null,
+"status": "open",
+"marketOptions": [
+{
+"label": "Arthur Cazaux"
+}
+],
+"fee": {
+"rate": 0.05,
+"exponent": 1.0
+},
+"pricing": {
+"buyYesPriceUsd": 840000,
+"sellYesPriceUsd": 830000,
+"buyNoPriceUsd": 0,
+"sellNoPriceUsd": 0
+}
+},
+{
+"marketId": "POLY-7748680-1",
+"sportsMarketType": "moneyline",
+"title": "Buvaysar Gadamauri",
+"sportsLine": null,
+"status": "open",
+"marketOptions": [
+{
+"label": "Buvaysar Gadamauri"
+}
+],
+"fee": {
+"rate": 0.05,
+"exponent": 1.0
+},
+"pricing": {
+"buyYesPriceUsd": 170000,
+"sellYesPriceUsd": 160000,
+"buyNoPriceUsd": 0,
+"sellNoPriceUsd": 0
+}
+},
+{
+"marketId": "POLY-7748981-0",
+"sportsMarketType": "tennis_set_totals",
+"title": "Over 2.5",
+"sportsLine": 2.5,
+"status": "open",
+"marketOptions": [
+{
+"label": "Over 2.5"
+}
+],
+"fee": {
+"rate": 0.05,
+"exponent": 1.0
+},
+"pricing": {
+"buyYesPriceUsd": 270000,
+"sellYesPriceUsd": 250000,
+"buyNoPriceUsd": 0,
+"sellNoPriceUsd": 0
+}
+},
+{
+"marketId": "POLY-7748981-1",
+"sportsMarketType": "tennis_set_totals",
+"title": "Under 2.5",
+"sportsLine": 2.5,
+"status": "open",
+"marketOptions": [
+{
+"label": "Under 2.5"
+}
+],
+"fee": {
+"rate": 0.05,
+"exponent": 1.0
+},
+"pricing": {
+"buyYesPriceUsd": 750000,
+"sellYesPriceUsd": 730000,
+"buyNoPriceUsd": 0,
+"sellNoPriceUsd": 0
+}
+},
+{
+"marketId": "POLY-7748984-0",
+"sportsMarketType": "tennis_match_totals",
+"title": "Over 21.5",
+"sportsLine": 21.5,
+"status": "open",
+"marketOptions": [
+{
+"label": "Over 21.5"
+}
+],
+"fee": {
+"rate": 0.05,
+"exponent": 1.0
+},
+"pricing": {
+"buyYesPriceUsd": 430000,
+"sellYesPriceUsd": 410000,
+"buyNoPriceUsd": 0,
+"sellNoPriceUsd": 0
+}
+},
+{
+"marketId": "POLY-7748984-1",
+"sportsMarketType": "tennis_match_totals",
+"title": "Under 21.5",
+"sportsLine": 21.5,
+"status": "open",
+"marketOptions": [
+{
+"label": "Under 21.5"
+}
+],
+"fee": {
+"rate": 0.05,
+"exponent": 1.0
+},
+"pricing": {
+"buyYesPriceUsd": 590000,
+"sellYesPriceUsd": 570000,
+"buyNoPriceUsd": 0,
+"sellNoPriceUsd": 0
+}
+},
+{
+"marketId": "POLY-7748987-0",
+"sportsMarketType": "tennis_match_totals",
+"title": "Over 22.5",
+"sportsLine": 22.5,
+"status": "open",
+"marketOptions": [
+{
+"label": "Over 22.5"
+}
+],
+"fee": {
+"rate": 0.05,
+"exponent": 1.0
+},
+"pricing": {
+"buyYesPriceUsd": 970000,
+"sellYesPriceUsd": 0,
+"buyNoPriceUsd": 0,
+"sellNoPriceUsd": 0
+}
+},
+{
+"marketId": "POLY-7748987-1",
+"sportsMarketType": "tennis_match_totals",
+"title": "Under 22.5",
+"sportsLine": 22.5,
+"status": "open",
+"marketOptions": [
+{
+"label": "Under 22.5"
+}
+],
+"fee": {
+"rate": 0.05,
+"exponent": 1.0
+},
+"pricing": {
+"buyYesPriceUsd": 0,
+"sellYesPriceUsd": 30000,
+"buyNoPriceUsd": 0,
+"sellNoPriceUsd": 0
+}
+},
+{
+"marketId": "POLY-7748989-0",
+"sportsMarketType": "tennis_match_totals",
+"title": "Over 23.5",
+"sportsLine": 23.5,
+"status": "open",
+"marketOptions": [
+{
+"label": "Over 23.5"
+}
+],
+"fee": {
+"rate": 0.05,
+"exponent": 1.0
+},
+"pricing": {
+"buyYesPriceUsd": 970000,
+"sellYesPriceUsd": 0,
+"buyNoPriceUsd": 0,
+"sellNoPriceUsd": 0
+}
+},
+{
+"marketId": "POLY-7748989-1",
+"sportsMarketType": "tennis_match_totals",
+"title": "Under 23.5",
+"sportsLine": 23.5,
+"status": "open",
+"marketOptions": [
+{
+"label": "Under 23.5"
+}
+],
+"fee": {
+"rate": 0.05,
+"exponent": 1.0
+},
+"pricing": {
+"buyYesPriceUsd": 0,
+"sellYesPriceUsd": 30000,
+"buyNoPriceUsd": 0,
+"sellNoPriceUsd": 0
+}
+},
+{
+"marketId": "POLY-7748992-0",
+"sportsMarketType": "handicap",
+"title": "Arthur Cazaux -1.5",
+"sportsLine": -1.5,
+"status": "open",
+"marketOptions": [
+{
+"label": "Arthur Cazaux -1.5"
+}
+],
+"fee": {
+"rate": 0.05,
+"exponent": 1.0
+},
+"pricing": {
+"buyYesPriceUsd": 670000,
+"sellYesPriceUsd": 650000,
+"buyNoPriceUsd": 0,
+"sellNoPriceUsd": 0
+}
+},
+{
+"marketId": "POLY-7748992-1",
+"sportsMarketType": "handicap",
+"title": "Buvaysar Gadamauri +1.5",
+"sportsLine": -1.5,
+"status": "open",
+"marketOptions": [
+{
+"label": "Buvaysar Gadamauri +1.5"
+}
+],
+"fee": {
+"rate": 0.05,
+"exponent": 1.0
+},
+"pricing": {
+"buyYesPriceUsd": 350000,
+"sellYesPriceUsd": 330000,
+"buyNoPriceUsd": 0,
+"sellNoPriceUsd": 0
+}
+},
+{
+"marketId": "POLY-7748995-0",
+"sportsMarketType": "handicap",
+"title": "Buvaysar Gadamauri -1.5",
+"sportsLine": -1.5,
+"status": "open",
+"marketOptions": [
+{
+"label": "Buvaysar Gadamauri -1.5"
+}
+],
+"fee": {
+"rate": 0.05,
+"exponent": 1.0
+},
+"pricing": {
+"buyYesPriceUsd": 100000,
+"sellYesPriceUsd": 70000,
+"buyNoPriceUsd": 0,
+"sellNoPriceUsd": 0
+}
+},
+{
+"marketId": "POLY-7748995-1",
+"sportsMarketType": "handicap",
+"title": "Arthur Cazaux +1.5",
+"sportsLine": -1.5,
+"status": "open",
+"marketOptions": [
+{
+"label": "Arthur Cazaux +1.5"
+}
+],
+"fee": {
+"rate": 0.05,
+"exponent": 1.0
+},
+"pricing": {
+"buyYesPriceUsd": 930000,
+"sellYesPriceUsd": 900000,
+"buyNoPriceUsd": 0,
+"sellNoPriceUsd": 0
+}
+},
+{
+"marketId": "POLY-7750492-0",
+"sportsMarketType": "tennis_game_handicap",
+"title": "Arthur Cazaux -5.5",
+"sportsLine": -5.5,
+"status": "open",
+"marketOptions": [
+{
+"label": "Arthur Cazaux -5.5"
+}
+],
+"fee": {
+"rate": 0.05,
+"exponent": 1.0
+},
+"pricing": {
+"buyYesPriceUsd": 390000,
+"sellYesPriceUsd": 370000,
+"buyNoPriceUsd": 0,
+"sellNoPriceUsd": 0
+}
+},
+{
+"marketId": "POLY-7750492-1",
+"sportsMarketType": "tennis_game_handicap",
+"title": "Buvaysar Gadamauri +5.5",
+"sportsLine": -5.5,
+"status": "open",
+"marketOptions": [
+{
+"label": "Buvaysar Gadamauri +5.5"
+}
+],
+"fee": {
+"rate": 0.05,
+"exponent": 1.0
+},
+"pricing": {
+"buyYesPriceUsd": 630000,
+"sellYesPriceUsd": 610000,
+"buyNoPriceUsd": 0,
+"sellNoPriceUsd": 0
+}
+}
+]
+},
+{
+"eventId": "POLY-1546228",
+"subcategory": "atp",
+"metadata": {
+"title": "La Paz: Mateus Cardoso Alves vs Luis Carlos Alvarez"
+},
+"beginAt": "1797091200",
+"isLive": false,
+"markets": [
+{
+"marketId": "POLY-7751491-0",
+"sportsMarketType": "moneyline",
+"title": "Mateus Cardoso Alves",
+"sportsLine": null,
+"status": "open",
+"marketOptions": [
+{
+"label": "Mateus Cardoso Alves"
+}
+],
+"fee": {
+"rate": 0.05,
+"exponent": 1.0
+},
+"pricing": {
+"buyYesPriceUsd": 300000,
+"sellYesPriceUsd": 290000,
+"buyNoPriceUsd": 0,
+"sellNoPriceUsd": 0
+}
+},
+{
+"marketId": "POLY-7751491-1",
+"sportsMarketType": "moneyline",
+"title": "Luis Carlos Alvarez",
+"sportsLine": null,
+"status": "open",
+"marketOptions": [
+{
+"label": "Luis Carlos Alvarez"
+}
+],
+"fee": {
+"rate": 0.05,
+"exponent": 1.0
+},
+"pricing": {
+"buyYesPriceUsd": 710000,
+"sellYesPriceUsd": 700000,
+"buyNoPriceUsd": 0,
+"sellNoPriceUsd": 0
+}
+},
+{
+"marketId": "POLY-7751875-0",
+"sportsMarketType": "tennis_set_totals",
+"title": "Over 2.5",
+"sportsLine": 2.5,
+"status": "open",
+"marketOptions": [
+{
+"label": "Over 2.5"
+}
+],
+"fee": {
+"rate": 0.05,
+"exponent": 1.0
+},
+"pricing": {
+"buyYesPriceUsd": 410000,
+"sellYesPriceUsd": 380000,
+"buyNoPriceUsd": 0,
+"sellNoPriceUsd": 0
+}
+},
+{
+"marketId": "POLY-7751875-1",
+"sportsMarketType": "tennis_set_totals",
+"title": "Under 2.5",
+"sportsLine": 2.5,
+"status": "open",
+"marketOptions": [
+{
+"label": "Under 2.5"
+}
+],
+"fee": {
+"rate": 0.05,
+"exponent": 1.0
+},
+"pricing": {
+"buyYesPriceUsd": 620000,
+"sellYesPriceUsd": 590000,
+"buyNoPriceUsd": 0,
+"sellNoPriceUsd": 0
+}
+},
+{
+"marketId": "POLY-7751877-0",
+"sportsMarketType": "tennis_match_totals",
+"title": "Over 21.5",
+"sportsLine": 21.5,
+"status": "open",
+"marketOptions": [
+{
+"label": "Over 21.5"
+}
+],
+"fee": {
+"rate": 0.05,
+"exponent": 1.0
+},
+"pricing": {
+"buyYesPriceUsd": 560000,
+"sellYesPriceUsd": 530000,
+"buyNoPriceUsd": 0,
+"sellNoPriceUsd": 0
+}
+},
+{
+"marketId": "POLY-7751877-1",
+"sportsMarketType": "tennis_match_totals",
+"title": "Under 21.5",
+"sportsLine": 21.5,
+"status": "open",
+"marketOptions": [
+{
+"label": "Under 21.5"
+}
+],
+"fee": {
+"rate": 0.05,
+"exponent": 1.0
+},
+"pricing": {
+"buyYesPriceUsd": 470000,
+"sellYesPriceUsd": 440000,
+"buyNoPriceUsd": 0,
+"sellNoPriceUsd": 0
+}
+},
+{
+"marketId": "POLY-7751878-0",
+"sportsMarketType": "tennis_match_totals",
+"title": "Over 22.5",
+"sportsLine": 22.5,
+"status": "open",
+"marketOptions": [
+{
+"label": "Over 22.5"
+}
+],
+"fee": {
+"rate": 0.05,
+"exponent": 1.0
+},
+"pricing": {
+"buyYesPriceUsd": 490000,
+"sellYesPriceUsd": 470000,
+"buyNoPriceUsd": 0,
+"sellNoPriceUsd": 0
+}
+},
+{
+"marketId": "POLY-7751878-1",
+"sportsMarketType": "tennis_match_totals",
+"title": "Under 22.5",
+"sportsLine": 22.5,
+"status": "open",
+"marketOptions": [
+{
+"label": "Under 22.5"
+}
+],
+"fee": {
+"rate": 0.05,
+"exponent": 1.0
+},
+"pricing": {
+"buyYesPriceUsd": 530000,
+"sellYesPriceUsd": 510000,
+"buyNoPriceUsd": 0,
+"sellNoPriceUsd": 0
+}
+},
+{
+"marketId": "POLY-7751880-0",
+"sportsMarketType": "tennis_match_totals",
+"title": "Over 23.5",
+"sportsLine": 23.5,
+"status": "open",
+"marketOptions": [
+{
+"label": "Over 23.5"
+}
+],
+"fee": {
+"rate": 0.05,
+"exponent": 1.0
+},
+"pricing": {
+"buyYesPriceUsd": 480000,
+"sellYesPriceUsd": 0,
+"buyNoPriceUsd": 0,
+"sellNoPriceUsd": 0
+}
+},
+{
+"marketId": "POLY-7751880-1",
+"sportsMarketType": "tennis_match_totals",
+"title": "Under 23.5",
+"sportsLine": 23.5,
+"status": "open",
+"marketOptions": [
+{
+"label": "Under 23.5"
+}
+],
+"fee": {
+"rate": 0.05,
+"exponent": 1.0
+},
+"pricing": {
+"buyYesPriceUsd": 0,
+"sellYesPriceUsd": 520000,
+"buyNoPriceUsd": 0,
+"sellNoPriceUsd": 0
+}
+},
+{
+"marketId": "POLY-7751882-0",
+"sportsMarketType": "handicap",
+"title": "Mateus Cardoso Alves -1.5",
+"sportsLine": -1.5,
+"status": "open",
+"marketOptions": [
+{
+"label": "Mateus Cardoso Alves -1.5"
+}
+],
+"fee": {
+"rate": 0.05,
+"exponent": 1.0
+},
+"pricing": {
+"buyYesPriceUsd": 170000,
+"sellYesPriceUsd": 140000,
+"buyNoPriceUsd": 0,
+"sellNoPriceUsd": 0
+}
+},
+{
+"marketId": "POLY-7751882-1",
+"sportsMarketType": "handicap",
+"title": "Luis Carlos Alvarez +1.5",
+"sportsLine": -1.5,
+"status": "open",
+"marketOptions": [
+{
+"label": "Luis Carlos Alvarez +1.5"
+}
+],
+"fee": {
+"rate": 0.05,
+"exponent": 1.0
+},
+"pricing": {
+"buyYesPriceUsd": 860000,
+"sellYesPriceUsd": 830000,
+"buyNoPriceUsd": 0,
+"sellNoPriceUsd": 0
+}
+},
+{
+"marketId": "POLY-7751884-0",
+"sportsMarketType": "handicap",
+"title": "Luis Carlos Alvarez -1.5",
+"sportsLine": -1.5,
+"status": "open",
+"marketOptions": [
+{
+"label": "Luis Carlos Alvarez -1.5"
+}
+],
+"fee": {
+"rate": 0.05,
+"exponent": 1.0
+},
+"pricing": {
+"buyYesPriceUsd": 470000,
+"sellYesPriceUsd": 450000,
+"buyNoPriceUsd": 0,
+"sellNoPriceUsd": 0
+}
+},
+{
+"marketId": "POLY-7751884-1",
+"sportsMarketType": "handicap",
+"title": "Mateus Cardoso Alves +1.5",
+"sportsLine": -1.5,
+"status": "open",
+"marketOptions": [
+{
+"label": "Mateus Cardoso Alves +1.5"
+}
+],
+"fee": {
+"rate": 0.05,
+"exponent": 1.0
+},
+"pricing": {
+"buyYesPriceUsd": 550000,
+"sellYesPriceUsd": 530000,
+"buyNoPriceUsd": 0,
+"sellNoPriceUsd": 0
+}
+}
+]
+},
+{
+"eventId": "POLY-1546311",
+"subcategory": "atp",
+"metadata": {
+"title": "La Paz: Lucas Da Silva vs Luciano Emanuel Ambrogi"
+},
+"beginAt": "1797096600",
+"isLive": false,
+"markets": [
+{
+"marketId": "POLY-7751933-0",
+"sportsMarketType": "moneyline",
+"title": "Lucas Da Silva",
+"sportsLine": null,
+"status": "open",
+"marketOptions": [
+{
+"label": "Lucas Da Silva"
+}
+],
+"fee": {
+"rate": 0.05,
+"exponent": 1.0
+},
+"pricing": {
+"buyYesPriceUsd": 590000,
+"sellYesPriceUsd": 580000,
+"buyNoPriceUsd": 0,
+"sellNoPriceUsd": 0
+}
+},
+{
+"marketId": "POLY-7751933-1",
+"sportsMarketType": "moneyline",
+"title": "Luciano Emanuel Ambrogi",
+"sportsLine": null,
+"status": "open",
+"marketOptions": [
+{
+"label": "Luciano Emanuel Ambrogi"
+}
+],
+"fee": {
+"rate": 0.05,
+"exponent": 1.0
+},
+"pricing": {
+"buyYesPriceUsd": 420000,
+"sellYesPriceUsd": 410000,
+"buyNoPriceUsd": 0,
+"sellNoPriceUsd": 0
+}
+},
+{
+"marketId": "POLY-7753183-0",
+"sportsMarketType": "tennis_set_totals",
+"title": "Over 2.5",
+"sportsLine": 2.5,
+"status": "open",
+"marketOptions": [
+{
+"label": "Over 2.5"
+}
+],
+"fee": {
+"rate": 0.05,
+"exponent": 1.0
+},
+"pricing": {
+"buyYesPriceUsd": 470000,
+"sellYesPriceUsd": 440000,
+"buyNoPriceUsd": 0,
+"sellNoPriceUsd": 0
+}
+},
+{
+"marketId": "POLY-7753183-1",
+"sportsMarketType": "tennis_set_totals",
+"title": "Under 2.5",
+"sportsLine": 2.5,
+"status": "open",
+"marketOptions": [
+{
+"label": "Under 2.5"
+}
+],
+"fee": {
+"rate": 0.05,
+"exponent": 1.0
+},
+"pricing": {
+"buyYesPriceUsd": 560000,
+"sellYesPriceUsd": 530000,
+"buyNoPriceUsd": 0,
+"sellNoPriceUsd": 0
+}
+},
+{
+"marketId": "POLY-7753184-0",
+"sportsMarketType": "tennis_match_totals",
+"title": "Over 21.5",
+"sportsLine": 21.5,
+"status": "open",
+"marketOptions": [
+{
+"label": "Over 21.5"
+}
+],
+"fee": {
+"rate": 0.05,
+"exponent": 1.0
+},
+"pricing": {
+"buyYesPriceUsd": 970000,
+"sellYesPriceUsd": 0,
+"buyNoPriceUsd": 0,
+"sellNoPriceUsd": 0
+}
+},
+{
+"marketId": "POLY-7753184-1",
+"sportsMarketType": "tennis_match_totals",
+"title": "Under 21.5",
+"sportsLine": 21.5,
+"status": "open",
+"marketOptions": [
+{
+"label": "Under 21.5"
+}
+],
+"fee": {
+"rate": 0.05,
+"exponent": 1.0
+},
+"pricing": {
+"buyYesPriceUsd": 0,
+"sellYesPriceUsd": 30000,
+"buyNoPriceUsd": 0,
+"sellNoPriceUsd": 0
+}
+},
+{
+"marketId": "POLY-7753185-0",
+"sportsMarketType": "tennis_match_totals",
+"title": "Over 22.5",
+"sportsLine": 22.5,
+"status": "open",
+"marketOptions": [
+{
+"label": "Over 22.5"
+}
+],
+"fee": {
+"rate": 0.05,
+"exponent": 1.0
+},
+"pricing": {
+"buyYesPriceUsd": 550000,
+"sellYesPriceUsd": 530000,
+"buyNoPriceUsd": 0,
+"sellNoPriceUsd": 0
+}
+},
+{
+"marketId": "POLY-7753185-1",
+"sportsMarketType": "tennis_match_totals",
+"title": "Under 22.5",
+"sportsLine": 22.5,
+"status": "open",
+"marketOptions": [
+{
+"label": "Under 22.5"
+}
+],
+"fee": {
+"rate": 0.05,
+"exponent": 1.0
+},
+"pricing": {
+"buyYesPriceUsd": 470000,
+"sellYesPriceUsd": 450000,
+"buyNoPriceUsd": 0,
+"sellNoPriceUsd": 0
+}
+},
+{
+"marketId": "POLY-7753186-0",
+"sportsMarketType": "tennis_match_totals",
+"title": "Over 23.5",
+"sportsLine": 23.5,
+"status": "open",
+"marketOptions": [
+{
+"label": "Over 23.5"
+}
+],
+"fee": {
+"rate": 0.05,
+"exponent": 1.0
+},
+"pricing": {
+"buyYesPriceUsd": 510000,
+"sellYesPriceUsd": 480000,
+"buyNoPriceUsd": 0,
+"sellNoPriceUsd": 0
+}
+},
+{
+"marketId": "POLY-7753186-1",
+"sportsMarketType": "tennis_match_totals",
+"title": "Under 23.5",
+"sportsLine": 23.5,
+"status": "open",
+"marketOptions": [
+{
+"label": "Under 23.5"
+}
+],
+"fee": {
+"rate": 0.05,
+"exponent": 1.0
+},
+"pricing": {
+"buyYesPriceUsd": 520000,
+"sellYesPriceUsd": 490000,
+"buyNoPriceUsd": 0,
+"sellNoPriceUsd": 0
+}
+},
+{
+"marketId": "POLY-7753187-0",
+"sportsMarketType": "handicap",
+"title": "Lucas Da Silva -1.5",
+"sportsLine": -1.5,
+"status": "open",
+"marketOptions": [
+{
+"label": "Lucas Da Silva -1.5"
+}
+],
+"fee": {
+"rate": 0.05,
+"exponent": 1.0
+},
+"pricing": {
+"buyYesPriceUsd": 370000,
+"sellYesPriceUsd": 340000,
+"buyNoPriceUsd": 0,
+"sellNoPriceUsd": 0
+}
+},
+{
+"marketId": "POLY-7753187-1",
+"sportsMarketType": "handicap",
+"title": "Luciano Emanuel Ambrogi +1.5",
+"sportsLine": -1.5,
+"status": "open",
+"marketOptions": [
+{
+"label": "Luciano Emanuel Ambrogi +1.5"
+}
+],
+"fee": {
+"rate": 0.05,
+"exponent": 1.0
+},
+"pricing": {
+"buyYesPriceUsd": 660000,
+"sellYesPriceUsd": 630000,
+"buyNoPriceUsd": 0,
+"sellNoPriceUsd": 0
+}
+},
+{
+"marketId": "POLY-7753188-0",
+"sportsMarketType": "handicap",
+"title": "Luciano Emanuel Ambrogi -1.5",
+"sportsLine": -1.5,
+"status": "open",
+"marketOptions": [
+{
+"label": "Luciano Emanuel Ambrogi -1.5"
+}
+],
+"fee": {
+"rate": 0.05,
+"exponent": 1.0
+},
+"pricing": {
+"buyYesPriceUsd": 220000,
+"sellYesPriceUsd": 190000,
+"buyNoPriceUsd": 0,
+"sellNoPriceUsd": 0
+}
+},
+{
+"marketId": "POLY-7753188-1",
+"sportsMarketType": "handicap",
+"title": "Lucas Da Silva +1.5",
+"sportsLine": -1.5,
+"status": "open",
+"marketOptions": [
+{
+"label": "Lucas Da Silva +1.5"
+}
+],
+"fee": {
+"rate": 0.05,
+"exponent": 1.0
+},
+"pricing": {
+"buyYesPriceUsd": 810000,
+"sellYesPriceUsd": 780000,
+"buyNoPriceUsd": 0,
+"sellNoPriceUsd": 0
+}
+}
+]
+},
+{
+"eventId": "POLY-1546731",
+"subcategory": "atp",
+"metadata": {
+"title": "Rio de Janeiro: Oriol Roca Batalla vs Leonardo Storck"
+},
+"beginAt": "1797089400",
+"isLive": false,
+"markets": [
+{
+"marketId": "POLY-7754003-0",
+"sportsMarketType": "moneyline",
+"title": "Oriol Roca Batalla",
+"sportsLine": null,
+"status": "open",
+"marketOptions": [
+{
+"label": "Oriol Roca Batalla"
+}
+],
+"fee": {
+"rate": 0.05,
+"exponent": 1.0
+},
+"pricing": {
+"buyYesPriceUsd": 790000,
+"sellYesPriceUsd": 780000,
+"buyNoPriceUsd": 0,
+"sellNoPriceUsd": 0
+}
+},
+{
+"marketId": "POLY-7754003-1",
+"sportsMarketType": "moneyline",
+"title": "Leonardo Storck",
+"sportsLine": null,
+"status": "open",
+"marketOptions": [
+{
+"label": "Leonardo Storck"
+}
+],
+"fee": {
+"rate": 0.05,
+"exponent": 1.0
+},
+"pricing": {
+"buyYesPriceUsd": 220000,
+"sellYesPriceUsd": 210000,
+"buyNoPriceUsd": 0,
+"sellNoPriceUsd": 0
+}
+},
+{
+"marketId": "POLY-7754457-0",
+"sportsMarketType": "tennis_set_totals",
+"title": "Over 2.5",
+"sportsLine": 2.5,
+"status": "open",
+"marketOptions": [
+{
+"label": "Over 2.5"
+}
+],
+"fee": {
+"rate": 0.05,
+"exponent": 1.0
+},
+"pricing": {
+"buyYesPriceUsd": 970000,
+"sellYesPriceUsd": 30000,
+"buyNoPriceUsd": 0,
+"sellNoPriceUsd": 0
+}
+},
+{
+"marketId": "POLY-7754457-1",
+"sportsMarketType": "tennis_set_totals",
+"title": "Under 2.5",
+"sportsLine": 2.5,
+"status": "open",
+"marketOptions": [
+{
+"label": "Under 2.5"
+}
+],
+"fee": {
+"rate": 0.05,
+"exponent": 1.0
+},
+"pricing": {
+"buyYesPriceUsd": 970000,
+"sellYesPriceUsd": 30000,
+"buyNoPriceUsd": 0,
+"sellNoPriceUsd": 0
+}
+},
+{
+"marketId": "POLY-7754458-0",
+"sportsMarketType": "tennis_match_totals",
+"title": "Over 21.5",
+"sportsLine": 21.5,
+"status": "open",
+"marketOptions": [
+{
+"label": "Over 21.5"
+}
+],
+"fee": {
+"rate": 0.05,
+"exponent": 1.0
+},
+"pricing": {
+"buyYesPriceUsd": 960000,
+"sellYesPriceUsd": 430000,
+"buyNoPriceUsd": 0,
+"sellNoPriceUsd": 0
+}
+},
+{
+"marketId": "POLY-7754458-1",
+"sportsMarketType": "tennis_match_totals",
+"title": "Under 21.5",
+"sportsLine": 21.5,
+"status": "open",
+"marketOptions": [
+{
+"label": "Under 21.5"
+}
+],
+"fee": {
+"rate": 0.05,
+"exponent": 1.0
+},
+"pricing": {
+"buyYesPriceUsd": 570000,
+"sellYesPriceUsd": 40000,
+"buyNoPriceUsd": 0,
+"sellNoPriceUsd": 0
+}
+},
+{
+"marketId": "POLY-7754459-0",
+"sportsMarketType": "tennis_match_totals",
+"title": "Over 22.5",
+"sportsLine": 22.5,
+"status": "open",
+"marketOptions": [
+{
+"label": "Over 22.5"
+}
+],
+"fee": {
+"rate": 0.05,
+"exponent": 1.0
+},
+"pricing": {
+"buyYesPriceUsd": 970000,
+"sellYesPriceUsd": 0,
+"buyNoPriceUsd": 0,
+"sellNoPriceUsd": 0
+}
+},
+{
+"marketId": "POLY-7754459-1",
+"sportsMarketType": "tennis_match_totals",
+"title": "Under 22.5",
+"sportsLine": 22.5,
+"status": "open",
+"marketOptions": [
+{
+"label": "Under 22.5"
+}
+],
+"fee": {
+"rate": 0.05,
+"exponent": 1.0
+},
+"pricing": {
+"buyYesPriceUsd": 0,
+"sellYesPriceUsd": 30000,
+"buyNoPriceUsd": 0,
+"sellNoPriceUsd": 0
+}
+},
+{
+"marketId": "POLY-7754460-0",
+"sportsMarketType": "tennis_match_totals",
+"title": "Over 23.5",
+"sportsLine": 23.5,
+"status": "open",
+"marketOptions": [
+{
+"label": "Over 23.5"
+}
+],
+"fee": {
+"rate": 0.05,
+"exponent": 1.0
+},
+"pricing": {
+"buyYesPriceUsd": 970000,
+"sellYesPriceUsd": 0,
+"buyNoPriceUsd": 0,
+"sellNoPriceUsd": 0
+}
+},
+{
+"marketId": "POLY-7754460-1",
+"sportsMarketType": "tennis_match_totals",
+"title": "Under 23.5",
+"sportsLine": 23.5,
+"status": "open",
+"marketOptions": [
+{
+"label": "Under 23.5"
+}
+],
+"fee": {
+"rate": 0.05,
+"exponent": 1.0
+},
+"pricing": {
+"buyYesPriceUsd": 0,
+"sellYesPriceUsd": 30000,
+"buyNoPriceUsd": 0,
+"sellNoPriceUsd": 0
+}
+},
+{
+"marketId": "POLY-7754461-0",
+"sportsMarketType": "handicap",
+"title": "Oriol Roca Batalla -1.5",
+"sportsLine": -1.5,
+"status": "open",
+"marketOptions": [
+{
+"label": "Oriol Roca Batalla -1.5"
+}
+],
+"fee": {
+"rate": 0.05,
+"exponent": 1.0
+},
+"pricing": {
+"buyYesPriceUsd": 890000,
+"sellYesPriceUsd": 90000,
+"buyNoPriceUsd": 0,
+"sellNoPriceUsd": 0
+}
+},
+{
+"marketId": "POLY-7754461-1",
+"sportsMarketType": "handicap",
+"title": "Leonardo Storck +1.5",
+"sportsLine": -1.5,
+"status": "open",
+"marketOptions": [
+{
+"label": "Leonardo Storck +1.5"
+}
+],
+"fee": {
+"rate": 0.05,
+"exponent": 1.0
+},
+"pricing": {
+"buyYesPriceUsd": 910000,
+"sellYesPriceUsd": 110000,
+"buyNoPriceUsd": 0,
+"sellNoPriceUsd": 0
+}
+},
+{
+"marketId": "POLY-7754462-0",
+"sportsMarketType": "handicap",
+"title": "Leonardo Storck -1.5",
+"sportsLine": -1.5,
+"status": "open",
+"marketOptions": [
+{
+"label": "Leonardo Storck -1.5"
+}
+],
+"fee": {
+"rate": 0.05,
+"exponent": 1.0
+},
+"pricing": {
+"buyYesPriceUsd": 930000,
+"sellYesPriceUsd": 50000,
+"buyNoPriceUsd": 0,
+"sellNoPriceUsd": 0
+}
+},
+{
+"marketId": "POLY-7754462-1",
+"sportsMarketType": "handicap",
+"title": "Oriol Roca Batalla +1.5",
+"sportsLine": -1.5,
+"status": "open",
+"marketOptions": [
+{
+"label": "Oriol Roca Batalla +1.5"
+}
+],
+"fee": {
+"rate": 0.05,
+"exponent": 1.0
+},
+"pricing": {
+"buyYesPriceUsd": 950000,
+"sellYesPriceUsd": 70000,
+"buyNoPriceUsd": 0,
+"sellNoPriceUsd": 0
+}
+},
+{
+"marketId": "POLY-7757229-0",
+"sportsMarketType": "tennis_game_handicap",
+"title": "Oriol Roca Batalla -4.5",
+"sportsLine": -4.5,
+"status": "open",
+"marketOptions": [
+{
+"label": "Oriol Roca Batalla -4.5"
+}
+],
+"fee": {
+"rate": 0.05,
+"exponent": 1.0
+},
+"pricing": {
+"buyYesPriceUsd": 500000,
+"sellYesPriceUsd": 480000,
+"buyNoPriceUsd": 0,
+"sellNoPriceUsd": 0
+}
+},
+{
+"marketId": "POLY-7757229-1",
+"sportsMarketType": "tennis_game_handicap",
+"title": "Leonardo Storck +4.5",
+"sportsLine": -4.5,
+"status": "open",
+"marketOptions": [
+{
+"label": "Leonardo Storck +4.5"
+}
+],
+"fee": {
+"rate": 0.05,
+"exponent": 1.0
+},
+"pricing": {
+"buyYesPriceUsd": 520000,
+"sellYesPriceUsd": 500000,
+"buyNoPriceUsd": 0,
+"sellNoPriceUsd": 0
+}
+}
+]
+},
+{
+"eventId": "POLY-1546904",
+"subcategory": "atp",
+"metadata": {
+"title": "Next Gen ATP Finals, Final Stage: Martin Landaluce vs Rei Sakamoto"
+},
+"beginAt": "1797098400",
+"isLive": false,
+"markets": [
+{
+"marketId": "POLY-7756919-0",
+"sportsMarketType": "moneyline",
+"title": "Martin Landaluce",
+"sportsLine": null,
+"status": "open",
+"marketOptions": [
+{
+"label": "Martin Landaluce"
+}
+],
+"fee": {
+"rate": 0.05,
+"exponent": 1.0
+},
+"pricing": {
+"buyYesPriceUsd": 650000,
+"sellYesPriceUsd": 630000,
+"buyNoPriceUsd": 0,
+"sellNoPriceUsd": 0
+}
+},
+{
+"marketId": "POLY-7756919-1",
+"sportsMarketType": "moneyline",
+"title": "Rei Sakamoto",
+"sportsLine": null,
+"status": "open",
+"marketOptions": [
+{
+"label": "Rei Sakamoto"
+}
+],
+"fee": {
+"rate": 0.05,
+"exponent": 1.0
+},
+"pricing": {
+"buyYesPriceUsd": 370000,
+"sellYesPriceUsd": 350000,
+"buyNoPriceUsd": 0,
+"sellNoPriceUsd": 0
+}
+},
+{
+"marketId": "POLY-7757264-0",
+"sportsMarketType": "tennis_set_totals",
+"title": "Over 3.5",
+"sportsLine": 3.5,
+"status": "open",
+"marketOptions": [
+{
+"label": "Over 3.5"
+}
+],
+"fee": {
+"rate": 0.05,
+"exponent": 1.0
+},
+"pricing": {
+"buyYesPriceUsd": 920000,
+"sellYesPriceUsd": 50000,
+"buyNoPriceUsd": 0,
+"sellNoPriceUsd": 0
+}
+},
+{
+"marketId": "POLY-7757264-1",
+"sportsMarketType": "tennis_set_totals",
+"title": "Under 3.5",
+"sportsLine": 3.5,
+"status": "open",
+"marketOptions": [
+{
+"label": "Under 3.5"
+}
+],
+"fee": {
+"rate": 0.05,
+"exponent": 1.0
+},
+"pricing": {
+"buyYesPriceUsd": 950000,
+"sellYesPriceUsd": 80000,
+"buyNoPriceUsd": 0,
+"sellNoPriceUsd": 0
+}
+},
+{
+"marketId": "POLY-7757266-0",
+"sportsMarketType": "tennis_set_totals",
+"title": "Over 4.5",
+"sportsLine": 4.5,
+"status": "open",
+"marketOptions": [
+{
+"label": "Over 4.5"
+}
+],
+"fee": {
+"rate": 0.05,
+"exponent": 1.0
+},
+"pricing": {
+"buyYesPriceUsd": 920000,
+"sellYesPriceUsd": 30000,
+"buyNoPriceUsd": 0,
+"sellNoPriceUsd": 0
+}
+},
+{
+"marketId": "POLY-7757266-1",
+"sportsMarketType": "tennis_set_totals",
+"title": "Under 4.5",
+"sportsLine": 4.5,
+"status": "open",
+"marketOptions": [
+{
+"label": "Under 4.5"
+}
+],
+"fee": {
+"rate": 0.05,
+"exponent": 1.0
+},
+"pricing": {
+"buyYesPriceUsd": 970000,
+"sellYesPriceUsd": 80000,
+"buyNoPriceUsd": 0,
+"sellNoPriceUsd": 0
+}
+},
+{
+"marketId": "POLY-7757268-0",
+"sportsMarketType": "handicap",
+"title": "Martin Landaluce -1.5",
+"sportsLine": -1.5,
+"status": "open",
+"marketOptions": [
+{
+"label": "Martin Landaluce -1.5"
+}
+],
+"fee": {
+"rate": 0.05,
+"exponent": 1.0
+},
+"pricing": {
+"buyYesPriceUsd": 930000,
+"sellYesPriceUsd": 70000,
+"buyNoPriceUsd": 0,
+"sellNoPriceUsd": 0
+}
+},
+{
+"marketId": "POLY-7757268-1",
+"sportsMarketType": "handicap",
+"title": "Rei Sakamoto +1.5",
+"sportsLine": -1.5,
+"status": "open",
+"marketOptions": [
+{
+"label": "Rei Sakamoto +1.5"
+}
+],
+"fee": {
+"rate": 0.05,
+"exponent": 1.0
+},
+"pricing": {
+"buyYesPriceUsd": 930000,
+"sellYesPriceUsd": 70000,
+"buyNoPriceUsd": 0,
+"sellNoPriceUsd": 0
+}
+},
+{
+"marketId": "POLY-7757270-0",
+"sportsMarketType": "handicap",
+"title": "Martin Landaluce -2.5",
+"sportsLine": -2.5,
+"status": "open",
+"marketOptions": [
+{
+"label": "Martin Landaluce -2.5"
+}
+],
+"fee": {
+"rate": 0.05,
+"exponent": 1.0
+},
+"pricing": {
+"buyYesPriceUsd": 920000,
+"sellYesPriceUsd": 50000,
+"buyNoPriceUsd": 0,
+"sellNoPriceUsd": 0
+}
+},
+{
+"marketId": "POLY-7757270-1",
+"sportsMarketType": "handicap",
+"title": "Rei Sakamoto +2.5",
+"sportsLine": -2.5,
+"status": "open",
+"marketOptions": [
+{
+"label": "Rei Sakamoto +2.5"
+}
+],
+"fee": {
+"rate": 0.05,
+"exponent": 1.0
+},
+"pricing": {
+"buyYesPriceUsd": 950000,
+"sellYesPriceUsd": 80000,
+"buyNoPriceUsd": 0,
+"sellNoPriceUsd": 0
+}
+},
+{
+"marketId": "POLY-7757272-0",
+"sportsMarketType": "tennis_game_handicap",
+"title": "Martin Landaluce -1.5",
+"sportsLine": -1.5,
+"status": "open",
+"marketOptions": [
+{
+"label": "Martin Landaluce -1.5"
+}
+],
+"fee": {
+"rate": 0.05,
+"exponent": 1.0
+},
+"pricing": {
+"buyYesPriceUsd": 880000,
+"sellYesPriceUsd": 120000,
+"buyNoPriceUsd": 0,
+"sellNoPriceUsd": 0
+}
+},
+{
+"marketId": "POLY-7757272-1",
+"sportsMarketType": "tennis_game_handicap",
+"title": "Rei Sakamoto +1.5",
+"sportsLine": -1.5,
+"status": "open",
+"marketOptions": [
+{
+"label": "Rei Sakamoto +1.5"
+}
+],
+"fee": {
+"rate": 0.05,
+"exponent": 1.0
+},
+"pricing": {
+"buyYesPriceUsd": 880000,
+"sellYesPriceUsd": 120000,
+"buyNoPriceUsd": 0,
+"sellNoPriceUsd": 0
+}
+}
+]
+},
+{
+"eventId": "POLY-1546905",
+"subcategory": "atp",
+"metadata": {
+"title": "Next Gen ATP Finals, Final Stage: Jan Kumstat vs Darwin Blanch"
+},
+"beginAt": "1797103800",
+"isLive": false,
+"markets": [
+{
+"marketId": "POLY-7756920-0",
+"sportsMarketType": "moneyline",
+"title": "Jan Kumstat",
+"sportsLine": null,
+"status": "open",
+"marketOptions": [
+{
+"label": "Jan Kumstat"
+}
+],
+"fee": {
+"rate": 0.05,
+"exponent": 1.0
+},
+"pricing": {
+"buyYesPriceUsd": 670000,
+"sellYesPriceUsd": 650000,
+"buyNoPriceUsd": 0,
+"sellNoPriceUsd": 0
+}
+},
+{
+"marketId": "POLY-7756920-1",
+"sportsMarketType": "moneyline",
+"title": "Darwin Blanch",
+"sportsLine": null,
+"status": "open",
+"marketOptions": [
+{
+"label": "Darwin Blanch"
+}
+],
+"fee": {
+"rate": 0.05,
+"exponent": 1.0
+},
+"pricing": {
+"buyYesPriceUsd": 350000,
+"sellYesPriceUsd": 330000,
+"buyNoPriceUsd": 0,
+"sellNoPriceUsd": 0
+}
+},
+{
+"marketId": "POLY-7757262-0",
+"sportsMarketType": "tennis_set_totals",
+"title": "Over 3.5",
+"sportsLine": 3.5,
+"status": "open",
+"marketOptions": [
+{
+"label": "Over 3.5"
+}
+],
+"fee": {
+"rate": 0.05,
+"exponent": 1.0
+},
+"pricing": {
+"buyYesPriceUsd": 750000,
+"sellYesPriceUsd": 350000,
+"buyNoPriceUsd": 0,
+"sellNoPriceUsd": 0
+}
+},
+{
+"marketId": "POLY-7757262-1",
+"sportsMarketType": "tennis_set_totals",
+"title": "Under 3.5",
+"sportsLine": 3.5,
+"status": "open",
+"marketOptions": [
+{
+"label": "Under 3.5"
+}
+],
+"fee": {
+"rate": 0.05,
+"exponent": 1.0
+},
+"pricing": {
+"buyYesPriceUsd": 650000,
+"sellYesPriceUsd": 250000,
+"buyNoPriceUsd": 0,
+"sellNoPriceUsd": 0
+}
+},
+{
+"marketId": "POLY-7757265-0",
+"sportsMarketType": "tennis_set_totals",
+"title": "Over 4.5",
+"sportsLine": 4.5,
+"status": "open",
+"marketOptions": [
+{
+"label": "Over 4.5"
+}
+],
+"fee": {
+"rate": 0.05,
+"exponent": 1.0
+},
+"pricing": {
+"buyYesPriceUsd": 470000,
+"sellYesPriceUsd": 50000,
+"buyNoPriceUsd": 0,
+"sellNoPriceUsd": 0
+}
+},
+{
+"marketId": "POLY-7757265-1",
+"sportsMarketType": "tennis_set_totals",
+"title": "Under 4.5",
+"sportsLine": 4.5,
+"status": "open",
+"marketOptions": [
+{
+"label": "Under 4.5"
+}
+],
+"fee": {
+"rate": 0.05,
+"exponent": 1.0
+},
+"pricing": {
+"buyYesPriceUsd": 950000,
+"sellYesPriceUsd": 530000,
+"buyNoPriceUsd": 0,
+"sellNoPriceUsd": 0
+}
+},
+{
+"marketId": "POLY-7757267-0",
+"sportsMarketType": "handicap",
+"title": "Jan Kumstat -1.5",
+"sportsLine": -1.5,
+"status": "open",
+"marketOptions": [
+{
+"label": "Jan Kumstat -1.5"
+}
+],
+"fee": {
+"rate": 0.05,
+"exponent": 1.0
+},
+"pricing": {
+"buyYesPriceUsd": 910000,
+"sellYesPriceUsd": 30000,
+"buyNoPriceUsd": 0,
+"sellNoPriceUsd": 0
+}
+},
+{
+"marketId": "POLY-7757267-1",
+"sportsMarketType": "handicap",
+"title": "Darwin Blanch +1.5",
+"sportsLine": -1.5,
+"status": "open",
+"marketOptions": [
+{
+"label": "Darwin Blanch +1.5"
+}
+],
+"fee": {
+"rate": 0.05,
+"exponent": 1.0
+},
+"pricing": {
+"buyYesPriceUsd": 970000,
+"sellYesPriceUsd": 90000,
+"buyNoPriceUsd": 0,
+"sellNoPriceUsd": 0
+}
+},
+{
+"marketId": "POLY-7757269-0",
+"sportsMarketType": "handicap",
+"title": "Jan Kumstat -2.5",
+"sportsLine": -2.5,
+"status": "open",
+"marketOptions": [
+{
+"label": "Jan Kumstat -2.5"
+}
+],
+"fee": {
+"rate": 0.05,
+"exponent": 1.0
+},
+"pricing": {
+"buyYesPriceUsd": 470000,
+"sellYesPriceUsd": 80000,
+"buyNoPriceUsd": 0,
+"sellNoPriceUsd": 0
+}
+},
+{
+"marketId": "POLY-7757269-1",
+"sportsMarketType": "handicap",
+"title": "Darwin Blanch +2.5",
+"sportsLine": -2.5,
+"status": "open",
+"marketOptions": [
+{
+"label": "Darwin Blanch +2.5"
+}
+],
+"fee": {
+"rate": 0.05,
+"exponent": 1.0
+},
+"pricing": {
+"buyYesPriceUsd": 920000,
+"sellYesPriceUsd": 530000,
+"buyNoPriceUsd": 0,
+"sellNoPriceUsd": 0
+}
+},
+{
+"marketId": "POLY-7757271-0",
+"sportsMarketType": "handicap",
+"title": "Darwin Blanch -1.5",
+"sportsLine": -1.5,
+"status": "open",
+"marketOptions": [
+{
+"label": "Darwin Blanch -1.5"
+}
+],
+"fee": {
+"rate": 0.05,
+"exponent": 1.0
+},
+"pricing": {
+"buyYesPriceUsd": 930000,
+"sellYesPriceUsd": 90000,
+"buyNoPriceUsd": 0,
+"sellNoPriceUsd": 0
+}
+},
+{
+"marketId": "POLY-7757271-1",
+"sportsMarketType": "handicap",
+"title": "Jan Kumstat +1.5",
+"sportsLine": -1.5,
+"status": "open",
+"marketOptions": [
+{
+"label": "Jan Kumstat +1.5"
+}
+],
+"fee": {
+"rate": 0.05,
+"exponent": 1.0
+},
+"pricing": {
+"buyYesPriceUsd": 910000,
+"sellYesPriceUsd": 70000,
+"buyNoPriceUsd": 0,
+"sellNoPriceUsd": 0
+}
+},
+{
+"marketId": "POLY-7757273-0",
+"sportsMarketType": "handicap",
+"title": "Darwin Blanch -2.5",
+"sportsLine": -2.5,
+"status": "open",
+"marketOptions": [
+{
+"label": "Darwin Blanch -2.5"
+}
+],
+"fee": {
+"rate": 0.05,
+"exponent": 1.0
+},
+"pricing": {
+"buyYesPriceUsd": 470000,
+"sellYesPriceUsd": 30000,
+"buyNoPriceUsd": 0,
+"sellNoPriceUsd": 0
+}
+},
+{
+"marketId": "POLY-7757273-1",
+"sportsMarketType": "handicap",
+"title": "Jan Kumstat +2.5",
+"sportsLine": -2.5,
+"status": "open",
+"marketOptions": [
+{
+"label": "Jan Kumstat +2.5"
+}
+],
+"fee": {
+"rate": 0.05,
+"exponent": 1.0
+},
+"pricing": {
+"buyYesPriceUsd": 970000,
+"sellYesPriceUsd": 530000,
+"buyNoPriceUsd": 0,
+"sellNoPriceUsd": 0
+}
+},
+{
+"marketId": "POLY-7758095-0",
+"sportsMarketType": "tennis_game_handicap",
+"title": "Jan Kumstat -2.5",
+"sportsLine": -2.5,
+"status": "open",
+"marketOptions": [
+{
+"label": "Jan Kumstat -2.5"
+}
+],
+"fee": {
+"rate": 0.05,
+"exponent": 1.0
+},
+"pricing": {
+"buyYesPriceUsd": 970000,
+"sellYesPriceUsd": 270000,
+"buyNoPriceUsd": 0,
+"sellNoPriceUsd": 0
+}
+},
+{
+"marketId": "POLY-7758095-1",
+"sportsMarketType": "tennis_game_handicap",
+"title": "Darwin Blanch +2.5",
+"sportsLine": -2.5,
+"status": "open",
+"marketOptions": [
+{
+"label": "Darwin Blanch +2.5"
+}
+],
+"fee": {
+"rate": 0.05,
+"exponent": 1.0
+},
+"pricing": {
+"buyYesPriceUsd": 730000,
+"sellYesPriceUsd": 30000,
+"buyNoPriceUsd": 0,
+"sellNoPriceUsd": 0
+}
+}
+]
+}
+]
+}
